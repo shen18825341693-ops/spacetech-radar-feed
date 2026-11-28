@@ -1,0 +1,117 @@
+"""Bounded RSS/Atom/RDF or HTML headline extraction. No scripts are executed."""
+import sys, json, re, html, email.utils
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from html.parser import HTMLParser
+
+def clean(s):
+    return re.sub(r'\s+', ' ', html.unescape(s or '')).strip()
+
+class Node:
+    def __init__(self, tag='', attrs=None, parent=None):
+        self.tag, self.attrs, self.parent, self.parts = tag, dict(attrs or []), parent, []
+    def text(self):
+        return clean(' '.join(p.text() if isinstance(p, Node) else p for p in self.parts))
+
+class Tree(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.root = self.cur = Node(); self.links = []
+    def handle_starttag(self, tag, attrs):
+        n = Node(tag, attrs, self.cur); self.cur.parts.append(n)
+        if tag == 'a': self.links.append(n)
+        if tag not in ('area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'): self.cur = n
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+        if self.cur.tag == tag: self.cur = self.cur.parent or self.root
+    def handle_endtag(self, tag):
+        n = self.cur
+        while n.parent:
+            if n.tag == tag: self.cur = n.parent; break
+            n = n.parent
+    def handle_data(self, data):
+        if self.cur.tag not in ('script','style'): self.cur.parts.append(data)
+
+def iso_date(s):
+    s = clean(s)
+    if not s: return None
+    try:
+        d = email.utils.parsedate_to_datetime(s)
+        return d.date().isoformat()
+    except (ValueError,TypeError,OverflowError): pass
+    m = re.search(r'(20\d{2})[-/年.](\d{1,2})[-/月.](\d{1,2})',s)
+    reverse = re.fullmatch(r'(\d{2})[.](\d{2})[.](20\d{2})',s)
+    if reverse:
+        try: return datetime(*map(int,reversed(reverse.groups()))).date().isoformat()
+        except ValueError: return None
+    if not m: m = re.search(r'(20\d{2})(\d{2})(\d{2})',s)
+    if m:
+        try: return datetime(*map(int,m.groups())).date().isoformat()
+        except ValueError: return None
+    for pattern, formats in [
+        (r'\b[A-Za-z]{3,9}\.?\s+\d{1,2},?\s+20\d{2}', ['%B %d %Y','%b %d %Y']),
+        (r'\b\d{1,2}\s+[A-Za-z]{3,9},?\s+20\d{2}', ['%d %B %Y','%d %b %Y']),
+        (r'\b\d{1,2}\s+\d{1,2}月\s+20\d{2}', ['%d %m月 %Y'])]:
+        m = re.search(pattern,s)
+        if m:
+            for f in formats:
+                try: return datetime.strptime(m[0].replace(',','').replace('.',''),f).date().isoformat()
+                except ValueError: pass
+    return None
+
+def extract(text, kind):
+    if kind == 'spacex':
+        from urllib.parse import quote
+        data=json.loads(text)
+        if not isinstance(data,list): raise ValueError('Expected SpaceX update list')
+        return [{'title':clean(x['title']), 'url':'https://www.spacex.com/updates/#'+quote(x['updateId'],safe='-'), 'publishedDate':iso_date(x.get('date'))} for x in data if x.get('title') and x.get('updateId')]
+    if kind == 'feed':
+        root = ET.fromstring(text)
+        result=[]
+        for entry in root.iter():
+            if entry.tag.split('}')[-1] not in ('item','entry'): continue
+            fields={x.tag.split('}')[-1]:x for x in entry}
+            title=fields.get('title'); link=fields.get('link')
+            if title is None or link is None: continue
+            date=next((fields[k].text for k in ('pubDate','published','date','updated') if k in fields),None)
+            result.append({'title':clean(''.join(title.itertext())), 'url':link.attrib.get('href') or clean(link.text), 'publishedDate':iso_date(date)})
+        return result
+    tree=Tree();tree.feed(text); result=[]
+    for a in tree.links:
+        title=a.attrs.get('title') or a.text()
+        if not title: continue
+        # A heading inside a linked card is preferable to its whole description.
+        def headings(n):
+            for p in n.parts:
+                if isinstance(p,Node):
+                    if p.tag in ('h1','h2','h3','h4'): yield p.text()
+                    else: yield from headings(p)
+        hs=list(headings(a)); title=hs[0] if hs else title
+        def date_nodes(n):
+            for child in n.parts:
+                if not isinstance(child,Node): continue
+                text=child.attrs.get('datetime') or child.text()
+                # Only standalone date fields, never dates inside a headline/description.
+                if len(text)<45 and (child.tag=='time' or re.fullmatch(r'[\d\s年/月日.,:T+Z-]+',text) or re.fullmatch(r'(?:[A-Za-z]{3,9}\.?\s+\d{1,2},?\s+20\d{2}|\d{1,2}\s+[A-Za-z]{3,9},?\s+20\d{2})',text)):
+                    d=iso_date(text)
+                    if d: yield d
+                else: yield from date_nodes(child)
+        date=None;n=a
+        for _ in range(4):
+            if not n or n.tag in ('body','html') or len(n.text())>1400: break
+            dates=set(date_nodes(n))
+            if len(dates)==1: date=next(iter(dates));break
+            if len(dates)>1: break
+            n=n.parent
+        if not date:
+            path=a.attrs.get('href','').split('?')[0]
+            match=re.search(r'(?:/t|/)(20\d{6})[_/-]|/(20\d{2}/\d{2}/\d{2})/',path)
+            if match: date=iso_date(next(g for g in match.groups() if g))
+        title=re.sub(r'^(?:\d{1,2}\s+[A-Za-z]{3,9},?\s+20\d{2}|[A-Za-z]{3,9}\s+\d{1,2},?\s+20\d{2})\s+','',clean(title))
+        title=re.sub(r'\s+(?:Read more|Full story|View all)$','',title,flags=re.I)
+        result.append({'title':title,'url':a.attrs.get('href',''),'publishedDate':date})
+    return result
+
+if __name__=='__main__':
+    payload=json.load(sys.stdin)
+    print(json.dumps(extract(payload['text'],payload['kind']),ensure_ascii=False))

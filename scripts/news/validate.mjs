@@ -1,0 +1,30 @@
+import { readFile } from "node:fs/promises";
+import assert from "node:assert/strict";
+const sources = JSON.parse(
+  await readFile(new URL("../../data/news-sources.json", import.meta.url), "utf8"),
+);
+const feed = JSON.parse(
+  await readFile(new URL("../../public/data/official-news.json", import.meta.url), "utf8"),
+);
+const ids = new Set(sources.map((s) => s.id));
+assert.equal(feed.schemaVersion, 1);
+assert.ok(Number.isFinite(Date.parse(feed.checkedAtUtc)));
+assert.ok(["ok", "partial", "error"].includes(feed.status));
+assert.equal(feed.sources.length, sources.length);
+assert.ok(Array.isArray(feed.items));
+const urls = new Set();
+for (const item of feed.items) {
+  assert.ok(ids.has(item.sourceId));
+  assert.ok(!urls.has(item.url));
+  urls.add(item.url);
+  const source = sources.find((s) => s.id === item.sourceId);
+  assert.equal(new URL(item.url).protocol, "https:");
+  assert.ok(source.hosts.includes(new URL(item.url).hostname.replace(/^www\./, "")));
+  assert.equal(item.track, source.track);
+  assert.ok(item.title.length >= 12 && item.title.length <= 400);
+  assert.ok(Number.isFinite(Date.parse(item.firstSeenAtUtc)));
+  assert.ok(item.publishedDate === null || /^\d{4}-\d{2}-\d{2}$/.test(item.publishedDate));
+}
+console.log(
+  `Validated ${feed.items.length} official headlines and ${feed.sources.length} source states`,
+);

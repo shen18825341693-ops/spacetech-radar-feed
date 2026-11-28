@@ -1,0 +1,349 @@
+[
+  {
+    "id": "spacex",
+    "name": {
+      "en": "SpaceX",
+      "zh": "SpaceX"
+    },
+    "url": "https://content.spacex.com/api/spacex-website/updates",
+    "kind": "spacex",
+    "articlePattern": "spacex\\.com/updates/#",
+    "track": "commercial",
+    "entityIds": ["spacex"],
+    "hosts": ["content.spacex.com", "spacex.com"]
+  },
+  {
+    "id": "rocket-lab",
+    "name": {
+      "en": "Rocket Lab",
+      "zh": "Rocket Lab"
+    },
+    "url": "https://investors.rocketlabcorp.com/news",
+    "kind": "html",
+    "articlePattern": "/news-releases/news-release-details/",
+    "track": "commercial",
+    "entityIds": ["rocket-lab"],
+    "hosts": ["investors.rocketlabcorp.com"]
+  },
+  {
+    "id": "blue-origin",
+    "name": {
+      "en": "Blue Origin",
+      "zh": "蓝色起源"
+    },
+    "url": "https://www.blueorigin.com/news",
+    "kind": "html",
+    "articlePattern": "/news/[^/?]+",
+    "track": "commercial",
+    "entityIds": ["blue-origin"],
+    "hosts": ["blueorigin.com"]
+  },
+  {
+    "id": "firefly",
+    "name": {
+      "en": "Firefly Aerospace",
+      "zh": "萤火虫航天"
+    },
+    "url": "https://fireflyspace.com/feed/",
+    "kind": "feed",
+    "articlePattern": "/news/[^/?]+",
+    "track": "commercial",
+    "entityIds": ["firefly"],
+    "hosts": ["fireflyspace.com"]
+  },
+  {
+    "id": "ula",
+    "name": {
+      "en": "ULA",
+      "zh": "ULA"
+    },
+    "url": "https://newsroom.ulalaunch.com/",
+    "kind": "html",
+    "articlePattern": "/releases/[^/?]+",
+    "track": "commercial",
+    "entityIds": ["ula"],
+    "hosts": ["newsroom.ulalaunch.com"]
+  },
+  {
+    "id": "northrop-grumman",
+    "name": {
+      "en": "Northrop Grumman",
+      "zh": "诺斯罗普·格鲁曼"
+    },
+    "url": "https://news.northropgrumman.com/news/",
+    "kind": "html",
+    "articlePattern": "/news/[^/?]+",
+    "track": "commercial",
+    "entityIds": ["northrop-grumman"],
+    "hosts": ["news.northropgrumman.com"],
+    "titlePattern": "space|satellite|rocket|launch|cygnus|antares|pegasus|orbit|lunar"
+  },
+  {
+    "id": "virgin-orbit",
+    "name": {
+      "en": "Virgin Orbit (defunct)",
+      "zh": "维珍轨道（已停运）"
+    },
+    "url": null,
+    "kind": "html",
+    "articlePattern": "",
+    "track": "commercial",
+    "entityIds": ["virgin-orbit"],
+    "hosts": [""],
+    "enabled": false,
+    "reason": "Company inactive; no live official news source / 已停运，无在营官方新闻源"
+  },
+  {
+    "id": "astra",
+    "name": {
+      "en": "Astra",
+      "zh": "Astra"
+    },
+    "url": "https://astra.com/news",
+    "kind": "html",
+    "articlePattern": "/news/[^/?]+",
+    "track": "commercial",
+    "entityIds": ["astra"],
+    "hosts": ["astra.com"]
+  },
+  {
+    "id": "arianespace",
+    "name": {
+      "en": "Arianespace",
+      "zh": "阿丽亚娜航天"
+    },
+    "url": "https://newsroom.arianespace.com/",
+    "kind": "html",
+    "articlePattern": "newsroom\\.arianespace\\.com/(?:arianespace-|ariane-|mission-)[^/?]+",
+    "track": "national",
+    "entityIds": ["arianespace"],
+    "hosts": ["newsroom.arianespace.com"]
+  },
+  {
+    "id": "isar",
+    "name": {
+      "en": "Isar Aerospace",
+      "zh": "Isar Aerospace"
+    },
+    "url": "https://isaraerospace.com/newsroom",
+    "kind": "html",
+    "articlePattern": "/press/[^/?]+",
+    "track": "commercial",
+    "entityIds": ["isar"],
+    "hosts": ["isaraerospace.com"]
+  },
+  {
+    "id": "landspace",
+    "name": {
+      "en": "LandSpace",
+      "zh": "蓝箭航天"
+    },
+    "url": "https://www.landspace.com/",
+    "kind": "html",
+    "articlePattern": "news-detail\\.html\\?itemid=\\d+",
+    "track": "commercial",
+    "entityIds": ["landspace"],
+    "hosts": ["landspace.com"]
+  },
+  {
+    "id": "galactic-energy",
+    "name": {
+      "en": "Galactic Energy",
+      "zh": "星河动力"
+    },
+    "url": "https://www.galactic-energy.cn/",
+    "kind": "html",
+    "articlePattern": "/Show/cid/11/aid/\\d+",
+    "track": "commercial",
+    "entityIds": ["galactic-energy"],
+    "hosts": ["galactic-energy.cn"]
+  },
+  {
+    "id": "cas-space",
+    "name": {
+      "en": "CAS Institute of Mechanics · CAS Space",
+      "zh": "中科院力学所 · 中科宇航"
+    },
+    "url": "https://imech.cas.cn/casls/news/qydt/",
+    "kind": "html",
+    "articlePattern": "/casls/news/qydt/\\d{6}/t\\d{8}_\\d+\\.html",
+    "track": "commercial",
+    "entityIds": ["cas-space"],
+    "hosts": ["imech.cas.cn"],
+    "titlePattern": "力箭|力鸿|中科宇航"
+  },
+  {
+    "id": "ispace-china",
+    "name": {
+      "en": "iSpace",
+      "zh": "星际荣耀"
+    },
+    "url": "https://www.i-space.com.cn/",
+    "kind": "html",
+    "articlePattern": "/news/[^/?]+|/newsdetail",
+    "track": "commercial",
+    "entityIds": ["ispace-china"],
+    "hosts": ["i-space.com.cn"]
+  },
+  {
+    "id": "space-pioneer",
+    "name": {
+      "en": "Space Pioneer",
+      "zh": "天兵科技"
+    },
+    "url": "https://www.spacepioneer.cc/",
+    "kind": "html",
+    "articlePattern": "/news/detail/\\d+",
+    "track": "commercial",
+    "entityIds": ["space-pioneer"],
+    "hosts": ["spacepioneer.cc"]
+  },
+  {
+    "id": "orienspace",
+    "name": {
+      "en": "Orienspace",
+      "zh": "东方空间"
+    },
+    "url": "https://www.orienspace.com/",
+    "kind": "html",
+    "articlePattern": "/news/[^/?]+",
+    "track": "commercial",
+    "entityIds": ["orienspace"],
+    "hosts": ["orienspace.com"]
+  },
+  {
+    "id": "expace",
+    "name": {
+      "en": "Kuaizhou Aerospace",
+      "zh": "快舟航天"
+    },
+    "url": null,
+    "kind": "html",
+    "articlePattern": "",
+    "track": "national",
+    "entityIds": ["expace"],
+    "hosts": [""],
+    "enabled": false,
+    "reason": "Official news endpoint awaits verification / 官方新闻入口待核实"
+  },
+  {
+    "id": "china-rocket",
+    "name": {
+      "en": "China Rocket",
+      "zh": "中国火箭"
+    },
+    "url": null,
+    "kind": "html",
+    "articlePattern": "",
+    "track": "national",
+    "entityIds": ["china-rocket"],
+    "hosts": [""],
+    "enabled": false,
+    "reason": "Official news endpoint awaits verification / 官方新闻入口待核实"
+  },
+  {
+    "id": "skyroot",
+    "name": {
+      "en": "Skyroot Aerospace",
+      "zh": "Skyroot Aerospace"
+    },
+    "url": "https://www.skyroot.in/newsroom",
+    "kind": "html",
+    "articlePattern": "/newsroom/[^/?]+",
+    "track": "commercial",
+    "entityIds": ["skyroot"],
+    "hosts": ["skyroot.in"]
+  },
+  {
+    "id": "cnsa",
+    "name": {
+      "en": "CNSA",
+      "zh": "国家航天局"
+    },
+    "url": "https://www.cnsa.gov.cn/",
+    "kind": "html",
+    "articlePattern": "/n6758823/n6758838/c\\d+/content\\.html",
+    "track": "national",
+    "entityIds": ["china"],
+    "hosts": ["cnsa.gov.cn"]
+  },
+  {
+    "id": "cmsa",
+    "name": {
+      "en": "CMSA",
+      "zh": "中国载人航天工程办公室"
+    },
+    "url": "https://www.cmse.gov.cn/xwzx/zhxw/",
+    "kind": "html",
+    "articlePattern": "/xwzx/\\d{6}/t\\d{8}_\\d+\\.html",
+    "track": "national",
+    "entityIds": ["china"],
+    "hosts": ["cmse.gov.cn"]
+  },
+  {
+    "id": "nasa",
+    "name": {
+      "en": "NASA",
+      "zh": "NASA"
+    },
+    "url": "https://www.nasa.gov/news-release/feed/",
+    "kind": "feed",
+    "articlePattern": "nasa\\.gov/(?!image-article/|image-detail/|gallery/)",
+    "track": "national",
+    "entityIds": ["usa"],
+    "hosts": ["nasa.gov", "science.nasa.gov"]
+  },
+  {
+    "id": "esa",
+    "name": {
+      "en": "ESA",
+      "zh": "欧洲航天局"
+    },
+    "url": "https://www.esa.int/rss/latest-news-homepage.rss",
+    "kind": "feed",
+    "articlePattern": "esa\\.int/(articles|media|ESA_Multimedia|Science_Exploration|Applications|Enabling_Support)/",
+    "track": "national",
+    "entityIds": ["europe"],
+    "hosts": ["esa.int"]
+  },
+  {
+    "id": "jaxa",
+    "name": {
+      "en": "JAXA",
+      "zh": "日本宇宙航空研究开发机构"
+    },
+    "url": "https://global.jaxa.jp/rss/press.rdf",
+    "kind": "feed",
+    "articlePattern": "/press/\\d{4}/",
+    "track": "national",
+    "entityIds": ["japan"],
+    "hosts": ["global.jaxa.jp", "jaxa.jp"]
+  },
+  {
+    "id": "isro",
+    "name": {
+      "en": "ISRO",
+      "zh": "印度空间研究组织"
+    },
+    "url": "https://www.isro.gov.in/",
+    "kind": "html",
+    "articlePattern": "/[^/]+\\.html$",
+    "track": "national",
+    "entityIds": ["india"],
+    "hosts": ["isro.gov.in"],
+    "titlePattern": "launch|mission|satellite|orbit|gaganyaan|PSLV|GSLV|LVM|test|spacecraft"
+  },
+  {
+    "id": "roscosmos",
+    "name": {
+      "en": "Roscosmos",
+      "zh": "俄罗斯国家航天集团"
+    },
+    "url": "https://www.roscosmos.ru/news/",
+    "kind": "html",
+    "articlePattern": "/\\d{4,}/",
+    "track": "national",
+    "entityIds": ["russia"],
+    "hosts": ["roscosmos.ru"]
+  }
+]

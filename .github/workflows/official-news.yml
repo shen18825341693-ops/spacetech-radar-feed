@@ -1,0 +1,56 @@
+name: Official space news sync
+on:
+  schedule:
+    - cron: "17 0,8,16 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/official-news.yml"
+      - "scripts/sync-news.mjs"
+      - "scripts/news/**"
+      - "data/news-sources.json"
+      - "src/lib/ingest.ts"
+permissions:
+  contents: read
+concurrency:
+  group: official-news-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Check parsers and merge rules
+        run: |
+          python3 -m unittest discover -s scripts/news -p 'test_*.py'
+          node --test scripts/news/*.test.mjs
+      - name: Collect official headlines
+        id: collect
+        continue-on-error: true
+        run: node scripts/sync-news.mjs
+      - name: Publish validated data
+        run: |
+          node scripts/news/validate.mjs
+          git config user.name 'spacetech-radar-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add public/data/official-news.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'data: refresh official space headlines'
+          # A concurrent editorial update must never be overwritten.
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Report total source failure
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo 'No source succeeded. Last good headlines were retained. See the persisted source status.'
+          exit 1
