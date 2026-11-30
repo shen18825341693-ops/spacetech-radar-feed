@@ -32,3 +32,11 @@ export function mergeNewsItems(
       a.url.localeCompare(b.url),
   );
 }
+
+/** Rank every parsed candidate before applying per-source limits; publisher order is arbitrary. */
+export function selectNewsCandidates(
+  incoming: Omit<import("../data/schema").NewsItem, "id">[],
+  limit = 20,
+) {
+  return mergeNewsItems([], incoming).slice(0, limit);
+}

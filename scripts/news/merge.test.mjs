@@ -43,3 +43,19 @@ test("source publication date takes priority over discovery date", () => {
     ["2026-11-25", "2025-01-01", null],
   );
 });
+test("a recent record at the end of a publisher response is retained before source limits", async () => {
+  const { selectNewsCandidates } = await import("../../src/lib/ingest.ts");
+  const old = Array.from({ length: 20 }, (_, i) => ({
+    ...item,
+    url: "https://www.nasa.gov/news-release/old-" + i,
+    publishedDate: "2025-01-01",
+  }));
+  const latest = {
+    ...item,
+    url: "https://www.nasa.gov/news-release/latest",
+    publishedDate: "2026-11-30",
+  };
+  const selected = selectNewsCandidates([...old, latest], 20);
+  assert.equal(selected.length, 20);
+  assert.equal(selected[0].url, latest.url);
+});

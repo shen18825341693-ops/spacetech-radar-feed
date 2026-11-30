@@ -65,6 +65,11 @@ def extract(text, kind):
         data=json.loads(text)
         if not isinstance(data,list): raise ValueError('Expected SpaceX update list')
         return [{'title':clean(x['title']), 'url':'https://www.spacex.com/updates/#'+quote(x['updateId'],safe='-'), 'publishedDate':iso_date(x.get('date'))} for x in data if x.get('title') and x.get('updateId')]
+    if kind == 'spacex-missions':
+        from urllib.parse import quote
+        data=json.loads(text)
+        if not isinstance(data,list): raise ValueError('Expected SpaceX mission list')
+        return [{'title':clean(x['title']), 'url':'https://www.spacex.com/launches/'+quote(x['link'],safe='-'), 'publishedDate':iso_date(x.get('launchDate')), 'dateKind':'mission', 'missionPhase':'planned' if x.get('missionStatus')=='upcoming' else 'listed'} for x in data if x.get('title') and x.get('link') and x.get('launchDate')]
     if kind == 'feed':
         root = ET.fromstring(text)
         result=[]

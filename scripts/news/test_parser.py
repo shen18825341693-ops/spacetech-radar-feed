@@ -15,6 +15,12 @@ class ParserTests(unittest.TestCase):
  def test_mission_date_in_headline_is_not_publication(self):
   item=p.extract('<article><span class="date">26.10.2026</span><a href="/news/mission-on-december-17-2026">Mission launches December 17, 2026</a></article>','html')[0]
   self.assertEqual(item['publishedDate'],'2026-10-26')
+ def test_spacex_mission_dates_do_not_become_publication_or_success_claims(self):
+  import json
+  data=[dict(title='NG-25 Mission',link='ng25',launchDate='2026-11-29',missionStatus='final'),dict(title='Upcoming mission',link='next',launchDate='2026-12-04',missionStatus='upcoming')]
+  result=p.extract(json.dumps(data),'spacex-missions')
+  self.assertEqual(result[0]['dateKind'],'mission');self.assertEqual(result[0]['missionPhase'],'listed');self.assertNotIn('success',str(result))
+  self.assertEqual(result[1]['missionPhase'],'planned');self.assertEqual(result[0]['url'],'https://www.spacex.com/launches/ng25')
  def test_invalid_xml_and_script_content(self):
   with self.assertRaises(Exception):p.extract('<rss>broken','feed')
   self.assertEqual(p.extract('<a href="/news/a">Actual title<script>ignore me</script></a>','html')[0]['title'],'Actual title')

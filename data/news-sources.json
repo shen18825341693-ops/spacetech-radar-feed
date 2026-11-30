@@ -2,15 +2,56 @@
   {
     "id": "spacex",
     "name": {
-      "en": "SpaceX",
-      "zh": "SpaceX"
+      "en": "SpaceX · company updates",
+      "zh": "SpaceX · 公司公告"
     },
     "url": "https://content.spacex.com/api/spacex-website/updates",
     "kind": "spacex",
     "articlePattern": "spacex\\.com/updates/#",
     "track": "commercial",
     "entityIds": ["spacex"],
-    "hosts": ["content.spacex.com", "spacex.com"]
+    "hosts": ["content.spacex.com", "spacex.com"],
+    "coverage": {
+      "en": "Official Updates only; excludes X posts and mission pages.",
+      "zh": "仅官网 Updates 公告；不包含 X 帖子和任务页。"
+    }
+  },
+  {
+    "id": "spacex-missions",
+    "name": {
+      "en": "SpaceX · launch missions",
+      "zh": "SpaceX · 发射任务"
+    },
+    "url": "https://content.spacex.com/api/spacex-website/launches-page-tiles",
+    "kind": "spacex-missions",
+    "articlePattern": "spacex\\.com/launches/[^/?]+",
+    "track": "commercial",
+    "entityIds": ["spacex"],
+    "hosts": ["content.spacex.com", "spacex.com"],
+    "maxBytes": 6500000,
+    "dateKind": "mission",
+    "limit": 20,
+    "coverage": {
+      "en": "Official mission pages; dates are mission dates, not publication dates. A listed mission does not establish launch success.",
+      "zh": "官网任务页；日期为任务日期，不是发布日期。列有任务不代表已成功发射。"
+    }
+  },
+  {
+    "id": "spacex-investor",
+    "name": {
+      "en": "SpaceX · investor updates",
+      "zh": "SpaceX · 投资者公告"
+    },
+    "url": "https://ir.spacex.com/updates/",
+    "kind": "html",
+    "articlePattern": "ir\\.spacex\\.com/updates/(?!default|index)[^/?]+",
+    "track": "commercial",
+    "entityIds": ["spacex"],
+    "hosts": ["ir.spacex.com"],
+    "coverage": {
+      "en": "Official investor update page. Access failures are reported; not a complete regulatory or X feed.",
+      "zh": "官方投资者公告页；访问失败会明确显示，不代表完整监管公告或 X 动态。"
+    }
   },
   {
     "id": "rocket-lab",

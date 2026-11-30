@@ -21,6 +21,8 @@ for (const item of feed.items) {
   assert.equal(new URL(item.url).protocol, "https:");
   assert.ok(source.hosts.includes(new URL(item.url).hostname.replace(/^www\./, "")));
   assert.equal(item.track, source.track);
+  assert.ok(item.dateKind === undefined || item.dateKind === "mission");
+  if (item.dateKind === "mission") assert.ok(["planned", "listed"].includes(item.missionPhase));
   assert.ok(item.title.length >= 12 && item.title.length <= 400);
   assert.ok(Number.isFinite(Date.parse(item.firstSeenAtUtc)));
   assert.ok(item.publishedDate === null || /^\d{4}-\d{2}-\d{2}$/.test(item.publishedDate));

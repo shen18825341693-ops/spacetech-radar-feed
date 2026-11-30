@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { readFile, writeFile, mkdir, rename } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
-import { normalizeNewsUrl, mergeNewsItems } from "../src/lib/ingest.ts";
+import { normalizeNewsUrl, mergeNewsItems, selectNewsCandidates } from "../src/lib/ingest.ts";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const config = JSON.parse(await readFile(root + "data/news-sources.json", "utf8"));
@@ -18,7 +18,7 @@ if (previous && (previous.schemaVersion !== 1 || !Array.isArray(previous.items))
 const now = new Date().toISOString();
 const agent = "SpaceTechRadar/1.0 (+https://github.com/shen18825341693-ops/spacetech-radar)";
 const robots = new Map();
-async function request(url, headers = {}) {
+async function request(url, headers = {}, maxBytes = 3000000) {
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
       const r = await fetch(url, {
@@ -28,7 +28,7 @@ async function request(url, headers = {}) {
       if (r.status === 304) return { notModified: true, headers: r.headers, url: r.url };
       if (!r.ok) throw Error("HTTP " + r.status);
       const b = await r.arrayBuffer();
-      if (b.byteLength > 3000000) throw Error("Source exceeds 3 MB limit");
+      if (b.byteLength > maxBytes) throw Error("Source exceeds configured size limit");
       const charset =
         r.headers.get("content-type")?.match(/charset=["']?([^;"' ]+)/i)?.[1] || "utf-8";
       return { text: new TextDecoder(charset).decode(b), headers: r.headers, url: r.url };
@@ -67,6 +67,8 @@ async function allowed(url) {
 const adapterRevision = createHash("sha256")
   .update(JSON.stringify(config))
   .update(await readFile(root + "scripts/news/parse-source.py"))
+  .update(await readFile(root + "src/lib/ingest.ts"))
+  .update(await readFile(fileURLToPath(import.meta.url)))
   .digest("hex");
 const oldSources = new Map((previous?.sources || []).map((s) => [s.id, s]));
 const incoming = [];
@@ -78,6 +80,8 @@ async function check(source) {
     track: source.track,
     entityIds: source.entityIds,
     url: source.url,
+    ...(source.coverage ? { coverage: source.coverage } : {}),
+    ...(source.dateKind ? { dateKind: source.dateKind } : {}),
     lastAttemptAtUtc: now,
     lastSuccessAtUtc: old?.lastSuccessAtUtc ?? null,
   };
@@ -94,7 +98,7 @@ async function check(source) {
     if (old?.adapterRevision === adapterRevision && old?.etag) headers["If-None-Match"] = old.etag;
     if (old?.adapterRevision === adapterRevision && old?.lastModified)
       headers["If-Modified-Since"] = old.lastModified;
-    const r = await request(source.url, headers);
+    const r = await request(source.url, headers, Math.min(source.maxBytes || 3000000, 8000000));
     if (r.notModified && !old?.lastSuccessAtUtc)
       throw Error("304 without a saved successful result");
     if (!r.notModified) {
@@ -127,13 +131,20 @@ async function check(source) {
         if (source.titlePattern && !new RegExp(source.titlePattern, "i").test(title)) continue;
         if (
           entry.publishedDate &&
-          (entry.publishedDate > now.slice(0, 10) || entry.publishedDate < "2024-01-01")
+          (entry.publishedDate >
+            (entry.dateKind === "mission"
+              ? new Date(Date.parse(now) + 31 * 86400000).toISOString().slice(0, 10)
+              : now.slice(0, 10)) ||
+            entry.publishedDate < "2024-01-01")
         )
           continue;
         const item = {
           url,
           title,
           publishedDate: entry.publishedDate ?? null,
+          ...(entry.dateKind === "mission"
+            ? { dateKind: "mission", missionPhase: entry.missionPhase }
+            : {}),
           sourceId: source.id,
           track: source.track,
           entityIds: source.entityIds,
@@ -145,7 +156,7 @@ async function check(source) {
           selected.set(url, item);
       }
       if (!selected.size) throw Error("No matching headlines; parser or access needs review");
-      incoming.push(...[...selected.values()].slice(0, 20));
+      incoming.push(...selectNewsCandidates([...selected.values()], source.limit || 20));
     }
     return {
       ...base,
@@ -179,6 +190,29 @@ await Promise.all(
 );
 const items = mergeNewsItems(previous?.items ?? [], incoming).slice(0, 500);
 const good = results.filter((s) => s.status === "ok").length;
+const enrichedResults = results.map((source) => {
+  const saved = items.filter((item) => item.sourceId === source.id);
+  return {
+    ...source,
+    collectedCount: saved.length,
+    newestItemDate:
+      saved
+        .map((item) => item.publishedDate || "")
+        .sort()
+        .at(-1) || null,
+    lastNewItemAtUtc:
+      saved
+        .map((item) => item.firstSeenAtUtc)
+        .sort()
+        .at(-1) || null,
+  };
+});
+const addedCount = items.filter((item) => item.firstSeenAtUtc === now).length;
+const lastNewItemAtUtc =
+  items
+    .map((item) => item.firstSeenAtUtc)
+    .sort()
+    .at(-1) || null;
 const data = {
   schemaVersion: 1,
   checkedAtUtc: now,
@@ -190,7 +224,9 @@ const data = {
         ? "partial"
         : "error",
   cadenceHours: 8,
-  sources: results,
+  sources: enrichedResults,
+  addedCount,
+  lastNewItemAtUtc,
   items,
 };
 await mkdir(root + "public/data", { recursive: true });

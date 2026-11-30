@@ -2,6 +2,6 @@
 
 Official public headlines checked every eight hours by GitHub Actions. No account credentials, paid API or LLM is used. This repository contains only the bounded news collector and public headline metadata. The website source remains private.
 
-The public website reads `public/data/official-news.json`. Dates are publisher dates when available and otherwise explicitly labeled discovery dates. Failed sources retain previous records and report their status. Coverage is partial, not a complete flight or financial dataset.
+The public website reads `public/data/official-news.json`. Publication dates, mission dates and discovery dates are explicitly distinguished. Publisher response order is never used to select the newest records. Failed sources retain previous records and report their status. Coverage is partial, not a complete flight or financial dataset.
 
 Collector code and source configuration are maintained in the private spacetech-radar main branch. Export updates with its `node scripts/export-news-runner.mjs ../spacetech-radar-feed`, review the allowlisted output, then commit and push here. The exporter never copies website source or Git history.
