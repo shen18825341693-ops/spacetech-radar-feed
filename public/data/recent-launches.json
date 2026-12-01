@@ -1,0 +1,514 @@
+{
+  "generatedAtUtc": "2026-12-01T10:32:13.272Z",
+  "checkedAtUtc": "2026-12-01T10:32:13.272Z",
+  "source": "Launch Library 2 (The Space Devs)",
+  "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
+  "windowDays": 30,
+  "status": "updated",
+  "launches": [
+    {
+      "id": "426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff",
+      "utc": "2026-11-02T16:41:00.000Z",
+      "outcome": "success",
+      "vehicle": "Electron",
+      "mission": "The Sea God Surveys (iQPS Launch 9)",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "id": 65,
+        "name": "Rocket Lab Launch Complex 1A",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.262833,
+        "lon": 177.864469
+      },
+      "url": "https://spacelaunchnow.me/launch/electron-the-sea-god-surveys-iqps-launch-9"
+    },
+    {
+      "id": "f3f201cd-0ff9-4ff7-9aaa-1d22c399c75a",
+      "utc": "2026-11-03T00:15:00.000Z",
+      "outcome": "success",
+      "vehicle": "Kinetica 2",
+      "mission": "SpaceSail Polar Group #17",
+      "provider": "CAS Space",
+      "track": "commercial",
+      "pad": {
+        "id": 244,
+        "name": "Launch Area 140",
+        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 40.81748,
+        "lon": 100.21939
+      },
+      "url": "https://spacelaunchnow.me/launch/kinetica-2-spacesail-polar-group-17"
+    },
+    {
+      "id": "711de6bc-f755-475b-a12f-ec5240da3a11",
+      "utc": "2026-11-05T15:58:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 2C",
+      "mission": "Yaogan 51-07 to 09",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 66,
+        "name": "Launch Complex 3 (LC-3/LA-1)",
+        "location": "Xichang Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 28.247059,
+        "lon": 102.029008
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-2c-yaogan-51-07-to-09"
+    },
+    {
+      "id": "e91d1da2-819b-4523-95bf-39ac7daa871d",
+      "utc": "2026-11-06T23:37:00.000Z",
+      "outcome": "success",
+      "vehicle": "Ceres-2",
+      "mission": "4 satellites",
+      "provider": "Galactic Energy",
+      "track": "commercial",
+      "pad": {
+        "id": 21,
+        "name": "Launch Area 95A",
+        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 40.969117,
+        "lon": 100.343333
+      },
+      "url": "https://spacelaunchnow.me/launch/ceres-2-4-satellites"
+    },
+    {
+      "id": "54d471e8-695c-4fa7-a3cf-dbd8b389e8ae",
+      "utc": "2026-11-07T00:48:42.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "USSF-432",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-432"
+    },
+    {
+      "id": "c476fea7-7814-4adb-91d1-98918bc2cc57",
+      "utc": "2026-11-07T13:22:00.000Z",
+      "outcome": "success",
+      "vehicle": "Soyuz 2.1b Fregat-M",
+      "mission": "Glonass-K1? (Kosmos 2621?)",
+      "provider": "Russian Space Forces",
+      "track": "national",
+      "pad": {
+        "id": 36,
+        "name": "43/3 (43L)",
+        "location": "Plesetsk Cosmodrome, Russian Federation",
+        "countryCode": "RU",
+        "lat": 62.9273,
+        "lon": 40.45
+      },
+      "url": "https://spacelaunchnow.me/launch/soyuz-21bfregat-glonass-k1-kosmos-2621"
+    },
+    {
+      "id": "a2423132-f965-423f-8b03-6891b775dc54",
+      "utc": "2026-11-08T20:24:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 12",
+      "mission": "SatNet LEO Group 29",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 219,
+        "name": "Commercial LC-2",
+        "location": "Wenchang Space Launch Site, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 19.59755,
+        "lon": 110.936481
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-12-satnet-leo-group-29"
+    },
+    {
+      "id": "d66590ab-b273-47ff-b85a-608b62851b4b",
+      "utc": "2026-11-11T11:41:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 2D",
+      "mission": "CAS Pathfinder-1",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 22,
+        "name": "Launch Area 94 (SLS-2 / 603)",
+        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 40.960482,
+        "lon": 100.298059
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-2d-cas-pathfinder-1"
+    },
+    {
+      "id": "6aa7b90b-e5ed-45d8-a52e-04fbf399d178",
+      "utc": "2026-11-12T04:36:30.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "USSF-627",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-627"
+    },
+    {
+      "id": "0f867f0c-5422-4d44-93b8-d7faaae7019b",
+      "utc": "2026-11-13T22:47:36.000Z",
+      "outcome": "success",
+      "vehicle": "Starship V3",
+      "mission": "Starlink Group 31-2 (Starship Flight 15)",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 235,
+        "name": "Orbital Launch Pad 2",
+        "location": "SpaceX Starbase, TX, USA",
+        "countryCode": "US",
+        "lat": 25.99677,
+        "lon": -97.15799
+      },
+      "url": "https://spacelaunchnow.me/launch/starship-starlink-group-31-2-starship-flight-15"
+    },
+    {
+      "id": "bff2fc91-eddd-4dfc-af26-ac0674cfab4d",
+      "utc": "2026-11-14T01:16:00.000Z",
+      "outcome": "success",
+      "vehicle": "Soyuz 2.1b Fregat-M",
+      "mission": "MKA Kinosputnik, KOEN and others",
+      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+      "track": "national",
+      "pad": {
+        "id": 83,
+        "name": "Cosmodrome Site 1S",
+        "location": "Vostochny Cosmodrome, Siberia, Russian Federation",
+        "countryCode": "RU",
+        "lat": 51.884395,
+        "lon": 128.333932
+      },
+      "url": "https://spacelaunchnow.me/launch/soyuz-21bfregat-m-mka-kinosputnik-koen-and-others"
+    },
+    {
+      "id": "db3500ac-965b-4ad8-b417-cb8d8d005586",
+      "utc": "2026-11-14T05:30:00.000Z",
+      "outcome": "success",
+      "vehicle": "Electron",
+      "mission": "The Mountain God Rises (iQPS Launch 10)",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "id": 65,
+        "name": "Rocket Lab Launch Complex 1A",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.262833,
+        "lon": 177.864469
+      },
+      "url": "https://spacelaunchnow.me/launch/electron-the-mountain-god-rises-iqps-launch-10"
+    },
+    {
+      "id": "ef9850ad-1096-425b-9d27-f7bbd186e61a",
+      "utc": "2026-11-15T17:40:30.000Z",
+      "outcome": "failure",
+      "vehicle": "Vulcan VC6L",
+      "mission": "Amazon Leo (LV-01)",
+      "provider": "United Launch Alliance",
+      "track": "commercial",
+      "pad": {
+        "id": 29,
+        "name": "Space Launch Complex 41",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "countryCode": "US",
+        "lat": 28.58341025,
+        "lon": -80.58303644
+      },
+      "url": "https://spacelaunchnow.me/launch/vulcan-vc6l-amazon-leo-lv-01"
+    },
+    {
+      "id": "e0a11eb1-0bda-4872-b36b-140247fd5c60",
+      "utc": "2026-11-18T22:51:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 2D",
+      "mission": "Shijian 24",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 25,
+        "name": "Launch Complex 9",
+        "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 38.863128,
+        "lon": 111.589567
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-2d-shijian-24"
+    },
+    {
+      "id": "a2975167-7c6f-4403-99e1-b40df17c8140",
+      "utc": "2026-11-20T11:59:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 8A",
+      "mission": "SatNet LEO Group 30",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 218,
+        "name": "Commercial LC-1",
+        "location": "Wenchang Space Launch Site, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 19.597275,
+        "lon": 110.930753
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-8a-satnet-leo-group-30"
+    },
+    {
+      "id": "76617033-4dc0-4448-b50c-e5b0d5a18539",
+      "utc": "2026-11-21T04:20:35.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "USSF-317",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-317"
+    },
+    {
+      "id": "951a341f-236b-42fe-a667-4ab2fcf36eac",
+      "utc": "2026-11-22T12:23:56.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "NROL-136",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-136"
+    },
+    {
+      "id": "8dd5de11-831b-445f-86f0-bffefe0550d9",
+      "utc": "2026-11-24T10:17:46.000Z",
+      "outcome": "success",
+      "vehicle": "Soyuz 2.1b",
+      "mission": "Progress MS-36 (97P)",
+      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+      "track": "national",
+      "pad": {
+        "id": 20,
+        "name": "31/6",
+        "location": "Baikonur Cosmodrome, Republic of Kazakhstan",
+        "countryCode": "KZ",
+        "lat": 45.996034,
+        "lon": 63.564003
+      },
+      "url": "https://spacelaunchnow.me/launch/soyuz-21b-progress-ms-36-97p"
+    },
+    {
+      "id": "7bdc412b-c965-4517-a131-f57a01189803",
+      "utc": "2026-11-24T11:14:52.000Z",
+      "outcome": "success",
+      "vehicle": "Ariane 64 Block 2",
+      "mission": "Amazon Leo (LE-04)",
+      "provider": "Arianespace",
+      "track": "national",
+      "pad": {
+        "id": 67,
+        "name": "Ariane Launch Area 4",
+        "location": "Guiana Space Centre, French Guiana",
+        "countryCode": "GF",
+        "lat": 5.256319,
+        "lon": -52.786838
+      },
+      "url": "https://spacelaunchnow.me/launch/ariane-64-block-2-amazon-leo-le-04"
+    },
+    {
+      "id": "460d9db7-eaf6-4cd9-b095-cff433534c09",
+      "utc": "2026-11-24T16:08:59.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "USSF-266",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-266"
+    },
+    {
+      "id": "c9605b67-8a53-4239-a8ae-577fe3b79799",
+      "utc": "2026-11-25T00:18:52.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 2F/G",
+      "mission": "Shenzhou 24",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 37,
+        "name": "Launch Area 91 (SLS-1 / 921)",
+        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 40.957893,
+        "lon": 100.290944
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-2fg-shenzhou-24"
+    },
+    {
+      "id": "b00f0e9a-48d6-4f26-9cb5-7d19169ff7c4",
+      "utc": "2026-11-26T09:38:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 2D",
+      "mission": "Yaogan 49 Group 01",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 66,
+        "name": "Launch Complex 3 (LC-3/LA-1)",
+        "location": "Xichang Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 28.247059,
+        "lon": 102.029008
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-2d-yaogan-49-group-01"
+    },
+    {
+      "id": "2093e4fc-ac8c-4296-a1b5-deececee6a72",
+      "utc": "2026-11-27T00:15:00.000Z",
+      "outcome": "success",
+      "vehicle": "Electron",
+      "mission": "Night Owls Never Sleep (StriX Launch 14)",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "id": 185,
+        "name": "Rocket Lab Launch Complex 1B",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.262833,
+        "lon": 177.864469
+      },
+      "url": "https://spacelaunchnow.me/launch/electron-night-owls-never-sleep-strix-launch-14"
+    },
+    {
+      "id": "a6421db3-7c8a-4cf7-a659-cec195140f7f",
+      "utc": "2026-11-27T13:05:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 6A",
+      "mission": "Yaogan 50-04",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 200,
+        "name": "Launch Complex 9A",
+        "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 38.8583,
+        "lon": 111.5802
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-6a-yaogan-50-04"
+    },
+    {
+      "id": "13270554-4bdb-42ae-916f-1bb54492204f",
+      "utc": "2026-11-29T03:53:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 6C",
+      "mission": "4 satellites",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 260,
+        "name": "Launch Complex 16 CZ-6C Pad",
+        "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 38.86913,
+        "lon": 111.57956
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-6c-4-satellites"
+    },
+    {
+      "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
+      "utc": "2026-11-29T15:47:23.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 80,
+        "name": "Space Launch Complex 40",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "countryCode": "US",
+        "lat": 28.56194122,
+        "lon": -80.57735736
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-cygnus-crs-2-ng-25-ss-james-jim-a"
+    },
+    {
+      "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
+      "utc": "2026-11-30T04:22:05.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "USSF-380",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-380"
+    },
+    {
+      "id": "8b46d360-6b3b-423f-9036-d5568e485624",
+      "utc": "2026-12-01T01:49:00.000Z",
+      "outcome": "success",
+      "vehicle": "Kinetica 1",
+      "mission": "Tiangang Group 01",
+      "provider": "CAS Space",
+      "track": "commercial",
+      "pad": {
+        "id": 259,
+        "name": "South China Sea (launch location 4)",
+        "location": "Haiyang Oriental Spaceport",
+        "countryCode": "CN",
+        "lat": 21.133333,
+        "lon": 112.683333
+      },
+      "url": "https://spacelaunchnow.me/launch/kinetica-1-tiangang-group-01"
+    }
+  ]
+}
