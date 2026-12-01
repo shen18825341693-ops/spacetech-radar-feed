@@ -1,7 +1,7 @@
 name: Annual statistics and recent launches
 on:
   schedule:
-    - cron: "43 */6 * * *"
+    - cron: "43 */2 * * *"
   workflow_dispatch:
   push:
     branches: [main]
