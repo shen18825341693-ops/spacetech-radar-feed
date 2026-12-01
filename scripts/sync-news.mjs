@@ -223,7 +223,7 @@ const data = {
       : good
         ? "partial"
         : "error",
-  cadenceHours: 4,
+  cadenceHours: 1,
   sources: enrichedResults,
   addedCount,
   lastNewItemAtUtc,
