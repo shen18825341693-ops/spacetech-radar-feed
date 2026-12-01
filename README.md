@@ -1,6 +1,6 @@
 # SpaceTech Radar public headline feed
 
-Official public headlines checked every eight hours by GitHub Actions. No account credentials, paid API or LLM is used. This repository contains only the bounded news collector and public headline metadata. The website source remains private.
+Official public headlines checked every four hours by GitHub Actions. No account credentials, paid API or LLM is used. This repository contains only the bounded news collector and public headline metadata. The website source remains private.
 
 The public website reads `public/data/official-news.json`. Publication dates, mission dates and discovery dates are explicitly distinguished. Publisher response order is never used to select the newest records. Failed sources retain previous records and report their status. Coverage is partial, not a complete flight or financial dataset.
 
