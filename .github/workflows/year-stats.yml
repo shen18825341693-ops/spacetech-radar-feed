@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/sync-year-stats.mjs", ".github/workflows/year-stats.yml"]
+    paths: ["scripts/sync-year-stats.mjs", "scripts/year-stats-core.mjs", "scripts/year-stats-core.test.mjs", ".github/workflows/year-stats.yml"]
 permissions:
   contents: read
 concurrency:
@@ -25,6 +25,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
+      - name: Validate aggregation rules
+        run: node --test scripts/year-stats-core.test.mjs
       - name: Read dated source snapshot
         id: source
         continue-on-error: true
