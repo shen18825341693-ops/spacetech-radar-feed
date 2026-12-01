@@ -10,4 +10,6 @@ Collector code and source configuration are maintained in the private spacetech-
 
 `public/data/recent-launches.json` lists completed orbital launches from the last 30 days (Launch Library 2, The Space Devs), refreshed every 2 hours together with the annual statistics. Each record keeps UTC time, outcome, vehicle, mission, provider, the site's national/commercial track and pad coordinates. Failures keep the previous file. The website merges it with its own reviewed launch ledger; ledger records win on the same date and launch site.
 
+`public/data/upcoming-launches.json` lists launches that have not finished yet, from six hours ago to 60 days ahead (Launch Library 2 statuses Go, TBC, TBD, Hold and In Flight), soonest first, up to 40 records, refreshed in the same 2-hourly run. Each record keeps the NET time in UTC, how precisely that time is known (`precision`: minute, hour, day, month…), the launch window, status, vehicle, mission, orbit, provider, track and pad coordinates. Failures keep the previous file.
+
 Schedules: official headlines every hour (`17 * * * *`), annual statistics and recent launches every 2 hours (`43 */2 * * *`). Launch Library 2 allows 15 anonymous requests per hour; each run uses about 2.
