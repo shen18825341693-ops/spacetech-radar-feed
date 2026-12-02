@@ -1,11 +1,34 @@
 {
-  "generatedAtUtc": "2026-12-02T18:43:50.154Z",
-  "checkedAtUtc": "2026-12-02T18:43:50.154Z",
+  "generatedAtUtc": "2026-12-02T20:43:42.767Z",
+  "checkedAtUtc": "2026-12-02T20:43:42.767Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
+    {
+      "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
+      "netUtc": "2026-12-02T21:00:00.000Z",
+      "windowStartUtc": "2026-12-02T21:00:00.000Z",
+      "windowEndUtc": "2026-12-02T21:00:00.000Z",
+      "precision": "day",
+      "status": "tbd",
+      "vehicle": "Soyuz 2.1b",
+      "mission": "16 x Rassvet-3",
+      "missionType": "Communications",
+      "orbit": "PO",
+      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+      "track": "national",
+      "pad": {
+        "name": "Unknown Pad",
+        "location": "Plesetsk Cosmodrome, Russian Federation",
+        "countryCode": "RU",
+        "lat": 62.925556,
+        "lon": 40.577778
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/soyuz-21b-16-x-rassvet-3-3"
+    },
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
       "netUtc": "2026-12-04T12:55:00.000Z",
@@ -97,6 +120,52 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/long-march-12-satnet-leo-group-tbd"
+    },
+    {
+      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+      "netUtc": "2026-12-10T13:50:00.000Z",
+      "windowStartUtc": "2026-12-10T13:50:00.000Z",
+      "windowEndUtc": "2026-12-10T15:53:00.000Z",
+      "precision": "minute",
+      "status": "tbc",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "NROL-53",
+      "missionType": "Government/Top Secret",
+      "orbit": "N/A",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-53"
+    },
+    {
+      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+      "netUtc": "2026-12-13T00:20:00.000Z",
+      "windowStartUtc": "2026-12-13T00:20:00.000Z",
+      "windowEndUtc": "2026-12-13T04:20:00.000Z",
+      "precision": "minute",
+      "status": "tbc",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "USSF-xxx (\"TH-4\")",
+      "missionType": "Government/Top Secret",
+      "orbit": "PO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-xxx-th-4"
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -856,75 +925,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/kairos-jsdf-sda-demonstration-satellite"
-    },
-    {
-      "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
-      "netUtc": "2027-01-29T00:00:00.000Z",
-      "windowStartUtc": "2027-01-29T00:00:00.000Z",
-      "windowEndUtc": "2027-01-29T00:00:00.000Z",
-      "precision": "day",
-      "status": "tbd",
-      "vehicle": "Electron",
-      "mission": "Aspera",
-      "missionType": "Astrophysics",
-      "orbit": "LEO",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.260881,
-        "lon": 177.865826
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/electron-aspera"
-    },
-    {
-      "id": "5276b922-e440-466b-9b19-5851a2d67e75",
-      "netUtc": "2027-01-31T00:00:00.000Z",
-      "windowStartUtc": "2027-01-31T00:00:00.000Z",
-      "windowEndUtc": "2027-01-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "SDA Tranche 2 Transport Layer F",
-      "missionType": "Government/Top Secret",
-      "orbit": "PO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-2-transport-layer-f"
-    },
-    {
-      "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
-      "netUtc": "2027-01-31T00:00:00.000Z",
-      "windowStartUtc": "2027-01-31T00:00:00.000Z",
-      "windowEndUtc": "2027-01-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "New Glenn",
-      "mission": "Blue Ring-1",
-      "missionType": "Space Situational Awareness",
-      "orbit": "GTO",
-      "provider": "Blue Origin",
-      "track": "commercial",
-      "pad": {
-        "name": "Launch Complex 36A",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "countryCode": "US",
-        "lat": 28.4705556,
-        "lon": -80.542194
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/new-glenn-blue-ring-1"
     }
   ]
 }
