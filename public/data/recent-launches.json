@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-02T14:43:40.253Z",
-  "checkedAtUtc": "2026-12-02T14:43:40.253Z",
+  "generatedAtUtc": "2026-12-02T16:43:39.948Z",
+  "checkedAtUtc": "2026-12-02T16:43:39.948Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff",
-      "utc": "2026-11-02T16:41:00.000Z",
-      "outcome": "success",
-      "vehicle": "Electron",
-      "mission": "The Sea God Surveys (iQPS Launch 9)",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "id": 65,
-        "name": "Rocket Lab Launch Complex 1A",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.262833,
-        "lon": 177.864469
-      },
-      "url": "https://spacelaunchnow.me/launch/electron-the-sea-god-surveys-iqps-launch-9"
-    },
     {
       "id": "f3f201cd-0ff9-4ff7-9aaa-1d22c399c75a",
       "utc": "2026-11-03T00:15:00.000Z",
@@ -509,6 +491,24 @@
         "lon": 112.683333
       },
       "url": "https://spacelaunchnow.me/launch/kinetica-1-tiangang-group-01"
+    },
+    {
+      "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
+      "utc": "2026-12-02T11:56:00.000Z",
+      "outcome": "success",
+      "vehicle": "Kuaizhou 11",
+      "mission": "DEAR-6 & DEAR-11",
+      "provider": "ExPace",
+      "track": "national",
+      "pad": {
+        "id": 21,
+        "name": "Launch Area 95A",
+        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 40.969117,
+        "lon": 100.343333
+      },
+      "url": "https://spacelaunchnow.me/launch/kuaizhou-11-dear-6-dear-11"
     }
   ]
 }

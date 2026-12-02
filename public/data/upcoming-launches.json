@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-02T14:43:41.260Z",
-  "checkedAtUtc": "2026-12-02T14:43:41.260Z",
+  "generatedAtUtc": "2026-12-02T16:43:41.829Z",
+  "checkedAtUtc": "2026-12-02T16:43:41.829Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
-      "netUtc": "2026-12-02T11:55:00.000Z",
-      "windowStartUtc": "2026-12-02T11:48:00.000Z",
-      "windowEndUtc": "2026-12-02T12:33:00.000Z",
-      "precision": "hour",
-      "status": "go",
-      "vehicle": "Kuaizhou 11",
-      "mission": "Unknown Payload",
-      "missionType": "Unknown",
-      "orbit": "N/A",
-      "provider": "ExPace",
-      "track": "national",
-      "pad": {
-        "name": "Launch Area 95A",
-        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 40.969117,
-        "lon": 100.343333
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/kuaizhou-11-unknown-payload"
-    },
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
       "netUtc": "2026-12-04T12:55:00.000Z",
@@ -925,6 +902,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-2-transport-layer-f"
+    },
+    {
+      "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
+      "netUtc": "2027-01-31T00:00:00.000Z",
+      "windowStartUtc": "2027-01-31T00:00:00.000Z",
+      "windowEndUtc": "2027-01-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "New Glenn",
+      "mission": "Blue Ring-1",
+      "missionType": "Space Situational Awareness",
+      "orbit": "GTO",
+      "provider": "Blue Origin",
+      "track": "commercial",
+      "pad": {
+        "name": "Launch Complex 36A",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "countryCode": "US",
+        "lat": 28.4705556,
+        "lon": -80.542194
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/new-glenn-blue-ring-1"
     }
   ]
 }
