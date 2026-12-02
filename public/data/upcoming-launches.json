@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-01T13:05:39.372Z",
-  "checkedAtUtc": "2026-12-01T13:05:39.372Z",
+  "generatedAtUtc": "2026-12-02T03:46:22.994Z",
+  "checkedAtUtc": "2026-12-02T03:46:22.994Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -30,29 +30,6 @@
       "url": "https://spacelaunchnow.me/launch/kuaizhou-11-unknown-payload"
     },
     {
-      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-      "netUtc": "2026-12-03T20:16:00.000Z",
-      "windowStartUtc": "2026-12-03T20:16:00.000Z",
-      "windowEndUtc": "2026-12-03T23:16:00.000Z",
-      "precision": "minute",
-      "status": "go",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "NROL-132",
-      "missionType": "Government/Top Secret",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-132"
-    },
-    {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
       "netUtc": "2026-12-04T12:55:00.000Z",
       "windowStartUtc": "2026-12-04T12:55:00.000Z",
@@ -74,6 +51,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-chorus"
+    },
+    {
+      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+      "netUtc": "2026-12-04T20:02:00.000Z",
+      "windowStartUtc": "2026-12-04T20:02:00.000Z",
+      "windowEndUtc": "2026-12-04T23:02:00.000Z",
+      "precision": "minute",
+      "status": "go",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "NROL-132",
+      "missionType": "Government/Top Secret",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-132"
     },
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -168,29 +168,6 @@
       "url": "https://spacelaunchnow.me/launch/vikram-i-nila-iii-scope"
     },
     {
-      "id": "c5783e2b-d458-4b99-9936-4043c236190b",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "quarter",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "SDA Tranche 1 Transport Layer F",
-      "missionType": "Government/Top Secret",
-      "orbit": "PO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-transport-layer-f"
-    },
-    {
       "id": "a8d8d683-3ab0-40ab-beb0-e66bb55afd91",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -235,6 +212,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/electron-iqps-launch-11"
+    },
+    {
+      "id": "c5783e2b-d458-4b99-9936-4043c236190b",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "quarter",
+      "status": "tbd",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "SDA Tranche 1 Transport Layer F",
+      "missionType": "Government/Top Secret",
+      "orbit": "PO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-transport-layer-f"
     },
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -628,29 +628,6 @@
       "url": "https://spacelaunchnow.me/launch/electron-blacksky-gen-3-7"
     },
     {
-      "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "quarter",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "SDA Tranche 1 Transport Layer D",
-      "missionType": "Government/Top Secret",
-      "orbit": "PO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-transport-layer-d"
-    },
-    {
       "id": "71489c66-8ecd-4610-9847-3620a543fd75",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -674,27 +651,27 @@
       "url": "https://spacelaunchnow.me/launch/haste-leidos-5"
     },
     {
-      "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
+      "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
       "windowEndUtc": "2026-12-31T00:00:00.000Z",
       "precision": "quarter",
       "status": "tbd",
-      "vehicle": "Spectrum",
-      "mission": "AT-Astra and Others (Spectrum Flight 3)",
-      "missionType": "Technology",
-      "orbit": "SSO",
-      "provider": "Isar Aerospace",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "SDA Tranche 1 Transport Layer D",
+      "missionType": "Government/Top Secret",
+      "orbit": "PO",
+      "provider": "SpaceX",
       "track": "commercial",
       "pad": {
-        "name": "Orbital Launch Pad",
-        "location": "Andøya Spaceport",
-        "countryCode": "NO",
-        "lat": 69.1084,
-        "lon": 15.5895
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
       },
       "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/spectrum-at-astra-and-others-spectrum-flight-3"
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-transport-layer-d"
     },
     {
       "id": "4c78e865-8f03-4f47-a081-b507da270d19",
@@ -925,6 +902,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/electron-aspera"
+    },
+    {
+      "id": "5276b922-e440-466b-9b19-5851a2d67e75",
+      "netUtc": "2027-01-31T00:00:00.000Z",
+      "windowStartUtc": "2027-01-31T00:00:00.000Z",
+      "windowEndUtc": "2027-01-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "SDA Tranche 2 Transport Layer F",
+      "missionType": "Government/Top Secret",
+      "orbit": "PO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-2-transport-layer-f"
     }
   ]
 }
