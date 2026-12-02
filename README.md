@@ -13,3 +13,7 @@ Collector code and source configuration are maintained in the private spacetech-
 `public/data/upcoming-launches.json` lists launches that have not finished yet, from six hours ago to 60 days ahead (Launch Library 2 statuses Go, TBC, TBD, Hold and In Flight), soonest first, up to 40 records, refreshed in the same 2-hourly run. Each record keeps the NET time in UTC, how precisely that time is known (`precision`: minute, hour, day, month…), the launch window, status, vehicle, mission, orbit, provider, track and pad coordinates. Failures keep the previous file.
 
 Schedules: official headlines every hour (`17 * * * *`), annual statistics and recent launches every 2 hours (`43 */2 * * *`). Launch Library 2 allows 15 anonymous requests per hour; each run uses about 2.
+
+## Scheduler
+
+GitHub's own `schedule:` runs are often delayed or skipped, so a Cloudflare Worker (`spacetech-radar-scheduler`, source in `scheduler/worker.js`) triggers the workflows on time: cron `17 * * * *` runs the official news sync, `43 */2 * * *` runs annual statistics with recent and upcoming launches. It needs a Worker secret `GITHUB_TOKEN`: a fine-grained token limited to this repository with **Actions: read and write**. The `schedule:` entries stay as a backup; both share one concurrency group, so overlapping runs queue instead of racing.
