@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-02T22:43:43.571Z",
-  "checkedAtUtc": "2026-12-02T22:43:43.571Z",
+  "generatedAtUtc": "2026-12-03T00:43:42.208Z",
+  "checkedAtUtc": "2026-12-03T00:43:42.208Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "f3f201cd-0ff9-4ff7-9aaa-1d22c399c75a",
-      "utc": "2026-11-03T00:15:00.000Z",
-      "outcome": "success",
-      "vehicle": "Kinetica 2",
-      "mission": "SpaceSail Polar Group #17",
-      "provider": "CAS Space",
-      "track": "commercial",
-      "pad": {
-        "id": 244,
-        "name": "Launch Area 140",
-        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 40.81748,
-        "lon": 100.21939
-      },
-      "url": "https://spacelaunchnow.me/launch/kinetica-2-spacesail-polar-group-17"
-    },
     {
       "id": "711de6bc-f755-475b-a12f-ec5240da3a11",
       "utc": "2026-11-05T15:58:00.000Z",
