@@ -1,7 +1,12 @@
 export const SOURCE_URL = "https://ll.thespacedevs.com/2.3.0/launches/";
+const FINAL_STATUSES = new Set([3, 4, 7]);
+// Includes payload deployed (9), which LL2 may use before a final result.
+const PENDING_STATUSES = new Set([1, 2, 5, 6, 8, 9]);
+const DAY_MS = 24 * 60 * 60 * 1000;
+
 // LL2's orbital sequence excludes suborbital flights and includes failed orbital attempts.
-export function summarizeLaunches(records, asOf) {
-  const seen = new Set(), sequences = new Set();
+function inspectLaunches(records, asOf) {
+  const seen = new Set(), sequences = new Set(), pending = [];
   let spacexAttempts = 0, chinaAttempts = 0;
   for (const l of records) {
     if (!l.id || seen.has(l.id)) throw Error("Duplicate or missing launch ID");
@@ -9,8 +14,12 @@ export function summarizeLaunches(records, asOf) {
     if (!l.orbital_launch_attempt_count_year) continue;
     const n = l.orbital_launch_attempt_count_year;
     if (!Number.isInteger(n) || n < 1 || sequences.has(n)) throw Error("Invalid orbital sequence");
-    if (![3, 4, 7].includes(l.status?.id)) throw Error("Orbital result is not final");
-    if (!l.net?.startsWith("2026-") || l.net.slice(0, 10) > asOf) throw Error("Date outside cutoff");
+    const netMs = Date.parse(l.net);
+    if (!Number.isFinite(netMs) || !l.net?.startsWith("2026-") || l.net.slice(0, 10) > asOf) throw Error("Date outside cutoff");
+    if (!FINAL_STATUSES.has(l.status?.id)) {
+      if (!PENDING_STATUSES.has(l.status?.id)) throw Error("Unknown orbital launch status");
+      pending.push({ sequence: n, netMs });
+    }
     if (!l.launch_service_provider?.id || !l.pad?.country?.alpha_2_code) throw Error("Missing attribution");
     sequences.add(n);
     if (l.launch_service_provider.id === 121) spacexAttempts++;
@@ -18,7 +27,26 @@ export function summarizeLaunches(records, asOf) {
     if (l.pad.country.alpha_2_code === "CN") chinaAttempts++;
   }
   if (!sequences.size || Math.max(...sequences) !== sequences.size) throw Error("Incomplete orbital sequence");
-  return { asOf, orbitalAttempts: sequences.size, spacexAttempts, chinaAttempts };
+  return { totals: { asOf, orbitalAttempts: sequences.size, spacexAttempts, chinaAttempts }, pending };
+}
+export function summarizeLaunches(records, asOf) {
+  const { totals, pending } = inspectLaunches(records, asOf);
+  if (pending.length) throw Error("Orbital result is not final");
+  return totals;
+}
+
+export function evaluateAnnualSnapshot(records, previous, now) {
+  const today = now.toISOString().slice(0, 10);
+  const asOf = new Date(Date.parse(today) - DAY_MS).toISOString().slice(0, 10);
+  const { totals, pending } = inspectLaunches(records, asOf);
+  validateSnapshot(totals, previous, today);
+  // A previously published result reverting to pending is not normal source lag.
+  if (pending.some(({ sequence }) => sequence <= previous.orbitalAttempts))
+    throw Error("Previously published orbital result is no longer final");
+  if (pending.some(({ netMs }) => now.getTime() - netMs >= 2 * DAY_MS))
+    throw Error("Orbital result is still pending after 48 hours");
+  // Never advance the published snapshot while any result remains unresolved.
+  return pending.length ? { pendingLaunchCount: pending.length } : { totals };
 }
 export function validateSnapshot(next, previous, today) {
   if (next.asOf < previous.asOf || next.asOf >= today ||
