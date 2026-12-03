@@ -3,7 +3,7 @@
   "fromDate": "2026-11-30",
   "toDate": "2026-12-06",
   "final": false,
-  "updatedAtUtc": "2026-12-03T18:43:43.265Z",
+  "updatedAtUtc": "2026-12-03T20:43:49.813Z",
   "launches": [
     {
       "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
@@ -79,6 +79,32 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat",
+      "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat",
+      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-03",
+      "firstSeenAtUtc": "2026-12-03T20:18:07.215Z"
+    },
+    {
+      "id": "https://www.spacex.com/launches/oneweblaunch21",
+      "url": "https://www.spacex.com/launches/oneweblaunch21",
+      "title": "OneWeb Launch 21 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-06",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-03T19:17:56.747Z"
+    },
     {
       "id": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project",
       "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project",
@@ -538,32 +564,6 @@
       ],
       "publishedDate": "2026-11-30",
       "firstSeenAtUtc": "2026-12-01T02:20:34.675Z"
-    },
-    {
-      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-spacecraft-in-rectangular-orbit-around-target-asteroids",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-spacecraft-in-rectangular-orbit-around-target-asteroids",
-      "title": "Hera spacecraft in ‘rectangular orbit’ around target asteroids",
-      "sourceId": "esa",
-      "track": "national",
-      "entityIds": [
-        "europe"
-      ],
-      "publishedDate": "2026-11-11",
-      "firstSeenAtUtc": "2026-12-01T02:20:34.675Z"
-    },
-    {
-      "id": "https://www.spacex.com/launches/mdachorus",
-      "url": "https://www.spacex.com/launches/mdachorus",
-      "title": "MDA Space – MDA CHORUS Mission",
-      "sourceId": "spacex-missions",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-04",
-      "dateKind": "mission",
-      "missionPhase": "planned",
-      "firstSeenAtUtc": "2026-11-30T07:51:13.321Z"
     }
   ]
 }

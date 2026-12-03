@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-03T18:43:41.598Z",
-  "checkedAtUtc": "2026-12-03T18:43:41.598Z",
+  "generatedAtUtc": "2026-12-03T20:43:45.593Z",
+  "checkedAtUtc": "2026-12-03T20:43:45.593Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -54,11 +54,11 @@
     },
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-      "netUtc": "2026-12-06T15:44:00.000Z",
-      "windowStartUtc": "2026-12-06T15:44:00.000Z",
-      "windowEndUtc": "2026-12-06T16:48:00.000Z",
+      "netUtc": "2026-12-06T15:54:00.000Z",
+      "windowStartUtc": "2026-12-06T15:54:00.000Z",
+      "windowEndUtc": "2026-12-06T15:54:00.000Z",
       "precision": "minute",
-      "status": "tbc",
+      "status": "go",
       "vehicle": "Falcon 9 Block 5",
       "mission": "OneWeb 21",
       "missionType": "Communications",
@@ -166,6 +166,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/ariane-62-metop-sg-b1"
+    },
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "Starship V3",
+      "mission": "Starlink Group 31-3 (Starship Flight 16)",
+      "missionType": "Communications",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Orbital Launch Pad 2",
+        "location": "SpaceX Starbase, TX, USA",
+        "countryCode": "US",
+        "lat": 25.99677,
+        "lon": -97.15799
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/starship-starlink-group-31-3-starship-flight-16"
     },
     {
       "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
@@ -902,29 +925,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/kairos-jsdf-sda-demonstration-satellite"
-    },
-    {
-      "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
-      "netUtc": "2027-01-29T00:00:00.000Z",
-      "windowStartUtc": "2027-01-29T00:00:00.000Z",
-      "windowEndUtc": "2027-01-29T00:00:00.000Z",
-      "precision": "day",
-      "status": "tbd",
-      "vehicle": "Electron",
-      "mission": "Aspera",
-      "missionType": "Astrophysics",
-      "orbit": "LEO",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.260881,
-        "lon": 177.865826
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/electron-aspera"
     }
   ]
 }
