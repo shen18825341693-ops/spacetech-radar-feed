@@ -1,0 +1,653 @@
+{
+  "week": "2026-w48",
+  "fromDate": "2026-11-23",
+  "toDate": "2026-11-29",
+  "final": true,
+  "updatedAtUtc": "2026-12-03T16:49:27.399Z",
+  "launches": [
+    {
+      "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
+      "utc": "2026-11-29T15:47:23.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 80,
+        "name": "Space Launch Complex 40",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "countryCode": "US",
+        "lat": 28.56194122,
+        "lon": -80.57735736
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-cygnus-crs-2-ng-25-ss-james-jim-a"
+    },
+    {
+      "id": "13270554-4bdb-42ae-916f-1bb54492204f",
+      "utc": "2026-11-29T03:53:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 6C",
+      "mission": "4 satellites",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 260,
+        "name": "Launch Complex 16 CZ-6C Pad",
+        "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 38.86913,
+        "lon": 111.57956
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-6c-4-satellites"
+    },
+    {
+      "id": "a6421db3-7c8a-4cf7-a659-cec195140f7f",
+      "utc": "2026-11-27T13:05:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 6A",
+      "mission": "Yaogan 50-04",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 200,
+        "name": "Launch Complex 9A",
+        "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 38.8583,
+        "lon": 111.5802
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-6a-yaogan-50-04"
+    },
+    {
+      "id": "2093e4fc-ac8c-4296-a1b5-deececee6a72",
+      "utc": "2026-11-27T00:15:00.000Z",
+      "outcome": "success",
+      "vehicle": "Electron",
+      "mission": "Night Owls Never Sleep (StriX Launch 14)",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "id": 185,
+        "name": "Rocket Lab Launch Complex 1B",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.262833,
+        "lon": 177.864469
+      },
+      "url": "https://spacelaunchnow.me/launch/electron-night-owls-never-sleep-strix-launch-14"
+    },
+    {
+      "id": "b00f0e9a-48d6-4f26-9cb5-7d19169ff7c4",
+      "utc": "2026-11-26T09:38:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 2D",
+      "mission": "Yaogan 49 Group 01",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 66,
+        "name": "Launch Complex 3 (LC-3/LA-1)",
+        "location": "Xichang Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 28.247059,
+        "lon": 102.029008
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-2d-yaogan-49-group-01"
+    },
+    {
+      "id": "c9605b67-8a53-4239-a8ae-577fe3b79799",
+      "utc": "2026-11-25T00:18:52.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 2F/G",
+      "mission": "Shenzhou 24",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 37,
+        "name": "Launch Area 91 (SLS-1 / 921)",
+        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 40.957893,
+        "lon": 100.290944
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-2fg-shenzhou-24"
+    },
+    {
+      "id": "460d9db7-eaf6-4cd9-b095-cff433534c09",
+      "utc": "2026-11-24T16:08:59.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "USSF-266",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-266"
+    },
+    {
+      "id": "7bdc412b-c965-4517-a131-f57a01189803",
+      "utc": "2026-11-24T11:14:52.000Z",
+      "outcome": "success",
+      "vehicle": "Ariane 64 Block 2",
+      "mission": "Amazon Leo (LE-04)",
+      "provider": "Arianespace",
+      "track": "national",
+      "pad": {
+        "id": 67,
+        "name": "Ariane Launch Area 4",
+        "location": "Guiana Space Centre, French Guiana",
+        "countryCode": "GF",
+        "lat": 5.256319,
+        "lon": -52.786838
+      },
+      "url": "https://spacelaunchnow.me/launch/ariane-64-block-2-amazon-leo-le-04"
+    },
+    {
+      "id": "8dd5de11-831b-445f-86f0-bffefe0550d9",
+      "utc": "2026-11-24T10:17:46.000Z",
+      "outcome": "success",
+      "vehicle": "Soyuz 2.1b",
+      "mission": "Progress MS-36 (97P)",
+      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+      "track": "national",
+      "pad": {
+        "id": 20,
+        "name": "31/6",
+        "location": "Baikonur Cosmodrome, Republic of Kazakhstan",
+        "countryCode": "KZ",
+        "lat": 45.996034,
+        "lon": 63.564003
+      },
+      "url": "https://spacelaunchnow.me/launch/soyuz-21b-progress-ms-36-97p"
+    }
+  ],
+  "news": [
+    {
+      "id": "https://www.cmse.gov.cn/xwzx/202611/t20261129_57954.html",
+      "url": "https://www.cmse.gov.cn/xwzx/202611/t20261129_57954.html",
+      "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
+      "sourceId": "cmsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": "2026-11-29",
+      "firstSeenAtUtc": "2026-11-29T16:58:52.593Z"
+    },
+    {
+      "id": "https://www.cmse.gov.cn/xwzx/202611/t20261128_57906.html",
+      "url": "https://www.cmse.gov.cn/xwzx/202611/t20261128_57906.html",
+      "title": "巴基斯坦总理和国防军司令兼陆军参谋长同正在中国空间站执行任务的巴方航天员天地通话",
+      "sourceId": "cmsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": "2026-11-28",
+      "firstSeenAtUtc": "2026-11-28T16:55:57.881Z"
+    },
+    {
+      "id": "https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html",
+      "url": "https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html",
+      "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
+      "sourceId": "cmsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": "2026-11-28",
+      "firstSeenAtUtc": "2026-11-28T16:55:57.881Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#building-the-future",
+      "url": "https://www.spacex.com/updates/#building-the-future",
+      "title": "Building the Future",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-11-12",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#starship-catch",
+      "url": "https://www.spacex.com/updates/#starship-catch",
+      "title": "Returning Starship to the Launch Site",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-11-07",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#starlink-mobile-spectrum",
+      "url": "https://www.spacex.com/updates/#starlink-mobile-spectrum",
+      "title": "BUILDING THE WORLD’S MOST ADVANCED MOBILE NETWORK",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-10-08",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#orbital-starship",
+      "url": "https://www.spacex.com/updates/#orbital-starship",
+      "title": "Starship to Orbit",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-09-15",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#terafab",
+      "url": "https://www.spacex.com/updates/#terafab",
+      "title": "Breaking Ground on Terafab in Texas",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-08-06",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#first-starship-interplanetary-mission",
+      "url": "https://www.spacex.com/updates/#first-starship-interplanetary-mission",
+      "title": "FIRST STARSHIP INTERPLANETARY HUMAN SPACEFLIGHT MISSION",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-05-21",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#xai-joins-spacex",
+      "url": "https://www.spacex.com/updates/#xai-joins-spacex",
+      "title": "xAI joins SpaceX to Accelerate Humanity’s Future",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-02-02",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#moon-and-beyond",
+      "url": "https://www.spacex.com/updates/#moon-and-beyond",
+      "title": "To the Moon and Beyond",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2025-10-30",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#multiuser-spaceport",
+      "url": "https://www.spacex.com/updates/#multiuser-spaceport",
+      "title": "Evolving the Multi-User Spaceport",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2025-09-18",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#dtc-gen2-spectrum",
+      "url": "https://www.spacex.com/updates/#dtc-gen2-spectrum",
+      "title": "THE FUTURE OF STARLINK DIRECT TO CELL",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2025-09-08",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#building-starship",
+      "url": "https://www.spacex.com/updates/#building-starship",
+      "title": "FUTURE OF BUILDING STARSHIP",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2025-03-03",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#starships-fly",
+      "url": "https://www.spacex.com/updates/#starships-fly",
+      "title": "STARSHIPS ARE MEANT TO FLY",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2024-09-10",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#fram2",
+      "url": "https://www.spacex.com/updates/#fram2",
+      "title": "First Human Spaceflight to Fly Over Earth’s Polar Regions",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2024-08-12",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#starship-sonic-boom",
+      "url": "https://www.spacex.com/updates/#starship-sonic-boom",
+      "title": "STARSHIP’S SONIC BOOM",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2024-07-29",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#dragon-recovery-to-return-to-the-us-west-coast",
+      "url": "https://www.spacex.com/updates/#dragon-recovery-to-return-to-the-us-west-coast",
+      "title": "DRAGON RECOVERY TO RETURN TO THE U.S. WEST COAST",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2024-07-26",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#falcon-9-returns-to-flight",
+      "url": "https://www.spacex.com/updates/#falcon-9-returns-to-flight",
+      "title": "Falcon 9 Returns to Flight",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2024-07-25",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#flight-3-report",
+      "url": "https://www.spacex.com/updates/#flight-3-report",
+      "title": "ON THE PATH TO RAPID REUSABILITY",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2024-05-24",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#eva-suit",
+      "url": "https://www.spacex.com/updates/#eva-suit",
+      "title": "THE EXTRAVEHICULAR ACTIVITY (EVA) SUIT",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2024-05-04",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#make-life-multiplanetary",
+      "url": "https://www.spacex.com/updates/#make-life-multiplanetary",
+      "title": "TO MAKE LIFE MULTIPLANETARY",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2024-04-06",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#flight-2-report",
+      "url": "https://www.spacex.com/updates/#flight-2-report",
+      "title": "BUILDING ON THE SUCCESS OF STARSHIP’S SECOND FLIGHT TEST",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2024-02-26",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://astra.com/news/astras-comeback-for-the-ages",
+      "url": "https://astra.com/news/astras-comeback-for-the-ages",
+      "title": "Astra's Comeback for the Ages Astra",
+      "sourceId": "astra",
+      "track": "commercial",
+      "entityIds": [
+        "astra"
+      ],
+      "publishedDate": "2025-04-04",
+      "firstSeenAtUtc": "2026-11-28T04:39:39.545Z"
+    },
+    {
+      "id": "https://astra.com/news/interview-chris-kemp-and-ashlee-vance-on-whats-next-for-astra",
+      "url": "https://astra.com/news/interview-chris-kemp-and-ashlee-vance-on-whats-next-for-astra",
+      "title": "Interview: Chris Kemp and Ashlee Vance on what's next for Astra Astra",
+      "sourceId": "astra",
+      "track": "commercial",
+      "entityIds": [
+        "astra"
+      ],
+      "publishedDate": "2025-04-04",
+      "firstSeenAtUtc": "2026-11-28T04:39:39.545Z"
+    },
+    {
+      "id": "https://astra.com/news/astra-appoints-weston",
+      "url": "https://astra.com/news/astra-appoints-weston",
+      "title": "Astra Appoints Missile Defense Pioneer Dr. Alan Weston to Lead Rocket Program Astra",
+      "sourceId": "astra",
+      "track": "commercial",
+      "entityIds": [
+        "astra"
+      ],
+      "publishedDate": "2025-03-21",
+      "firstSeenAtUtc": "2026-11-28T04:39:39.545Z"
+    },
+    {
+      "id": "https://astra.com/news/dod-awards-astra-contract-44-mill",
+      "url": "https://astra.com/news/dod-awards-astra-contract-44-mill",
+      "title": "Department of Defense Awards Astra Contract Valued Up to $44 Million Astra",
+      "sourceId": "astra",
+      "track": "commercial",
+      "entityIds": [
+        "astra"
+      ],
+      "publishedDate": "2024-10-23",
+      "firstSeenAtUtc": "2026-11-28T04:39:39.545Z"
+    },
+    {
+      "id": "https://astra.com/news/closing-private",
+      "url": "https://astra.com/news/closing-private",
+      "title": "Astra Announces Closing of Take-Private Transaction Astra",
+      "sourceId": "astra",
+      "track": "commercial",
+      "entityIds": [
+        "astra"
+      ],
+      "publishedDate": "2024-07-18",
+      "firstSeenAtUtc": "2026-11-28T04:39:39.545Z"
+    },
+    {
+      "id": "https://astra.com/news/definitive-information-statement",
+      "url": "https://astra.com/news/definitive-information-statement",
+      "title": "Astra Space, Inc. Files Definitive Information Statement Astra",
+      "sourceId": "astra",
+      "track": "commercial",
+      "entityIds": [
+        "astra"
+      ],
+      "publishedDate": "2024-06-05",
+      "firstSeenAtUtc": "2026-11-28T04:39:39.545Z"
+    },
+    {
+      "id": "https://astra.com/news/astra-space-private",
+      "url": "https://astra.com/news/astra-space-private",
+      "title": "Astra Space, Inc. to be Taken Private Astra",
+      "sourceId": "astra",
+      "track": "commercial",
+      "entityIds": [
+        "astra"
+      ],
+      "publishedDate": "2024-03-07",
+      "firstSeenAtUtc": "2026-11-28T04:39:39.545Z"
+    },
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in",
+      "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in",
+      "title": "Shivelyuch Socked In",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-11-27",
+      "firstSeenAtUtc": "2026-11-28T04:37:38.384Z"
+    },
+    {
+      "id": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research",
+      "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research",
+      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-11-27",
+      "firstSeenAtUtc": "2026-11-28T04:37:38.384Z"
+    },
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island",
+      "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island",
+      "title": "Seeking Refuge on Resolution Island",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-11-26",
+      "firstSeenAtUtc": "2026-11-28T04:37:38.384Z"
+    },
+    {
+      "id": "https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026",
+      "url": "https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026",
+      "title": "Arianespace to launch Europe’s Metop-SGB1 weather satellite aboard Ariane 6 on 17 December 2026",
+      "sourceId": "arianespace",
+      "track": "national",
+      "entityIds": [
+        "arianespace"
+      ],
+      "publishedDate": "2026-11-25",
+      "firstSeenAtUtc": "2026-11-28T04:37:38.384Z"
+    },
+    {
+      "id": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus",
+      "url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus",
+      "title": "NASA Eyes Crop Candidates for Future Menus",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-11-25",
+      "firstSeenAtUtc": "2026-11-28T04:37:38.384Z"
+    },
+    {
+      "id": "https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard",
+      "url": "https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard",
+      "title": "Childhood, Career Come Full Circle for Budget Analyst at NASA Goddard",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-11-25",
+      "firstSeenAtUtc": "2026-11-28T04:37:38.384Z"
+    },
+    {
+      "id": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement",
+      "url": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement",
+      "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-11-25",
+      "firstSeenAtUtc": "2026-11-28T04:37:38.384Z"
+    },
+    {
+      "id": "https://www.spacepioneer.cc/news/detail/133",
+      "url": "https://www.spacepioneer.cc/news/detail/133",
+      "title": "稳中求进｜天兵科技完成“一箭36星”全流程试验验证，奠定规模化低成本组网发射基石",
+      "sourceId": "space-pioneer",
+      "track": "commercial",
+      "entityIds": [
+        "space-pioneer"
+      ],
+      "publishedDate": "2025-11-18",
+      "firstSeenAtUtc": "2026-11-28T04:37:38.384Z"
+    },
+    {
+      "id": "https://www.spacepioneer.cc/news/detail/132",
+      "url": "https://www.spacepioneer.cc/news/detail/132",
+      "title": "稳中求进！天兵科技一箭36星分离试验成功，大运力商业发射交付实现体系化升级",
+      "sourceId": "space-pioneer",
+      "track": "commercial",
+      "entityIds": [
+        "space-pioneer"
+      ],
+      "publishedDate": "2025-10-27",
+      "firstSeenAtUtc": "2026-11-28T04:37:38.384Z"
+    },
+    {
+      "id": "https://www.spacepioneer.cc/news/detail/131",
+      "url": "https://www.spacepioneer.cc/news/detail/131",
+      "title": "天兵科技完成近25亿元Pre-D轮和D轮融资，加速构建商业航天全产业链布局",
+      "sourceId": "space-pioneer",
+      "track": "commercial",
+      "entityIds": [
+        "space-pioneer"
+      ],
+      "publishedDate": "2025-10-09",
+      "firstSeenAtUtc": "2026-11-28T04:37:38.384Z"
+    }
+  ]
+}

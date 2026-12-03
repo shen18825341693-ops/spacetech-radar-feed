@@ -1,0 +1,567 @@
+{
+  "week": "2026-w49",
+  "fromDate": "2026-11-30",
+  "toDate": "2026-12-06",
+  "final": false,
+  "updatedAtUtc": "2026-12-03T16:49:27.399Z",
+  "launches": [
+    {
+      "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
+      "utc": "2026-12-03T04:00:00.000Z",
+      "outcome": "success",
+      "vehicle": "Soyuz 2.1b",
+      "mission": "16 x Rassvet-3",
+      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+      "track": "national",
+      "pad": {
+        "id": 36,
+        "name": "43/3 (43L)",
+        "location": "Plesetsk Cosmodrome, Russian Federation",
+        "countryCode": "RU",
+        "lat": 62.9273,
+        "lon": 40.45
+      },
+      "url": "https://spacelaunchnow.me/launch/soyuz-21b-16-x-rassvet-3-3"
+    },
+    {
+      "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
+      "utc": "2026-12-02T11:56:00.000Z",
+      "outcome": "success",
+      "vehicle": "Kuaizhou 11",
+      "mission": "DEAR-6 & DEAR-11",
+      "provider": "ExPace",
+      "track": "national",
+      "pad": {
+        "id": 21,
+        "name": "Launch Area 95A",
+        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 40.969117,
+        "lon": 100.343333
+      },
+      "url": "https://spacelaunchnow.me/launch/kuaizhou-11-dear-6-dear-11"
+    },
+    {
+      "id": "8b46d360-6b3b-423f-9036-d5568e485624",
+      "utc": "2026-12-01T01:49:00.000Z",
+      "outcome": "success",
+      "vehicle": "Kinetica 1",
+      "mission": "Tiangang Group 01",
+      "provider": "CAS Space",
+      "track": "commercial",
+      "pad": {
+        "id": 259,
+        "name": "South China Sea (launch location 4)",
+        "location": "Haiyang Oriental Spaceport",
+        "countryCode": "CN",
+        "lat": 21.133333,
+        "lon": 112.683333
+      },
+      "url": "https://spacelaunchnow.me/launch/kinetica-1-tiangang-group-01"
+    },
+    {
+      "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
+      "utc": "2026-11-30T04:22:05.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "USSF-380",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-380"
+    }
+  ],
+  "news": [
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
+      "title": "Hera’s asteroid shows its crater face",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-03",
+      "firstSeenAtUtc": "2026-12-03T14:17:51.486Z"
+    },
+    {
+      "id": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science",
+      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-03",
+      "firstSeenAtUtc": "2026-12-03T11:34:22.358Z"
+    },
+    {
+      "id": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers",
+      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-03",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    },
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-101st-electron-mission",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-101st-electron-mission",
+      "title": "MISSION SUCCESS: Rocket Lab Launches 101st Electron Mission",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-11-27",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    },
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket",
+      "title": "Rocket Lab Hits 100 Electron Launches, Fastest Commercial Rocket to Reach the Milestone",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-11-14",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    },
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-launch-milestone-100th-electron-rocket-week",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-launch-milestone-100th-electron-rocket-week",
+      "title": "Rocket Lab To Launch Milestone 100th Electron Rocket This Week",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-11-12",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    },
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/twin-satellites-built-rocket-lab-nasas-escapade-mission-complete",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/twin-satellites-built-rocket-lab-nasas-escapade-mission-complete",
+      "title": "Twin Satellites Built by Rocket Lab for NASA's ESCAPADE Mission Complete Successful Trans-Mars Injection Burns, Setting Course for the Red Planet",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-11-10",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    },
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts",
+      "title": "Rocket Lab Announces Third Quarter 2026 Financial Results: Posts Record Revenue, $1.2 Billion or 52% Sequential Quarterly Backlog Growth, Positive GAAP Operating Cash Flow, and Guides to Record Revenue and Gross Margin Expansion in Q4 2026",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-11-09",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    },
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-lands-over-515m-neutron-launch-deals-constellation",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-lands-over-515m-neutron-launch-deals-constellation",
+      "title": "Rocket Lab Lands Over $515M in Neutron Launch Deals from Constellation Operators in Q3",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-11-09",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    },
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-99th-electron-mission",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-99th-electron-mission",
+      "title": "MISSION SUCCESS: Rocket Lab Launches 99th Electron Mission",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-11-02",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    },
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-98th-electron-mission",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-98th-electron-mission",
+      "title": "MISSION SUCCESS: Rocket Lab Launches 98th Electron Mission",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-10-23",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    },
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-date-third-quarter-2026-financial-results",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-date-third-quarter-2026-financial-results",
+      "title": "Rocket Lab Announces Date of Third Quarter 2026 Financial Results",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-10-20",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    },
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-provides-update-neutron-development-and-adjusts",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-provides-update-neutron-development-and-adjusts",
+      "title": "Rocket Lab Provides Update on Neutron Development and Adjusts Target Launch Timing",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-10-14",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    },
+    {
+      "id": "https://global.jaxa.jp/press/2026/12/20261203-1_e.html",
+      "url": "https://global.jaxa.jp/press/2026/12/20261203-1_e.html",
+      "title": "[release] JAXA and DigiOn, Inc. Begin Co-Creation Activities for a Cognitive Support Service Business Leveraging SAR Satellite Data and Generative AI (Japanese Only)",
+      "sourceId": "jaxa",
+      "track": "national",
+      "entityIds": [
+        "japan"
+      ],
+      "publishedDate": "2026-12-03",
+      "firstSeenAtUtc": "2026-12-03T07:17:52.326Z"
+    },
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim",
+      "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim",
+      "title": "America’s First Homestead Claim",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-03",
+      "firstSeenAtUtc": "2026-12-03T06:17:51.801Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10819260/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10819260/content.html",
+      "title": "中国国家航天局获 “中尼战略太空伙伴关系与合作奖” 以航天合作助力非洲可持续发展",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-03T02:17:50.358Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms",
+      "title": "Swarm unveils the impacts of different geomagnetic storms",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-02",
+      "firstSeenAtUtc": "2026-12-03T00:17:51.770Z"
+    },
+    {
+      "id": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth",
+      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-02",
+      "firstSeenAtUtc": "2026-12-02T21:17:51.293Z"
+    },
+    {
+      "id": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting",
+      "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting",
+      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-02",
+      "firstSeenAtUtc": "2026-12-02T18:17:56.515Z"
+    },
+    {
+      "id": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline",
+      "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline",
+      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-02",
+      "firstSeenAtUtc": "2026-12-02T18:17:56.515Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-02",
+      "firstSeenAtUtc": "2026-12-02T09:17:53.209Z"
+    },
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan",
+      "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan",
+      "title": "Shades of Autumn and Winter in Japan",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-02",
+      "firstSeenAtUtc": "2026-12-02T06:17:58.750Z"
+    },
+    {
+      "id": "https://fireflyspace.com/news/firefly-aerospace-completes-critical-design-review-for-blue-ghost-mission-to-the-moons-south-pole",
+      "url": "https://fireflyspace.com/news/firefly-aerospace-completes-critical-design-review-for-blue-ghost-mission-to-the-moons-south-pole",
+      "title": "Firefly Aerospace Completes Critical Design Review for Blue Ghost Mission to the Moon’s South Pole",
+      "sourceId": "firefly",
+      "track": "commercial",
+      "entityIds": [
+        "firefly"
+      ],
+      "publishedDate": "2026-12-01",
+      "firstSeenAtUtc": "2026-12-02T03:45:42.158Z"
+    },
+    {
+      "id": "https://science.nasa.gov/science-research/biological-foundation-model-open-source",
+      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source",
+      "title": "NASA Launches Foundation Model to Support Medical Research",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-01",
+      "firstSeenAtUtc": "2026-12-02T03:45:42.158Z"
+    },
+    {
+      "id": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa",
+      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-01",
+      "firstSeenAtUtc": "2026-12-02T03:45:42.158Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission",
+      "title": "Hera Assemble! 10 ways we made ESA's asteroid mission",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-01",
+      "firstSeenAtUtc": "2026-12-02T03:45:42.158Z"
+    },
+    {
+      "id": "https://global.jaxa.jp/press/2026/12/20261201-1_e.html",
+      "url": "https://global.jaxa.jp/press/2026/12/20261201-1_e.html",
+      "title": "[release] Launch Schedule of the Epsilon-7",
+      "sourceId": "jaxa",
+      "track": "national",
+      "entityIds": [
+        "japan"
+      ],
+      "publishedDate": "2026-12-01",
+      "firstSeenAtUtc": "2026-12-01T10:40:02.627Z"
+    },
+    {
+      "id": "https://global.jaxa.jp/press/2026/12/20261201-2_e.html",
+      "url": "https://global.jaxa.jp/press/2026/12/20261201-2_e.html",
+      "title": "[release] Establishment of the “NCAMP Japan Branch”to Enable Qualification Process of Aircraft Composite Materials in Japan",
+      "sourceId": "jaxa",
+      "track": "national",
+      "entityIds": [
+        "japan"
+      ],
+      "publishedDate": "2026-12-01",
+      "firstSeenAtUtc": "2026-12-01T10:40:02.627Z"
+    },
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters",
+      "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters",
+      "title": "Nor’easter Churns Atlantic Waters",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-01",
+      "firstSeenAtUtc": "2026-12-01T10:32:24.518Z"
+    },
+    {
+      "id": "https://www.landspace.com/news-detail.html?itemid=86",
+      "url": "https://www.landspace.com/news-detail.html?itemid=86",
+      "title": "刚刚，“一箭十星”发射成功！",
+      "sourceId": "landspace",
+      "track": "commercial",
+      "entityIds": [
+        "landspace"
+      ],
+      "publishedDate": "2026-10-14",
+      "firstSeenAtUtc": "2026-12-01T10:32:24.518Z"
+    },
+    {
+      "id": "https://www.landspace.com/news-detail.html?itemid=84",
+      "url": "https://www.landspace.com/news-detail.html?itemid=84",
+      "title": "我国首次实现火箭陆地回收",
+      "sourceId": "landspace",
+      "track": "commercial",
+      "entityIds": [
+        "landspace"
+      ],
+      "publishedDate": "2026-08-19",
+      "firstSeenAtUtc": "2026-12-01T10:32:24.518Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818740/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818740/content.html",
+      "title": "推动商业航天健康有序发展",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-01T10:32:24.518Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818960/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818960/content.html",
+      "title": "返回舱成功着陆！神舟二十三号载人飞行任务取得圆满成功",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-01T10:32:24.518Z"
+    },
+    {
+      "id": "https://www.spacex.com/launches/nrol132",
+      "url": "https://www.spacex.com/launches/nrol132",
+      "title": "NROL-132 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-02",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-01T02:20:34.675Z"
+    },
+    {
+      "id": "https://www.isaraerospace.com/press/isar-aerospace-inaugurates-series-production-and-unveils-reusable-super-heavy-launcher",
+      "url": "https://www.isaraerospace.com/press/isar-aerospace-inaugurates-series-production-and-unveils-reusable-super-heavy-launcher",
+      "title": "Isar Aerospace inaugurates series production and unveils reusable super heavy launcher",
+      "sourceId": "isar",
+      "track": "commercial",
+      "entityIds": [
+        "isar"
+      ],
+      "publishedDate": "2026-11-30",
+      "firstSeenAtUtc": "2026-12-01T02:20:34.675Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-spacecraft-in-rectangular-orbit-around-target-asteroids",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-spacecraft-in-rectangular-orbit-around-target-asteroids",
+      "title": "Hera spacecraft in ‘rectangular orbit’ around target asteroids",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-11-11",
+      "firstSeenAtUtc": "2026-12-01T02:20:34.675Z"
+    },
+    {
+      "id": "https://www.spacex.com/launches/mdachorus",
+      "url": "https://www.spacex.com/launches/mdachorus",
+      "title": "MDA Space – MDA CHORUS Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-04",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-11-30T07:51:13.321Z"
+    },
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold",
+      "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold",
+      "title": "Alpenglow Bathes Himalayas in Gold",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-11-30",
+      "firstSeenAtUtc": "2026-11-30T07:51:13.321Z"
+    },
+    {
+      "id": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html",
+      "url": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html",
+      "title": "神舟二十三号载人飞船返回舱成功着陆",
+      "sourceId": "cmsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": "2026-11-30",
+      "firstSeenAtUtc": "2026-11-30T07:51:13.321Z"
+    },
+    {
+      "id": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57963.html",
+      "url": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57963.html",
+      "title": "搭乘神舟二十三号载人飞船返回的3名航天员安全顺利出舱",
+      "sourceId": "cmsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": "2026-11-30",
+      "firstSeenAtUtc": "2026-11-30T07:51:13.321Z"
+    }
+  ]
+}
