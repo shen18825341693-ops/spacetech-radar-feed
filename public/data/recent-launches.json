@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-03T08:43:45.823Z",
-  "checkedAtUtc": "2026-12-03T08:43:45.823Z",
+  "generatedAtUtc": "2026-12-03T10:41:12.373Z",
+  "checkedAtUtc": "2026-12-03T10:41:12.373Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -491,6 +491,24 @@
         "lon": 100.343333
       },
       "url": "https://spacelaunchnow.me/launch/kuaizhou-11-dear-6-dear-11"
+    },
+    {
+      "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
+      "utc": "2026-12-03T04:00:00.000Z",
+      "outcome": "success",
+      "vehicle": "Soyuz 2.1b",
+      "mission": "16 x Rassvet-3",
+      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+      "track": "national",
+      "pad": {
+        "id": 48,
+        "name": "Unknown Pad",
+        "location": "Plesetsk Cosmodrome, Russian Federation",
+        "countryCode": "RU",
+        "lat": 62.925556,
+        "lon": 40.577778
+      },
+      "url": "https://spacelaunchnow.me/launch/soyuz-21b-16-x-rassvet-3-3"
     }
   ]
 }
