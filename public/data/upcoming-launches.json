@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-03T02:43:43.028Z",
-  "checkedAtUtc": "2026-12-03T02:43:43.028Z",
+  "generatedAtUtc": "2026-12-03T04:43:41.186Z",
+  "checkedAtUtc": "2026-12-03T04:43:41.186Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
-      "netUtc": "2026-12-02T21:00:00.000Z",
-      "windowStartUtc": "2026-12-02T21:00:00.000Z",
-      "windowEndUtc": "2026-12-02T21:00:00.000Z",
-      "precision": "day",
-      "status": "tbd",
-      "vehicle": "Soyuz 2.1b",
-      "mission": "16 x Rassvet-3",
-      "missionType": "Communications",
-      "orbit": "PO",
-      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-      "track": "national",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Plesetsk Cosmodrome, Russian Federation",
-        "countryCode": "RU",
-        "lat": 62.925556,
-        "lon": 40.577778
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/soyuz-21b-16-x-rassvet-3-3"
-    },
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
       "netUtc": "2026-12-04T12:55:00.000Z",
@@ -925,6 +902,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/kairos-jsdf-sda-demonstration-satellite"
+    },
+    {
+      "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
+      "netUtc": "2027-01-29T00:00:00.000Z",
+      "windowStartUtc": "2027-01-29T00:00:00.000Z",
+      "windowEndUtc": "2027-01-29T00:00:00.000Z",
+      "precision": "day",
+      "status": "tbd",
+      "vehicle": "Electron",
+      "mission": "Aspera",
+      "missionType": "Astrophysics",
+      "orbit": "LEO",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "name": "Unknown Pad",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.260881,
+        "lon": 177.865826
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/electron-aspera"
     }
   ]
 }
