@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAtUtc": "2026-12-03T07:17:52.326Z",
-  "lastSuccessfulCheckAtUtc": "2026-12-03T07:17:52.326Z",
+  "checkedAtUtc": "2026-12-03T08:18:05.683Z",
+  "lastSuccessfulCheckAtUtc": "2026-12-03T08:18:05.683Z",
   "status": "partial",
   "cadenceHours": 1,
   "sources": [
@@ -20,13 +20,13 @@
         "en": "Official Updates only; excludes X posts and mission pages.",
         "zh": "仅官网 Updates 公告；不包含 X 帖子和任务页。"
       },
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
       "etag": null,
-      "lastModified": "Wed, 02 Dec 2026 02:56:09 GMT",
+      "lastModified": "Wed, 02 Dec 2026 02:56:46 GMT",
       "collectedCount": 26,
       "newestItemDate": "2026-11-13",
       "lastNewItemAtUtc": "2026-11-30T07:51:13.321Z"
@@ -47,13 +47,13 @@
         "zh": "官网任务页；日期为任务日期，不是发布日期。列有任务不代表已成功发射。"
       },
       "dateKind": "mission",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
       "etag": null,
-      "lastModified": "Wed, 02 Dec 2026 02:55:45 GMT",
+      "lastModified": "Wed, 02 Dec 2026 02:57:54 GMT",
       "collectedCount": 21,
       "newestItemDate": "2026-12-04",
       "lastNewItemAtUtc": "2026-12-01T02:20:34.675Z"
@@ -73,7 +73,7 @@
         "en": "Official investor update page. Access failures are reported; not a complete regulatory or X feed.",
         "zh": "官方投资者公告页；访问失败会明确显示，不代表完整监管公告或 X 动态。"
       },
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
       "lastSuccessAtUtc": null,
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
@@ -94,15 +94,16 @@
         "rocket-lab"
       ],
       "url": "https://investors.rocketlabcorp.com/news",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": null,
-      "status": "error",
-      "reason": "robots.txt unavailable: HTTP 403",
-      "etag": null,
-      "lastModified": null,
-      "collectedCount": 0,
-      "newestItemDate": null,
-      "lastNewItemAtUtc": null
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
+      "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
+      "status": "ok",
+      "reason": null,
+      "etag": "\"1796222713\"",
+      "lastModified": "Wed, 02 Dec 2026 14:45:13 GMT",
+      "collectedCount": 10,
+      "newestItemDate": "2026-11-27",
+      "lastNewItemAtUtc": "2026-12-03T08:18:05.683Z"
     },
     {
       "id": "blue-origin",
@@ -115,7 +116,7 @@
         "blue-origin"
       ],
       "url": "https://www.blueorigin.com/news",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
       "lastSuccessAtUtc": null,
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
@@ -136,8 +137,8 @@
         "firefly"
       ],
       "url": "https://fireflyspace.com/feed/",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
@@ -158,8 +159,8 @@
         "ula"
       ],
       "url": "https://newsroom.ulalaunch.com/",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
@@ -180,7 +181,7 @@
         "northrop-grumman"
       ],
       "url": "https://news.northropgrumman.com/news/",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
       "lastSuccessAtUtc": null,
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
@@ -220,8 +221,8 @@
         "astra"
       ],
       "url": "https://astra.com/news",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
@@ -242,8 +243,8 @@
         "arianespace"
       ],
       "url": "https://newsroom.arianespace.com/",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
@@ -264,8 +265,8 @@
         "isar"
       ],
       "url": "https://isaraerospace.com/newsroom",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
@@ -286,8 +287,8 @@
         "landspace"
       ],
       "url": "https://www.landspace.com/",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
@@ -308,8 +309,8 @@
         "galactic-energy"
       ],
       "url": "https://www.galactic-energy.cn/",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
@@ -330,8 +331,8 @@
         "cas-space"
       ],
       "url": "https://imech.cas.cn/casls/news/qydt/",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
@@ -352,7 +353,7 @@
         "ispace-china"
       ],
       "url": "https://www.i-space.com.cn/",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
       "lastSuccessAtUtc": null,
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
@@ -373,8 +374,8 @@
         "space-pioneer"
       ],
       "url": "https://www.spacepioneer.cc/",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
@@ -395,7 +396,7 @@
         "orienspace"
       ],
       "url": "https://www.orienspace.com/",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
       "lastSuccessAtUtc": null,
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
@@ -454,7 +455,7 @@
         "skyroot"
       ],
       "url": "https://www.skyroot.in/newsroom",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
       "lastSuccessAtUtc": null,
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
@@ -475,11 +476,10 @@
         "china"
       ],
       "url": "https://www.cnsa.gov.cn/",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
       "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
-      "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
-      "status": "ok",
-      "reason": null,
+      "status": "error",
+      "reason": "robots.txt unavailable: fetch failed",
       "etag": "\"6b10c218-2a7bf\"",
       "lastModified": "Thu, 03 Dec 2026 01:12:56 GMT",
       "collectedCount": 12,
@@ -497,8 +497,8 @@
         "china"
       ],
       "url": "https://www.cmse.gov.cn/xwzx/zhxw/",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
@@ -519,16 +519,16 @@
         "usa"
       ],
       "url": "https://www.nasa.gov/news-release/feed/",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
-      "etag": "W/\"3c472e20b98a830e615547c672f01626\"",
-      "lastModified": "Thu, 03 Dec 2026 05:40:25 GMT",
-      "collectedCount": 16,
+      "etag": "W/\"9b69df287042ea5e88f6daf5be11353b\"",
+      "lastModified": "Thu, 03 Dec 2026 07:39:59 GMT",
+      "collectedCount": 17,
       "newestItemDate": "2026-12-03",
-      "lastNewItemAtUtc": "2026-12-03T06:17:51.801Z"
+      "lastNewItemAtUtc": "2026-12-03T08:18:05.683Z"
     },
     {
       "id": "esa",
@@ -541,8 +541,8 @@
         "europe"
       ],
       "url": "https://www.esa.int/rss/latest-news-homepage.rss",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
@@ -563,13 +563,13 @@
         "japan"
       ],
       "url": "https://global.jaxa.jp/rss/press.rdf",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
-      "etag": "\"2f14-661b4d491bb37\"",
-      "lastModified": "Thu, 03 Dec 2026 06:25:48 GMT",
+      "etag": "\"2f14-661b5aee39acf\"",
+      "lastModified": "Thu, 03 Dec 2026 07:26:51 GMT",
       "collectedCount": 23,
       "newestItemDate": "2026-12-03",
       "lastNewItemAtUtc": "2026-12-03T07:17:52.326Z"
@@ -585,8 +585,8 @@
         "india"
       ],
       "url": "https://www.isro.gov.in/",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
-      "lastSuccessAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
+      "lastSuccessAtUtc": "2026-12-03T08:18:05.683Z",
       "adapterRevision": "3311fb2cc324ac484f4daa40f3367917211b06f91c06d86d4c012bac88db973c",
       "status": "ok",
       "reason": null,
@@ -607,7 +607,7 @@
         "russia"
       ],
       "url": "https://www.roscosmos.ru/news/",
-      "lastAttemptAtUtc": "2026-12-03T07:17:52.326Z",
+      "lastAttemptAtUtc": "2026-12-03T08:18:05.683Z",
       "lastSuccessAtUtc": null,
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
@@ -618,8 +618,8 @@
       "lastNewItemAtUtc": null
     }
   ],
-  "addedCount": 1,
-  "lastNewItemAtUtc": "2026-12-03T07:17:52.326Z",
+  "addedCount": 11,
+  "lastNewItemAtUtc": "2026-12-03T08:18:05.683Z",
   "items": [
     {
       "url": "https://www.spacex.com/launches/mdachorus",
@@ -634,6 +634,18 @@
       ],
       "firstSeenAtUtc": "2026-11-30T07:51:13.321Z",
       "id": "https://www.spacex.com/launches/mdachorus"
+    },
+    {
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers",
+      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+      "publishedDate": "2026-12-03",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z",
+      "id": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers"
     },
     {
       "url": "https://global.jaxa.jp/press/2026/12/20261203-1_e.html",
@@ -964,6 +976,18 @@
       ],
       "firstSeenAtUtc": "2026-11-28T16:55:57.881Z",
       "id": "https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html"
+    },
+    {
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-101st-electron-mission",
+      "title": "MISSION SUCCESS: Rocket Lab Launches 101st Electron Mission",
+      "publishedDate": "2026-11-27",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z",
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-101st-electron-mission"
     },
     {
       "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in",
@@ -1452,6 +1476,18 @@
       "id": "https://www.esa.int/articles/prodex-at-40-advancing-european-space-science"
     },
     {
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket",
+      "title": "Rocket Lab Hits 100 Electron Launches, Fastest Commercial Rocket to Reach the Milestone",
+      "publishedDate": "2026-11-14",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z",
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket"
+    },
+    {
       "url": "https://www.spacex.com/launches/starship-flight-15",
       "title": "Starship Flight 15",
       "publishedDate": "2026-11-13",
@@ -1476,6 +1512,18 @@
       ],
       "firstSeenAtUtc": "2026-11-30T07:51:13.321Z",
       "id": "https://www.spacex.com/updates/#boca-chica-beach"
+    },
+    {
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-launch-milestone-100th-electron-rocket-week",
+      "title": "Rocket Lab To Launch Milestone 100th Electron Rocket This Week",
+      "publishedDate": "2026-11-12",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z",
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-launch-milestone-100th-electron-rocket-week"
     },
     {
       "url": "https://www.spacex.com/updates/#building-the-future",
@@ -1540,6 +1588,18 @@
       "id": "https://www.spacex.com/launches/ussf627"
     },
     {
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/twin-satellites-built-rocket-lab-nasas-escapade-mission-complete",
+      "title": "Twin Satellites Built by Rocket Lab for NASA's ESCAPADE Mission Complete Successful Trans-Mars Injection Burns, Setting Course for the Red Planet",
+      "publishedDate": "2026-11-10",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z",
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/twin-satellites-built-rocket-lab-nasas-escapade-mission-complete"
+    },
+    {
       "url": "https://fireflyspace.com/news/firefly-aerospace-signs-multi-launch-agreement-with-synspective-for-up-to-10-alpha-missions-through-2030",
       "title": "Firefly Aerospace Signs Multi-Launch Agreement with Synspective for up to 10 Alpha Missions Through 2030",
       "publishedDate": "2026-11-10",
@@ -1550,6 +1610,30 @@
       ],
       "firstSeenAtUtc": "2026-11-28T04:36:25.889Z",
       "id": "https://fireflyspace.com/news/firefly-aerospace-signs-multi-launch-agreement-with-synspective-for-up-to-10-alpha-missions-through-2030"
+    },
+    {
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts",
+      "title": "Rocket Lab Announces Third Quarter 2026 Financial Results: Posts Record Revenue, $1.2 Billion or 52% Sequential Quarterly Backlog Growth, Positive GAAP Operating Cash Flow, and Guides to Record Revenue and Gross Margin Expansion in Q4 2026",
+      "publishedDate": "2026-11-09",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z",
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts"
+    },
+    {
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-lands-over-515m-neutron-launch-deals-constellation",
+      "title": "Rocket Lab Lands Over $515M in Neutron Launch Deals from Constellation Operators in Q3",
+      "publishedDate": "2026-11-09",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z",
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-lands-over-515m-neutron-launch-deals-constellation"
     },
     {
       "url": "https://www.spacex.com/updates/#starship-catch",
@@ -1638,6 +1722,18 @@
       "id": "https://imech.cas.cn/casls/news/qydt/202611/t20261126_8316701.html"
     },
     {
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-99th-electron-mission",
+      "title": "MISSION SUCCESS: Rocket Lab Launches 99th Electron Mission",
+      "publishedDate": "2026-11-02",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z",
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-99th-electron-mission"
+    },
+    {
       "url": "https://www.cmse.gov.cn/xwzx/202610/t20261031_57842.html",
       "title": "第七届载人航天学术大会在京举办 800余位专家学者共话数智赋能载人航天高质量发展",
       "publishedDate": "2026-10-31",
@@ -1700,6 +1796,18 @@
       ],
       "firstSeenAtUtc": "2026-11-28T04:36:25.889Z",
       "id": "https://newsroom.arianespace.com/arianespace-appoints-filipe-de-oliveira-as-chief-commercial-officer"
+    },
+    {
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-98th-electron-mission",
+      "title": "MISSION SUCCESS: Rocket Lab Launches 98th Electron Mission",
+      "publishedDate": "2026-10-23",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z",
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-98th-electron-mission"
     },
     {
       "url": "https://www.spacex.com/launches/sl-15-15",
@@ -1776,6 +1884,18 @@
       "id": "https://global.jaxa.jp/press/2026/10/20261021-1_e.html"
     },
     {
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-date-third-quarter-2026-financial-results",
+      "title": "Rocket Lab Announces Date of Third Quarter 2026 Financial Results",
+      "publishedDate": "2026-10-20",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z",
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-date-third-quarter-2026-financial-results"
+    },
+    {
       "url": "https://www.spacex.com/launches/bandwagon5",
       "title": "Bandwagon-5 Mission",
       "publishedDate": "2026-10-20",
@@ -1826,6 +1946,18 @@
       ],
       "firstSeenAtUtc": "2026-11-30T07:51:13.321Z",
       "id": "https://www.spacex.com/launches/ussf481"
+    },
+    {
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-provides-update-neutron-development-and-adjusts",
+      "title": "Rocket Lab Provides Update on Neutron Development and Adjusts Target Launch Timing",
+      "publishedDate": "2026-10-14",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z",
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-provides-update-neutron-development-and-adjusts"
     },
     {
       "url": "https://www.landspace.com/news-detail.html?itemid=86",
