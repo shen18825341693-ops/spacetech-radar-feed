@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/sync-year-stats.mjs", "scripts/year-stats-core.mjs", "scripts/year-stats-core.test.mjs", "scripts/sync-recent-launches.mjs", "scripts/recent-launches-core.mjs", "scripts/recent-launches-core.test.mjs", "scripts/sync-upcoming-launches.mjs", "scripts/upcoming-launches-core.mjs", "scripts/upcoming-launches-core.test.mjs", ".github/workflows/year-stats.yml"]
+    paths: ["scripts/sync-year-stats.mjs", "scripts/year-stats-core.mjs", "scripts/year-stats-core.test.mjs", "scripts/sync-recent-launches.mjs", "scripts/recent-launches-core.mjs", "scripts/recent-launches-core.test.mjs", "scripts/sync-upcoming-launches.mjs", "scripts/upcoming-launches-core.mjs", "scripts/upcoming-launches-core.test.mjs", "scripts/sync-weekly-archive.mjs", "scripts/weekly-archive-core.mjs", "scripts/weekly-archive-core.test.mjs", ".github/workflows/year-stats.yml"]
 permissions:
   contents: read
 concurrency:
@@ -26,7 +26,7 @@ jobs:
         with:
           node-version: "24"
       - name: Validate aggregation rules
-        run: node --test scripts/year-stats-core.test.mjs scripts/recent-launches-core.test.mjs scripts/upcoming-launches-core.test.mjs
+        run: node --test scripts/year-stats-core.test.mjs scripts/recent-launches-core.test.mjs scripts/upcoming-launches-core.test.mjs scripts/weekly-archive-core.test.mjs
       - name: Read dated source snapshot
         id: source
         continue-on-error: true
@@ -39,15 +39,19 @@ jobs:
         id: upcoming
         continue-on-error: true
         run: node scripts/sync-upcoming-launches.mjs
+      - name: Update the weekly archive
+        id: weekly
+        continue-on-error: true
+        run: node scripts/sync-weekly-archive.mjs
       - name: Save check result and retained or updated numbers
         run: |
           git config user.name 'spacetech-radar-bot'
           git config user.email 'actions@users.noreply.github.com'
-          git add public/data/year-stats.json public/data/recent-launches.json public/data/upcoming-launches.json
+          git add public/data/year-stats.json public/data/recent-launches.json public/data/upcoming-launches.json public/data/weekly
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'data: refresh annual statistics, recent and upcoming launches'
+          git commit -m 'data: refresh annual statistics, recent and upcoming launches, weekly archive'
           git pull --rebase origin main
           git push origin HEAD:main
       - name: Report failed source validation
-        if: steps.source.outcome == 'failure' || steps.recent.outcome == 'failure' || steps.upcoming.outcome == 'failure'
+        if: steps.source.outcome == 'failure' || steps.recent.outcome == 'failure' || steps.upcoming.outcome == 'failure' || steps.weekly.outcome == 'failure'
         run: exit 1

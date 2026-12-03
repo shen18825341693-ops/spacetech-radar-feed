@@ -14,6 +14,15 @@ Collector code and source configuration are maintained in the private spacetech-
 
 Schedules: official headlines every hour (`17 * * * *`), annual statistics and recent launches every 2 hours (`43 */2 * * *`). Launch Library 2 allows 15 anonymous requests per hour; each run uses about 2.
 
+## Weekly archive
+
+`scripts/sync-weekly-archive.mjs` runs after the launch syncs (every two hours) and writes
+`public/data/weekly/<YYYY-Www>.json` — one file per ISO week (Monday–Sunday, UTC) with the completed
+launches and the official headlines first seen that week — plus `public/data/weekly/index.json`.
+The recent and news feeds only cover the last few weeks, so each run merges into the stored files;
+archived launches stay after they leave those feeds. A week is only started once the feeds cover all
+of it. The site serves these as `/weekly/<week>` pages.
+
 ## Scheduler
 
 GitHub's own `schedule:` runs are often delayed or skipped, so a Cloudflare Worker (`spacetech-radar-scheduler`, source in `scheduler/worker.js`) triggers the workflows on time: cron `17 * * * *` runs the official news sync, `43 */2 * * *` runs annual statistics with recent and upcoming launches. It needs a Worker secret `GITHUB_TOKEN`: a fine-grained token limited to this repository with **Actions: read and write**. The `schedule:` entries stay as a backup; both share one concurrency group, so overlapping runs queue instead of racing.
