@@ -3,7 +3,7 @@
   "fromDate": "2026-11-30",
   "toDate": "2026-12-06",
   "final": false,
-  "updatedAtUtc": "2026-12-03T16:49:27.399Z",
+  "updatedAtUtc": "2026-12-03T18:43:43.265Z",
   "launches": [
     {
       "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
@@ -79,6 +79,44 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project",
+      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project",
+      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-03",
+      "firstSeenAtUtc": "2026-12-03T18:17:50.327Z"
+    },
+    {
+      "id": "https://www.spacex.com/launches/nrol53",
+      "url": "https://www.spacex.com/launches/nrol53",
+      "title": "NROL-53 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-10",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-03T17:18:09.152Z"
+    },
+    {
+      "id": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz",
+      "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz",
+      "title": "I Am Artemis: Patricia Ortiz",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-03",
+      "firstSeenAtUtc": "2026-12-03T17:18:09.152Z"
+    },
     {
       "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
       "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
@@ -525,42 +563,6 @@
       "publishedDate": "2026-12-04",
       "dateKind": "mission",
       "missionPhase": "planned",
-      "firstSeenAtUtc": "2026-11-30T07:51:13.321Z"
-    },
-    {
-      "id": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold",
-      "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold",
-      "title": "Alpenglow Bathes Himalayas in Gold",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-11-30",
-      "firstSeenAtUtc": "2026-11-30T07:51:13.321Z"
-    },
-    {
-      "id": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html",
-      "url": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html",
-      "title": "神舟二十三号载人飞船返回舱成功着陆",
-      "sourceId": "cmsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": "2026-11-30",
-      "firstSeenAtUtc": "2026-11-30T07:51:13.321Z"
-    },
-    {
-      "id": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57963.html",
-      "url": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57963.html",
-      "title": "搭乘神舟二十三号载人飞船返回的3名航天员安全顺利出舱",
-      "sourceId": "cmsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": "2026-11-30",
       "firstSeenAtUtc": "2026-11-30T07:51:13.321Z"
     }
   ]
