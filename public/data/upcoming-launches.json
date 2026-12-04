@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-04T12:43:43.944Z",
-  "checkedAtUtc": "2026-12-04T12:43:43.944Z",
+  "generatedAtUtc": "2026-12-04T14:43:46.779Z",
+  "checkedAtUtc": "2026-12-04T14:43:46.779Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -12,7 +12,7 @@
       "windowStartUtc": "2026-12-04T12:55:00.000Z",
       "windowEndUtc": "2026-12-04T13:24:00.000Z",
       "precision": "minute",
-      "status": "go",
+      "status": "in-flight",
       "vehicle": "Falcon 9 Block 5",
       "mission": "CHORUS",
       "missionType": "Earth Science",
@@ -74,6 +74,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-oneweb-21"
+    },
+    {
+      "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+      "netUtc": "2026-12-09T23:25:00.000Z",
+      "windowStartUtc": "2026-12-09T23:19:00.000Z",
+      "windowEndUtc": "2026-12-09T23:41:00.000Z",
+      "precision": "hour",
+      "status": "go",
+      "vehicle": "Long March 4B",
+      "mission": "Unknown Payload",
+      "missionType": "Unknown",
+      "orbit": "N/A",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "name": "Launch Area 94 (SLS-2 / 603)",
+        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 40.960482,
+        "lon": 100.298059
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/long-march-4b-unknown-payload"
     },
     {
       "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
@@ -191,6 +214,29 @@
       "url": "https://spacelaunchnow.me/launch/starship-starlink-group-31-3-starship-flight-16"
     },
     {
+      "id": "c5783e2b-d458-4b99-9936-4043c236190b",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "quarter",
+      "status": "tbd",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "SDA Tranche 1 Transport Layer F",
+      "missionType": "Government/Top Secret",
+      "orbit": "PO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-transport-layer-f"
+    },
+    {
       "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -235,29 +281,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/nebula-1-demo-flight"
-    },
-    {
-      "id": "c5783e2b-d458-4b99-9936-4043c236190b",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "quarter",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "SDA Tranche 1 Transport Layer F",
-      "missionType": "Government/Top Secret",
-      "orbit": "PO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-transport-layer-f"
     },
     {
       "id": "f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
@@ -421,6 +444,29 @@
       "url": "https://spacelaunchnow.me/launch/vega-c-iride-1"
     },
     {
+      "id": "84f8dd64-8146-45e1-b34c-7df662a59c65",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "year",
+      "status": "tbd",
+      "vehicle": "Hyperbola-3",
+      "mission": "Demo Flight",
+      "missionType": "Test Flight",
+      "orbit": "N/A",
+      "provider": "i-Space",
+      "track": "commercial",
+      "pad": {
+        "name": "Commercial LC-2",
+        "location": "Wenchang Space Launch Site, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 19.59755,
+        "lon": 110.936481
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/hyperbola-3-demo-flight"
+    },
+    {
       "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -490,52 +536,6 @@
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
     },
     {
-      "id": "84f8dd64-8146-45e1-b34c-7df662a59c65",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "year",
-      "status": "tbd",
-      "vehicle": "Hyperbola-3",
-      "mission": "Demo Flight",
-      "missionType": "Test Flight",
-      "orbit": "N/A",
-      "provider": "i-Space",
-      "track": "commercial",
-      "pad": {
-        "name": "Commercial LC-2",
-        "location": "Wenchang Space Launch Site, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 19.59755,
-        "lon": 110.936481
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/hyperbola-3-demo-flight"
-    },
-    {
-      "id": "ed2bf159-ee2d-4b60-bb8e-e964c005c8d9",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "year",
-      "status": "tbd",
-      "vehicle": "Zéphyr",
-      "mission": "Maiden Flight",
-      "missionType": "Test Flight",
-      "orbit": "LEO",
-      "provider": "Latitude",
-      "track": "commercial",
-      "pad": {
-        "name": "Launch Complex 3",
-        "location": "Etlaq Spaceport",
-        "countryCode": "OM",
-        "lat": 18.7862,
-        "lon": 56.822
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/zephyr-maiden-flight"
-    },
-    {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -557,29 +557,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/electron-blacksky-gen-3-6"
-    },
-    {
-      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "Amazon Leo (LF-04)",
-      "missionType": "Communications",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "countryCode": "US",
-        "lat": 28.458,
-        "lon": -80.528
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-04"
     },
     {
       "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
@@ -628,27 +605,50 @@
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-globalstar-2-r-mission-2-x-9"
     },
     {
-      "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
+      "id": "ed2bf159-ee2d-4b60-bb8e-e964c005c8d9",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
       "windowEndUtc": "2026-12-31T00:00:00.000Z",
       "precision": "year",
       "status": "tbd",
-      "vehicle": "Gravity-2",
-      "mission": "Demo Flight",
+      "vehicle": "Zéphyr",
+      "mission": "Maiden Flight",
       "missionType": "Test Flight",
-      "orbit": "N/A",
-      "provider": "Orienspace Technology",
+      "orbit": "LEO",
+      "provider": "Latitude",
       "track": "commercial",
       "pad": {
-        "name": "Unknown launch location",
-        "location": "Haiyang Oriental Spaceport",
-        "countryCode": "CN",
-        "lat": 36.676794,
-        "lon": 121.235103
+        "name": "Launch Complex 3",
+        "location": "Etlaq Spaceport",
+        "countryCode": "OM",
+        "lat": 18.7862,
+        "lon": 56.822
       },
       "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/gravity-2-demo-flight"
+      "url": "https://spacelaunchnow.me/launch/zephyr-maiden-flight"
+    },
+    {
+      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "Amazon Leo (LF-04)",
+      "missionType": "Communications",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Unknown Pad",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "countryCode": "US",
+        "lat": 28.458,
+        "lon": -80.528
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-04"
     },
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -674,27 +674,50 @@
       "url": "https://spacelaunchnow.me/launch/electron-blacksky-gen-3-7"
     },
     {
-      "id": "4c78e865-8f03-4f47-a081-b507da270d19",
+      "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
       "windowEndUtc": "2026-12-31T00:00:00.000Z",
       "precision": "year",
       "status": "tbd",
+      "vehicle": "Gravity-2",
+      "mission": "Demo Flight",
+      "missionType": "Test Flight",
+      "orbit": "N/A",
+      "provider": "Orienspace Technology",
+      "track": "commercial",
+      "pad": {
+        "name": "Unknown launch location",
+        "location": "Haiyang Oriental Spaceport",
+        "countryCode": "CN",
+        "lat": 36.676794,
+        "lon": 121.235103
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/gravity-2-demo-flight"
+    },
+    {
+      "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "quarter",
+      "status": "tbd",
       "vehicle": "Falcon 9 Block 5",
-      "mission": "USSF-31",
+      "mission": "SDA Tranche 1 Transport Layer D",
       "missionType": "Government/Top Secret",
-      "orbit": "Direct-GEO",
+      "orbit": "PO",
       "provider": "SpaceX",
       "track": "commercial",
       "pad": {
-        "name": "Unknown Pad",
-        "location": "Cape Canaveral SFS, FL, USA",
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
         "countryCode": "US",
-        "lat": 28.458,
-        "lon": -80.528
+        "lat": 34.632,
+        "lon": -120.611
       },
       "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-31"
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-transport-layer-d"
     },
     {
       "id": "71489c66-8ecd-4610-9847-3620a543fd75",
@@ -720,27 +743,27 @@
       "url": "https://spacelaunchnow.me/launch/haste-leidos-5"
     },
     {
-      "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
+      "id": "4c78e865-8f03-4f47-a081-b507da270d19",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
       "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "quarter",
+      "precision": "year",
       "status": "tbd",
       "vehicle": "Falcon 9 Block 5",
-      "mission": "SDA Tranche 1 Transport Layer D",
+      "mission": "USSF-31",
       "missionType": "Government/Top Secret",
-      "orbit": "PO",
+      "orbit": "Direct-GEO",
       "provider": "SpaceX",
       "track": "commercial",
       "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
+        "name": "Unknown Pad",
+        "location": "Cape Canaveral SFS, FL, USA",
         "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
+        "lat": 28.458,
+        "lon": -80.528
       },
       "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-transport-layer-d"
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-31"
     },
     {
       "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
@@ -902,29 +925,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/atlas-v-n22-starliner-1"
-    },
-    {
-      "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
-      "netUtc": "2027-01-22T06:00:00.000Z",
-      "windowStartUtc": "2027-01-22T06:00:00.000Z",
-      "windowEndUtc": "2027-01-22T06:20:00.000Z",
-      "precision": "minute",
-      "status": "go",
-      "vehicle": "Kii-based Advanced & Instant ROcket System",
-      "mission": "JSDF SDA Demonstration satellite",
-      "missionType": "Space Situational Awareness",
-      "orbit": "SSO",
-      "provider": "Space One",
-      "track": "commercial",
-      "pad": {
-        "name": "Space One Launch Pad",
-        "location": "Spaceport Kii, Japan",
-        "countryCode": "JP",
-        "lat": 33.544224,
-        "lon": 135.889502
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/kairos-jsdf-sda-demonstration-satellite"
     }
   ]
 }
