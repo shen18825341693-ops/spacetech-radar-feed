@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-04T18:43:42.277Z",
-  "checkedAtUtc": "2026-12-04T18:43:42.277Z",
+  "generatedAtUtc": "2026-12-04T20:43:42.338Z",
+  "checkedAtUtc": "2026-12-04T20:43:42.338Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -509,6 +509,24 @@
         "lon": 40.577778
       },
       "url": "https://spacelaunchnow.me/launch/soyuz-21b-16-x-rassvet-3-3"
+    },
+    {
+      "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
+      "utc": "2026-12-04T12:55:00.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "CHORUS",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 80,
+        "name": "Space Launch Complex 40",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "countryCode": "US",
+        "lat": 28.56194122,
+        "lon": -80.57735736
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-chorus"
     }
   ]
 }
