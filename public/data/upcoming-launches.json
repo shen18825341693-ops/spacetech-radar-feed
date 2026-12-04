@@ -1,10 +1,10 @@
 {
-  "generatedAtUtc": "2026-12-04T08:43:43.072Z",
-  "checkedAtUtc": "2026-12-04T10:43:41.706Z",
+  "generatedAtUtc": "2026-12-04T12:43:43.944Z",
+  "checkedAtUtc": "2026-12-04T12:43:43.944Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
-  "status": "error",
+  "status": "updated",
   "launches": [
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -26,15 +26,15 @@
         "lat": 28.56194122,
         "lon": -80.57735736
       },
-      "webcastLive": false,
+      "webcastLive": true,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-chorus"
     },
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-      "netUtc": "2026-12-04T20:02:00.000Z",
+      "netUtc": "2026-12-04T20:17:56.000Z",
       "windowStartUtc": "2026-12-04T20:02:00.000Z",
       "windowEndUtc": "2026-12-04T23:02:00.000Z",
-      "precision": "minute",
+      "precision": "second",
       "status": "go",
       "vehicle": "Falcon 9 Block 5",
       "mission": "NROL-132",
