@@ -3,7 +3,7 @@
   "fromDate": "2026-11-30",
   "toDate": "2026-12-06",
   "final": false,
-  "updatedAtUtc": "2026-12-04T14:43:48.035Z",
+  "updatedAtUtc": "2026-12-04T16:43:40.627Z",
   "launches": [
     {
       "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
@@ -79,6 +79,30 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans",
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-04",
+      "firstSeenAtUtc": "2026-12-04T16:17:51.982Z"
+    },
+    {
+      "id": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-04",
+      "firstSeenAtUtc": "2026-12-04T15:17:52.336Z"
+    },
     {
       "id": "https://www.cmse.gov.cn/xwzx/202612/t20261204_57985.html",
       "url": "https://www.cmse.gov.cn/xwzx/202612/t20261204_57985.html",
@@ -537,30 +561,6 @@
         "usa"
       ],
       "publishedDate": "2026-12-01",
-      "firstSeenAtUtc": "2026-12-01T10:32:24.518Z"
-    },
-    {
-      "id": "https://www.landspace.com/news-detail.html?itemid=86",
-      "url": "https://www.landspace.com/news-detail.html?itemid=86",
-      "title": "刚刚，“一箭十星”发射成功！",
-      "sourceId": "landspace",
-      "track": "commercial",
-      "entityIds": [
-        "landspace"
-      ],
-      "publishedDate": "2026-10-14",
-      "firstSeenAtUtc": "2026-12-01T10:32:24.518Z"
-    },
-    {
-      "id": "https://www.landspace.com/news-detail.html?itemid=84",
-      "url": "https://www.landspace.com/news-detail.html?itemid=84",
-      "title": "我国首次实现火箭陆地回收",
-      "sourceId": "landspace",
-      "track": "commercial",
-      "entityIds": [
-        "landspace"
-      ],
-      "publishedDate": "2026-08-19",
       "firstSeenAtUtc": "2026-12-01T10:32:24.518Z"
     }
   ]
