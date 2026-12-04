@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-04T17:27:47.353Z",
-  "checkedAtUtc": "2026-12-04T17:27:47.353Z",
+  "generatedAtUtc": "2026-12-04T18:43:43.371Z",
+  "checkedAtUtc": "2026-12-04T18:43:43.371Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -8,10 +8,10 @@
   "launches": [
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-      "netUtc": "2026-12-04T20:17:56.000Z",
-      "windowStartUtc": "2026-12-04T20:02:00.000Z",
-      "windowEndUtc": "2026-12-04T23:02:00.000Z",
-      "precision": "second",
+      "netUtc": "2026-12-05T19:48:00.000Z",
+      "windowStartUtc": "2026-12-05T19:48:00.000Z",
+      "windowEndUtc": "2026-12-05T22:48:00.000Z",
+      "precision": "minute",
       "status": "go",
       "vehicle": "Falcon 9 Block 5",
       "mission": "NROL-132",
