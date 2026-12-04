@@ -3,7 +3,7 @@
   "fromDate": "2026-11-30",
   "toDate": "2026-12-06",
   "final": false,
-  "updatedAtUtc": "2026-12-04T00:43:50.128Z",
+  "updatedAtUtc": "2026-12-04T02:43:39.269Z",
   "launches": [
     {
       "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
@@ -79,6 +79,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://imech.cas.cn/casls/news/qydt/202612/t20261204_8320198.html",
+      "url": "https://imech.cas.cn/casls/news/qydt/202612/t20261204_8320198.html",
+      "title": "一箭3星，力箭一号运载火箭首次海上发射任务取得圆满成功",
+      "sourceId": "cas-space",
+      "track": "commercial",
+      "entityIds": [
+        "cas-space"
+      ],
+      "publishedDate": "2026-12-01",
+      "firstSeenAtUtc": "2026-12-04T02:17:50.097Z"
+    },
     {
       "id": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years",
       "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years",
@@ -550,20 +562,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-01T10:32:24.518Z"
-    },
-    {
-      "id": "https://www.spacex.com/launches/nrol132",
-      "url": "https://www.spacex.com/launches/nrol132",
-      "title": "NROL-132 Mission",
-      "sourceId": "spacex-missions",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-02",
-      "dateKind": "mission",
-      "missionPhase": "planned",
-      "firstSeenAtUtc": "2026-12-01T02:20:34.675Z"
     }
   ]
 }
