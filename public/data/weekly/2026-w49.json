@@ -3,7 +3,7 @@
   "fromDate": "2026-11-30",
   "toDate": "2026-12-06",
   "final": false,
-  "updatedAtUtc": "2026-12-04T07:16:35.940Z",
+  "updatedAtUtc": "2026-12-04T08:43:44.757Z",
   "launches": [
     {
       "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
@@ -79,6 +79,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california",
+      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california",
+      "title": "Major Storm Soaks Southern California",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-04",
+      "firstSeenAtUtc": "2026-12-04T07:17:49.774Z"
+    },
     {
       "id": "https://imech.cas.cn/casls/news/qydt/202612/t20261204_8320198.html",
       "url": "https://imech.cas.cn/casls/news/qydt/202612/t20261204_8320198.html",
@@ -543,18 +555,6 @@
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818740/content.html",
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818740/content.html",
       "title": "推动商业航天健康有序发展",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-01T10:32:24.518Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818960/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818960/content.html",
-      "title": "返回舱成功着陆！神舟二十三号载人飞行任务取得圆满成功",
       "sourceId": "cnsa",
       "track": "national",
       "entityIds": [
