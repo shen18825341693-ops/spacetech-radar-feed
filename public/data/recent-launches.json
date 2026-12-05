@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-05T14:43:38.874Z",
-  "checkedAtUtc": "2026-12-05T14:43:38.874Z",
+  "generatedAtUtc": "2026-12-05T16:43:40.971Z",
+  "checkedAtUtc": "2026-12-05T16:43:40.971Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "711de6bc-f755-475b-a12f-ec5240da3a11",
-      "utc": "2026-11-05T15:58:00.000Z",
-      "outcome": "success",
-      "vehicle": "Long March 2C",
-      "mission": "Yaogan 51-07 to 09",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "track": "national",
-      "pad": {
-        "id": 66,
-        "name": "Launch Complex 3 (LC-3/LA-1)",
-        "location": "Xichang Satellite Launch Center, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 28.247059,
-        "lon": 102.029008
-      },
-      "url": "https://spacelaunchnow.me/launch/long-march-2c-yaogan-51-07-to-09"
-    },
     {
       "id": "e91d1da2-819b-4523-95bf-39ac7daa871d",
       "utc": "2026-11-06T23:37:00.000Z",
