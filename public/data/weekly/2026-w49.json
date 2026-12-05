@@ -3,7 +3,7 @@
   "fromDate": "2026-11-30",
   "toDate": "2026-12-06",
   "final": false,
-  "updatedAtUtc": "2026-12-05T00:43:44.314Z",
+  "updatedAtUtc": "2026-12-05T01:24:02.619Z",
   "launches": [
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -97,6 +97,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-05",
+      "firstSeenAtUtc": "2026-12-05T01:18:03.957Z"
+    },
     {
       "id": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
@@ -561,18 +573,6 @@
       "id": "https://global.jaxa.jp/press/2026/12/20261201-1_e.html",
       "url": "https://global.jaxa.jp/press/2026/12/20261201-1_e.html",
       "title": "[release] Launch Schedule of the Epsilon-7",
-      "sourceId": "jaxa",
-      "track": "national",
-      "entityIds": [
-        "japan"
-      ],
-      "publishedDate": "2026-12-01",
-      "firstSeenAtUtc": "2026-12-01T10:40:02.627Z"
-    },
-    {
-      "id": "https://global.jaxa.jp/press/2026/12/20261201-2_e.html",
-      "url": "https://global.jaxa.jp/press/2026/12/20261201-2_e.html",
-      "title": "[release] Establishment of the “NCAMP Japan Branch”to Enable Qualification Process of Aircraft Composite Materials in Japan",
       "sourceId": "jaxa",
       "track": "national",
       "entityIds": [
