@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-05T18:43:41.145Z",
-  "checkedAtUtc": "2026-12-05T18:43:41.145Z",
+  "generatedAtUtc": "2026-12-05T20:43:41.437Z",
+  "checkedAtUtc": "2026-12-05T20:43:41.437Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -26,7 +26,7 @@
         "lat": 34.632,
         "lon": -120.611
       },
-      "webcastLive": false,
+      "webcastLive": true,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-132"
     },
     {
