@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-05T12:43:39.786Z",
-  "checkedAtUtc": "2026-12-05T12:43:39.786Z",
+  "generatedAtUtc": "2026-12-05T14:43:41.543Z",
+  "checkedAtUtc": "2026-12-05T14:43:41.543Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -536,29 +536,6 @@
       "url": "https://spacelaunchnow.me/launch/electron-blacksky-gen-3-6"
     },
     {
-      "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "year",
-      "status": "tbd",
-      "vehicle": "Long March 12A",
-      "mission": "Flight 2",
-      "missionType": "Test Flight",
-      "orbit": "LEO",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "track": "national",
-      "pad": {
-        "name": "Long March 12 series Pad",
-        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 40.891596,
-        "lon": 100.217289
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/long-march-12a-flight-2"
-    },
-    {
       "id": "e61d353c-db55-4a57-8184-0fab187231e6",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -580,6 +557,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-globalstar-2-r-mission-2-x-9"
+    },
+    {
+      "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "year",
+      "status": "tbd",
+      "vehicle": "Long March 12A",
+      "mission": "Flight 2",
+      "missionType": "Test Flight",
+      "orbit": "LEO",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "name": "Long March 12 series Pad",
+        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 40.891596,
+        "lon": 100.217289
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/long-march-12a-flight-2"
     },
     {
       "id": "ed2bf159-ee2d-4b60-bb8e-e964c005c8d9",
@@ -743,29 +743,6 @@
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-31"
     },
     {
-      "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "quarter",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "SDA Tranche 1 Tracking Layer A",
-      "missionType": "Government/Top Secret",
-      "orbit": "PO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-tracking-layer-a"
-    },
-    {
       "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -787,6 +764,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/themis-demonstrator-t1h-1"
+    },
+    {
+      "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "quarter",
+      "status": "tbd",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "SDA Tranche 1 Tracking Layer A",
+      "missionType": "Government/Top Secret",
+      "orbit": "PO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-tracking-layer-a"
     },
     {
       "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
