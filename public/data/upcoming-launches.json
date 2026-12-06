@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-05T22:43:40.739Z",
-  "checkedAtUtc": "2026-12-05T22:43:40.739Z",
+  "generatedAtUtc": "2026-12-06T00:43:41.036Z",
+  "checkedAtUtc": "2026-12-06T00:43:41.036Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-      "netUtc": "2026-12-05T21:00:00.000Z",
-      "windowStartUtc": "2026-12-05T19:48:00.000Z",
-      "windowEndUtc": "2026-12-05T23:48:00.000Z",
-      "precision": "minute",
-      "status": "in-flight",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "NROL-132",
-      "missionType": "Government/Top Secret",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-132"
-    },
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
       "netUtc": "2026-12-07T15:50:00.000Z",
@@ -925,6 +902,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/kairos-jsdf-sda-demonstration-satellite"
+    },
+    {
+      "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
+      "netUtc": "2027-01-29T00:00:00.000Z",
+      "windowStartUtc": "2027-01-29T00:00:00.000Z",
+      "windowEndUtc": "2027-01-29T00:00:00.000Z",
+      "precision": "day",
+      "status": "tbd",
+      "vehicle": "Electron",
+      "mission": "Aspera",
+      "missionType": "Astrophysics",
+      "orbit": "LEO",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "name": "Unknown Pad",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.260881,
+        "lon": 177.865826
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/electron-aspera"
     }
   ]
 }
