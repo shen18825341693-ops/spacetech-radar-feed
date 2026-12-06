@@ -1,3 +1,4 @@
+import { fetchJson } from "./fetch-json.mjs";
 import { readFile, writeFile, rename } from "node:fs/promises";
 import { RECENT_URL, WINDOW_DAYS, buildRecent, validateRecent } from "./recent-launches-core.mjs";
 const path = new URL("../public/data/recent-launches.json", import.meta.url);
@@ -13,9 +14,7 @@ try {
     limit: "100",
     mode: "normal",
   }).toString();
-  const r = await fetch(url, { signal: AbortSignal.timeout(20000), headers: { "User-Agent": "SpaceTechRadar/1.1" } });
-  if (!r.ok) throw Error("Source HTTP " + r.status);
-  const data = await r.json();
+  const data = await fetchJson(url);
   if (!Array.isArray(data.results)) throw Error("Incomplete source response");
   const launches = buildRecent(data.results, now);
   if (!launches.length && previous.launches?.length) throw Error("Source returned no completed launches; keeping previous feed");

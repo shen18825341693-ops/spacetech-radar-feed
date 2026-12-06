@@ -49,7 +49,7 @@ test('sync CLI exits cleanly for pending, updates on final result and fails on H
     const scripts = join(root, 'scripts');
     const data = join(root, 'public', 'data');
     await Promise.all([mkdir(scripts), mkdir(data, {recursive:true})]);
-    for (const file of ['sync-year-stats.mjs', 'year-stats-core.mjs'])
+    for (const file of ['sync-year-stats.mjs', 'year-stats-core.mjs', 'fetch-json.mjs'])
       await cp(new URL(file, import.meta.url), join(scripts, file));
     const path = join(data, 'year-stats.json');
     const stub = join(root, 'source-fixture.mjs');

@@ -1,3 +1,4 @@
+import { fetchJson } from "./fetch-json.mjs";
 import { readFile, writeFile, rename } from "node:fs/promises";
 import { HORIZON_DAYS, UPCOMING_URL, buildUpcoming, validateUpcoming } from "./upcoming-launches-core.mjs";
 const path = new URL("../public/data/upcoming-launches.json", import.meta.url);
@@ -14,9 +15,7 @@ try {
     limit: "60",
     mode: "normal",
   }).toString();
-  const r = await fetch(url, { signal: AbortSignal.timeout(20000), headers: { "User-Agent": "SpaceTechRadar/1.1" } });
-  if (!r.ok) throw Error("Source HTTP " + r.status);
-  const data = await r.json();
+  const data = await fetchJson(url);
   if (!Array.isArray(data.results)) throw Error("Incomplete source response");
   const launches = buildUpcoming(data.results, now);
   if (!launches.length && previous.launches?.length) throw Error("Source returned no upcoming launches; keeping previous feed");
