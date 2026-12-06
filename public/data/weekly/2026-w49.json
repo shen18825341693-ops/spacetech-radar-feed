@@ -3,7 +3,7 @@
   "fromDate": "2026-11-30",
   "toDate": "2026-12-06",
   "final": false,
-  "updatedAtUtc": "2026-12-06T10:43:42.653Z",
+  "updatedAtUtc": "2026-12-06T12:43:48.765Z",
   "launches": [
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -115,6 +115,54 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10820887/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10820887/content.html",
+      "title": "国家航天局发布重复使用运载火箭标准体系（1.0版）",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-06T11:17:49.670Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10820942/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10820942/content.html",
+      "title": "国家航天局发布首批商业航天公共试验与中试验证平台目录",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-06T11:17:49.670Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10820980/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10820980/content.html",
+      "title": "联合国附属空间科技教育区域中心（中国）理事会第七次会议在京召开",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-06T11:17:49.670Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10820991/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10820991/content.html",
+      "title": "2026珠海论坛商业航天分论坛成功举办",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-06T11:17:49.670Z"
+    },
     {
       "id": "https://exolaunch.com/news_140",
       "url": "https://exolaunch.com/news_140",
@@ -554,54 +602,6 @@
       ],
       "publishedDate": "2026-12-01",
       "firstSeenAtUtc": "2026-12-01T10:40:02.627Z"
-    },
-    {
-      "id": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters",
-      "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters",
-      "title": "Nor’easter Churns Atlantic Waters",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-01",
-      "firstSeenAtUtc": "2026-12-01T10:32:24.518Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818740/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818740/content.html",
-      "title": "推动商业航天健康有序发展",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-01T10:32:24.518Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818960/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10818960/content.html",
-      "title": "返回舱成功着陆！神舟二十三号载人飞行任务取得圆满成功",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-01T10:32:24.518Z"
-    },
-    {
-      "id": "https://www.isaraerospace.com/press/isar-aerospace-inaugurates-series-production-and-unveils-reusable-super-heavy-launcher",
-      "url": "https://www.isaraerospace.com/press/isar-aerospace-inaugurates-series-production-and-unveils-reusable-super-heavy-launcher",
-      "title": "Isar Aerospace inaugurates series production and unveils reusable super heavy launcher",
-      "sourceId": "isar",
-      "track": "commercial",
-      "entityIds": [
-        "isar"
-      ],
-      "publishedDate": "2026-11-30",
-      "firstSeenAtUtc": "2026-12-01T02:20:34.675Z"
     }
   ]
 }
