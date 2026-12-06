@@ -3,7 +3,7 @@
   "fromDate": "2026-11-09",
   "toDate": "2026-11-15",
   "final": true,
-  "updatedAtUtc": "2026-12-06T04:43:47.903Z",
+  "updatedAtUtc": "2026-12-06T05:55:02.842Z",
   "launches": [
     {
       "id": "ef9850ad-1096-425b-9d27-f7bbd186e61a",
@@ -114,5 +114,166 @@
       "url": "https://spacelaunchnow.me/launch/long-march-2d-cas-pathfinder-1"
     }
   ],
-  "news": []
+  "news": [
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket",
+      "title": "Rocket Lab Hits 100 Electron Launches, Fastest Commercial Rocket to Reach the Milestone",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-11-14",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    },
+    {
+      "id": "https://www.spacex.com/launches/starship-flight-15",
+      "url": "https://www.spacex.com/launches/starship-flight-15",
+      "title": "Starship Flight 15",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-11-13",
+      "dateKind": "mission",
+      "missionPhase": "listed",
+      "firstSeenAtUtc": "2026-11-30T07:51:13.321Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#boca-chica-beach",
+      "url": "https://www.spacex.com/updates/#boca-chica-beach",
+      "title": "Restoring Boca Chica Beach",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-11-13",
+      "firstSeenAtUtc": "2026-11-30T07:51:13.321Z"
+    },
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-launch-milestone-100th-electron-rocket-week",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-launch-milestone-100th-electron-rocket-week",
+      "title": "Rocket Lab To Launch Milestone 100th Electron Rocket This Week",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-11-12",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#building-the-future",
+      "url": "https://www.spacex.com/updates/#building-the-future",
+      "title": "Building the Future",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-11-12",
+      "firstSeenAtUtc": "2026-11-28T04:41:30.495Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-spies-a-half-hidden-asteroid-moonlet",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-spies-a-half-hidden-asteroid-moonlet",
+      "title": "Hera spies a half-hidden asteroid moonlet",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-11-12",
+      "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe",
+      "title": "Euclid lays the foundation for its best-ever 3D map of the Universe",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-11-12",
+      "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-spacecraft-in-rectangular-orbit-around-target-asteroids",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-spacecraft-in-rectangular-orbit-around-target-asteroids",
+      "title": "Hera spacecraft in ‘rectangular orbit’ around target asteroids",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-11-11",
+      "firstSeenAtUtc": "2026-12-01T02:20:34.675Z"
+    },
+    {
+      "id": "https://www.spacex.com/launches/ussf627",
+      "url": "https://www.spacex.com/launches/ussf627",
+      "title": "USSF-627 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-11-11",
+      "dateKind": "mission",
+      "missionPhase": "listed",
+      "firstSeenAtUtc": "2026-11-30T07:51:13.321Z"
+    },
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/twin-satellites-built-rocket-lab-nasas-escapade-mission-complete",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/twin-satellites-built-rocket-lab-nasas-escapade-mission-complete",
+      "title": "Twin Satellites Built by Rocket Lab for NASA's ESCAPADE Mission Complete Successful Trans-Mars Injection Burns, Setting Course for the Red Planet",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-11-10",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    },
+    {
+      "id": "https://fireflyspace.com/news/firefly-aerospace-signs-multi-launch-agreement-with-synspective-for-up-to-10-alpha-missions-through-2030",
+      "url": "https://fireflyspace.com/news/firefly-aerospace-signs-multi-launch-agreement-with-synspective-for-up-to-10-alpha-missions-through-2030",
+      "title": "Firefly Aerospace Signs Multi-Launch Agreement with Synspective for up to 10 Alpha Missions Through 2030",
+      "sourceId": "firefly",
+      "track": "commercial",
+      "entityIds": [
+        "firefly"
+      ],
+      "publishedDate": "2026-11-10",
+      "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    },
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts",
+      "title": "Rocket Lab Announces Third Quarter 2026 Financial Results: Posts Record Revenue, $1.2 Billion or 52% Sequential Quarterly Backlog Growth, Positive GAAP Operating Cash Flow, and Guides to Record Revenue and Gross Margin Expansion in Q4 2026",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-11-09",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    },
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-lands-over-515m-neutron-launch-deals-constellation",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-lands-over-515m-neutron-launch-deals-constellation",
+      "title": "Rocket Lab Lands Over $515M in Neutron Launch Deals from Constellation Operators in Q3",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-11-09",
+      "firstSeenAtUtc": "2026-12-03T08:18:05.683Z"
+    }
+  ]
 }
