@@ -111,13 +111,21 @@
       "en": "Northrop Grumman",
       "zh": "诺斯罗普·格鲁曼"
     },
-    "url": "https://news.northropgrumman.com/news/",
-    "kind": "html",
-    "articlePattern": "/news/[^/?]+",
+    "url": "https://news.northropgrumman.com/news-stream",
+    "kind": "northrop",
+    "articlePattern": "news\\.northropgrumman\\.com/[a-z0-9-]+/[a-z0-9-]+",
     "track": "commercial",
-    "entityIds": ["northrop-grumman"],
-    "hosts": ["news.northropgrumman.com"],
-    "titlePattern": "space|satellite|rocket|launch|cygnus|antares|pegasus|orbit|lunar"
+    "entityIds": [
+      "northrop-grumman"
+    ],
+    "hosts": [
+      "news.northropgrumman.com"
+    ],
+    "titlePattern": "space|satellite|rocket|launch|cygnus|antares|pegasus|orbit|lunar",
+    "coverage": {
+      "en": "Public server-rendered newsroom article cards and their CMS publication dates only; excludes client-side search results. The public cards may be older than the latest release.",
+      "zh": "仅官网服务端公开的新闻卡片及其CMS发布日期；不含动态搜索结果，公开卡片可能早于最新公告。"
+    }
   },
   {
     "id": "virgin-orbit",
@@ -219,12 +227,20 @@
       "en": "iSpace",
       "zh": "星际荣耀"
     },
-    "url": "https://www.i-space.com.cn/",
-    "kind": "html",
-    "articlePattern": "/news/[^/?]+|/newsdetail",
+    "url": "https://www.i-space.com.cn/api/news/list?page=1&limit=20",
+    "kind": "ispace",
+    "articlePattern": "i-space\\.com\\.cn/news/\\d+$",
     "track": "commercial",
-    "entityIds": ["ispace-china"],
-    "hosts": ["i-space.com.cn"]
+    "entityIds": [
+      "ispace-china"
+    ],
+    "hosts": [
+      "i-space.com.cn"
+    ],
+    "coverage": {
+      "en": "Public official news API; dates are the published create_time fields, not launch dates.",
+      "zh": "官网公开新闻接口；日期采用公告时间字段，不当作发射时间。"
+    }
   },
   {
     "id": "space-pioneer",
@@ -245,12 +261,21 @@
       "en": "Orienspace",
       "zh": "东方空间"
     },
-    "url": "https://www.orienspace.com/",
-    "kind": "html",
-    "articlePattern": "/news/[^/?]+",
+    "url": "https://www.orienspace.com/newsPage",
+    "kind": "orienspace",
+    "articlePattern": "mp\\.weixin\\.qq\\.com/s/[^/?]+",
     "track": "commercial",
-    "entityIds": ["orienspace"],
-    "hosts": ["orienspace.com"]
+    "entityIds": [
+      "orienspace"
+    ],
+    "hosts": [
+      "orienspace.com",
+      "mp.weixin.qq.com"
+    ],
+    "coverage": {
+      "en": "Articles linked by the official newsroom, including WeChat-hosted coverage; dates come from the company listing. Not the complete WeChat feed.",
+      "zh": "官网新闻栏目所链接的文章（含微信承载的报道）；日期取官网列表，不代表完整公众号动态。"
+    }
   },
   {
     "id": "expace",
@@ -289,11 +314,21 @@
       "zh": "Skyroot Aerospace"
     },
     "url": "https://www.skyroot.in/newsroom",
-    "kind": "html",
-    "articlePattern": "/newsroom/[^/?]+",
+    "kind": "skyroot",
+    "articlePattern": "(?:pmindia\\.gov\\.in/en/news_updates/[^/?]+|exolaunch\\.com/news_\\d+|skyroot\\.in/newsroom/[^/?]+)",
     "track": "commercial",
-    "entityIds": ["skyroot"],
-    "hosts": ["skyroot.in"]
+    "entityIds": [
+      "skyroot"
+    ],
+    "hosts": [
+      "skyroot.in",
+      "pmindia.gov.in",
+      "exolaunch.com"
+    ],
+    "coverage": {
+      "en": "Official newsroom links to government and partner announcements only. Listing dates can differ from original publication dates, so unverified publication dates remain empty.",
+      "zh": "仅官网所链接的政府、合作方公告；列表日期可能与原文不同，未经核实的原文发布日期留空。"
+    }
   },
   {
     "id": "cnsa",

@@ -26,15 +26,21 @@ async function request(url, headers = {}, maxBytes = 3000000) {
         signal: AbortSignal.timeout(16000),
       });
       if (r.status === 304) return { notModified: true, headers: r.headers, url: r.url };
-      if (!r.ok) throw Error("HTTP " + r.status);
+      if (!r.ok) {
+        const error = Error("HTTP " + r.status);
+        const after = r.headers.get("retry-after");
+        error.retryAfter = after ? (/^\d+$/.test(after) ? Number(after) * 1000 : Math.max(0, Date.parse(after) - Date.now())) : 0;
+        await r.body?.cancel();
+        throw error;
+      }
       const b = await r.arrayBuffer();
       if (b.byteLength > maxBytes) throw Error("Source exceeds configured size limit");
       const charset =
         r.headers.get("content-type")?.match(/charset=["']?([^;"' ]+)/i)?.[1] || "utf-8";
       return { text: new TextDecoder(charset).decode(b), headers: r.headers, url: r.url };
     } catch (e) {
-      if (attempt || /HTTP (?:4\d\d)/.test(e.message)) throw e;
-      await new Promise((resolve) => setTimeout(resolve, 500));
+      if (attempt || (/HTTP 4\d\d/.test(e.message) && !/HTTP (?:408|429)/.test(e.message)) || e.retryAfter > 30000) throw e;
+      await new Promise((resolve) => setTimeout(resolve, Math.max(1000, e.retryAfter || 0)));
     }
   }
 }

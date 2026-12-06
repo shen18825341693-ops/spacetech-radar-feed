@@ -32,9 +32,14 @@ class Tree(HTMLParser):
     def handle_data(self, data):
         if self.cur.tag not in ('script','style'): self.cur.parts.append(data)
 
-def iso_date(s):
+def iso_date(s, day_first=False):
     s = clean(s)
     if not s: return None
+    if day_first:
+        m = re.fullmatch(r'(\d{1,2})/(\d{1,2})/(20\d{2})', s)
+        if m:
+            try: return datetime(int(m[3]),int(m[2]),int(m[1])).date().isoformat()
+            except ValueError: return None
     try:
         d = email.utils.parsedate_to_datetime(s)
         return d.date().isoformat()
@@ -60,6 +65,27 @@ def iso_date(s):
     return None
 
 def extract(text, kind):
+    if kind == 'northrop':
+        m=re.search(r'<script\b[^>]*id=[\"\']__NEXT_DATA__[\"\'][^>]*>(.*?)</script>',text,re.S)
+        if not m: raise ValueError('Missing newsroom public CMS data')
+        result=[]
+        def walk(n):
+            if isinstance(n,dict):
+                f=n.get('fields',{})
+                title=f.get('Headline',{}).get('value') if isinstance(f,dict) else None
+                date=f.get('Published Date',{}).get('value') if isinstance(f,dict) else None
+                if title and date and isinstance(n.get('url'),str) and n['url'].startswith('/'):
+                    result.append({'title':clean(title),'url':n['url'],'publishedDate':iso_date(date)})
+                for v in n.values(): walk(v)
+            elif isinstance(n,list):
+                for v in n: walk(v)
+        walk(json.loads(m[1]))
+        return result
+    if kind == 'ispace':
+        data=json.loads(text)
+        if data.get('code') != 200 or not isinstance(data.get('data'),list):
+            raise ValueError('Invalid iSpace news response')
+        return [{'title':clean(x['title']), 'url':'https://www.i-space.com.cn/news/'+str(x['id']), 'publishedDate':iso_date(x.get('create_time'))} for x in data['data'] if x.get('status')==1 and str(x.get('id','')).isdigit() and x.get('title')]
     if kind == 'spacex':
         from urllib.parse import quote
         data=json.loads(text)
@@ -89,7 +115,7 @@ def extract(text, kind):
         def headings(n):
             for p in n.parts:
                 if isinstance(p,Node):
-                    if p.tag in ('h1','h2','h3','h4'): yield p.text()
+                    if p.tag in ('h1','h2','h3','h4') or (kind=='orienspace' and p.tag=='p' and 'desc' in p.attrs.get('class','').split()): yield p.text()
                     else: yield from headings(p)
         hs=list(headings(a)); title=hs[0] if hs else title
         def date_nodes(n):
@@ -98,7 +124,7 @@ def extract(text, kind):
                 text=child.attrs.get('datetime') or child.text()
                 # Only standalone date fields, never dates inside a headline/description.
                 if len(text)<45 and (child.tag=='time' or re.fullmatch(r'[\d\s年/月日.,:T+Z-]+',text) or re.fullmatch(r'(?:[A-Za-z]{3,9}\.?\s+\d{1,2},?\s+20\d{2}|\d{1,2}\s+[A-Za-z]{3,9},?\s+20\d{2})',text)):
-                    d=iso_date(text)
+                    d=iso_date(text, day_first=kind=='orienspace')
                     if d: yield d
                 else: yield from date_nodes(child)
         date=None;n=a
@@ -114,6 +140,7 @@ def extract(text, kind):
             if match: date=iso_date(next(g for g in match.groups() if g))
         title=re.sub(r'^(?:\d{1,2}\s+[A-Za-z]{3,9},?\s+20\d{2}|[A-Za-z]{3,9}\s+\d{1,2},?\s+20\d{2})\s+','',clean(title))
         title=re.sub(r'\s+(?:Read more|Full story|View all)$','',title,flags=re.I)
+        if kind=='skyroot': date=None  # Listing dates can differ from linked publishers' publication dates.
         result.append({'title':title,'url':a.attrs.get('href',''),'publishedDate':date})
     return result
 
