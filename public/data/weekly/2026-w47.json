@@ -3,7 +3,7 @@
   "fromDate": "2026-11-16",
   "toDate": "2026-11-22",
   "final": true,
-  "updatedAtUtc": "2026-12-06T04:43:47.903Z",
+  "updatedAtUtc": "2026-12-06T05:55:02.842Z",
   "launches": [
     {
       "id": "951a341f-236b-42fe-a667-4ab2fcf36eac",
@@ -78,5 +78,178 @@
       "url": "https://spacelaunchnow.me/launch/long-march-2d-shijian-24"
     }
   ],
-  "news": []
+  "news": [
+    {
+      "id": "https://www.spacex.com/launches/nrol136",
+      "url": "https://www.spacex.com/launches/nrol136",
+      "title": "NROL-136 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-11-22",
+      "dateKind": "mission",
+      "missionPhase": "listed",
+      "firstSeenAtUtc": "2026-11-30T07:51:13.321Z"
+    },
+    {
+      "id": "https://www.isaraerospace.com/press/isar-aerospace-starts-build-out-of-its-launch-site-at-spaceport-nova-scotia-advancing-canadas-sovereign-access-to-space",
+      "url": "https://www.isaraerospace.com/press/isar-aerospace-starts-build-out-of-its-launch-site-at-spaceport-nova-scotia-advancing-canadas-sovereign-access-to-space",
+      "title": "Isar Aerospace starts build-out of its launch site at Spaceport Nova Scotia, advancing Canada’s sovereign access to space",
+      "sourceId": "isar",
+      "track": "commercial",
+      "entityIds": [
+        "isar"
+      ],
+      "publishedDate": "2026-11-21",
+      "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    },
+    {
+      "id": "https://www.spacex.com/launches/ussf317",
+      "url": "https://www.spacex.com/launches/ussf317",
+      "title": "USSF-317 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-11-20",
+      "dateKind": "mission",
+      "missionPhase": "listed",
+      "firstSeenAtUtc": "2026-11-30T07:51:13.321Z"
+    },
+    {
+      "id": "https://global.jaxa.jp/press/2026/11/20261120-1_e.html",
+      "url": "https://global.jaxa.jp/press/2026/11/20261120-1_e.html",
+      "title": "[release] Phased Transition of H3 Launch Operations to the Private Sector (Japanese Only)",
+      "sourceId": "jaxa",
+      "track": "national",
+      "entityIds": [
+        "japan"
+      ],
+      "publishedDate": "2026-11-20",
+      "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    },
+    {
+      "id": "https://newsroom.arianespace.com/ariane-6-flight-va271",
+      "url": "https://newsroom.arianespace.com/ariane-6-flight-va271",
+      "title": "Ariane 6 Flight VA271",
+      "sourceId": "arianespace",
+      "track": "national",
+      "entityIds": [
+        "arianespace"
+      ],
+      "publishedDate": "2026-11-20",
+      "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/earthcare/rain-breaks-up-earth-s-natural-sunshades",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/earthcare/rain-breaks-up-earth-s-natural-sunshades",
+      "title": "Rain breaks up Earth’s natural sunshades",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-11-19",
+      "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/watch-live-hera-s-first-images-of-post-impact-asteroid-dimorphos",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/watch-live-hera-s-first-images-of-post-impact-asteroid-dimorphos",
+      "title": "Watch live: Hera’s first images of post-impact asteroid Dimorphos",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-11-19",
+      "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/science/seven-spacecraft-observatory-to-study-plasma-universe",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/seven-spacecraft-observatory-to-study-plasma-universe",
+      "title": "Seven-spacecraft observatory to study plasma universe",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-11-19",
+      "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-3/first-thermal-images-from-sentinel-3c-radiometer",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-3/first-thermal-images-from-sentinel-3c-radiometer",
+      "title": "First thermal images from Sentinel-3C radiometer",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-11-18",
+      "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants",
+      "title": "In the shadow of volcanic giants",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-11-18",
+      "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    },
+    {
+      "id": "https://fireflyspace.com/news/firefly-aerospace-adds-qascom-as-commercial-customer-on-elytra-for-lunar-orbit-operations",
+      "url": "https://fireflyspace.com/news/firefly-aerospace-adds-qascom-as-commercial-customer-on-elytra-for-lunar-orbit-operations",
+      "title": "Firefly Aerospace Adds QASCOM as Commercial Customer on Elytra for Lunar Orbit Operations",
+      "sourceId": "firefly",
+      "track": "commercial",
+      "entityIds": [
+        "firefly"
+      ],
+      "publishedDate": "2026-11-17",
+      "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    },
+    {
+      "id": "https://www.cmse.gov.cn/xwzx/202611/t20261117_57861.html",
+      "url": "https://www.cmse.gov.cn/xwzx/202611/t20261117_57861.html",
+      "title": "神舟二十四号船箭组合体转运至发射区 计划近日择机实施发射",
+      "sourceId": "cmsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": "2026-11-17",
+      "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-surveying-asteroids-with-superhuman-vision",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-surveying-asteroids-with-superhuman-vision",
+      "title": "Hera surveying asteroids with superhuman vision",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-11-17",
+      "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/prodex-at-40-advancing-european-space-science",
+      "url": "https://www.esa.int/articles/prodex-at-40-advancing-european-space-science",
+      "title": "Prodex at 40: advancing European space science",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-11-17",
+      "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    }
+  ]
 }

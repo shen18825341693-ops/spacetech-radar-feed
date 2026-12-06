@@ -1,5 +1,6 @@
 // Weekly archive: one file per ISO week (Monday–Sunday, UTC) with the completed launches and the
-// official headlines first seen that week. The recent-launches and news feeds only hold the last few
+// official headlines published that week (first-seen date when a headline has no usable publication
+// date). The recent-launches and news feeds only hold the last few
 // weeks, so each run merges into the stored week files instead of rebuilding them; nothing already
 // archived is lost when it ages out of those feeds.
 
@@ -42,6 +43,16 @@ const pickNews = (i) => ({
 const byId = (list) => new Map(list.map((x) => [x.id, x]));
 
 /**
+ * The day a headline belongs to: its publication date when it is a real date that is not in the
+ * future, otherwise the day it was first seen. A source that is crawled for the first time hands over
+ * its whole back catalogue at once; filing by first-seen date would pile all of it into one week.
+ */
+export function newsDay(item, today) {
+  const p = item.publishedDate;
+  return typeof p === "string" && /^\d{4}-\d{2}-\d{2}$/.test(p) && p <= today ? p : item.firstSeenAtUtc.slice(0, 10);
+}
+
+/**
  * Week files to write. `stored` maps week id → existing file. A week that has no file yet is only
  * started when the feeds cover all of it (its Monday is on or after the oldest launch in the feed),
  * so a half-covered first week is never published as if it were complete.
@@ -61,13 +72,20 @@ export function buildArchive(recent, news, stored, now = new Date()) {
         fromDate: week.fromDate,
         toDate: week.toDate,
         launches: byId(prev?.launches ?? []),
-        news: byId(prev?.news ?? []),
+        news: new Map(),
       });
     }
     return weeks.get(week.id);
   };
+  for (const w of Object.values(stored)) slot({ id: w.week, fromDate: w.fromDate, toDate: w.toDate }); // re-file stored weeks too
   for (const l of launches) slot(isoWeek(new Date(l.utc)))?.launches.set(l.id, l);
-  for (const i of items) slot(isoWeek(new Date(i.firstSeenAtUtc)))?.news.set(i.id, pickNews(i));
+  // Headlines are re-filed from scratch each run: everything already archived plus the current feed
+  // (the feed's copy wins), each into the week it was published, so earlier misfiled items move out.
+  const allNews = byId([
+    ...Object.values(stored).flatMap((w) => w.news ?? []).filter((i) => i?.id && i.firstSeenAtUtc),
+    ...items.map(pickNews),
+  ]);
+  for (const i of allNews.values()) slot(isoWeek(new Date(newsDay(i, today) + "T12:00:00Z")))?.news.set(i.id, pickNews(i));
   slot(isoWeek(now)); // the current week always exists once the feed covers it
   const out = {};
   for (const w of weeks.values()) {
@@ -78,7 +96,7 @@ export function buildArchive(recent, news, stored, now = new Date()) {
       final: w.toDate < today,
       updatedAtUtc: now.toISOString(),
       launches: [...w.launches.values()].sort((a, b) => b.utc.localeCompare(a.utc)),
-      news: [...w.news.values()].sort((a, b) => b.firstSeenAtUtc.localeCompare(a.firstSeenAtUtc)).slice(0, MAX_NEWS),
+      news: [...w.news.values()].sort((a, b) => newsDay(b, today).localeCompare(newsDay(a, today)) || b.firstSeenAtUtc.localeCompare(a.firstSeenAtUtc)).slice(0, MAX_NEWS),
     };
   }
   return out;
