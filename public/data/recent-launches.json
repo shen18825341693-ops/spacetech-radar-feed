@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-06T22:43:41.183Z",
-  "checkedAtUtc": "2026-12-06T22:43:41.183Z",
+  "generatedAtUtc": "2026-12-07T00:43:46.655Z",
+  "checkedAtUtc": "2026-12-07T00:43:46.655Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "e91d1da2-819b-4523-95bf-39ac7daa871d",
-      "utc": "2026-11-06T23:37:00.000Z",
-      "outcome": "success",
-      "vehicle": "Ceres-2",
-      "mission": "4 satellites",
-      "provider": "Galactic Energy",
-      "track": "commercial",
-      "pad": {
-        "id": 21,
-        "name": "Launch Area 95A",
-        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 40.969117,
-        "lon": 100.343333
-      },
-      "url": "https://spacelaunchnow.me/launch/ceres-2-4-satellites"
-    },
     {
       "id": "54d471e8-695c-4fa7-a3cf-dbd8b389e8ae",
       "utc": "2026-11-07T00:48:42.000Z",

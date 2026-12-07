@@ -2,8 +2,8 @@
   "week": "2026-w49",
   "fromDate": "2026-11-30",
   "toDate": "2026-12-06",
-  "final": false,
-  "updatedAtUtc": "2026-12-06T22:43:43.157Z",
+  "final": true,
+  "updatedAtUtc": "2026-12-07T00:43:49.513Z",
   "launches": [
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -324,20 +324,6 @@
       "firstSeenAtUtc": "2026-12-03T20:18:07.215Z"
     },
     {
-      "id": "https://www.spacex.com/launches/oneweblaunch21",
-      "url": "https://www.spacex.com/launches/oneweblaunch21",
-      "title": "OneWeb Launch 21 Mission",
-      "sourceId": "spacex-missions",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-07",
-      "dateKind": "mission",
-      "missionPhase": "planned",
-      "firstSeenAtUtc": "2026-12-03T19:17:56.747Z"
-    },
-    {
       "id": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project",
       "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project",
       "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
@@ -602,6 +588,18 @@
       ],
       "publishedDate": "2026-12-01",
       "firstSeenAtUtc": "2026-12-01T10:40:02.627Z"
+    },
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters",
+      "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters",
+      "title": "Nor’easter Churns Atlantic Waters",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-01",
+      "firstSeenAtUtc": "2026-12-01T10:32:24.518Z"
     }
   ]
 }
