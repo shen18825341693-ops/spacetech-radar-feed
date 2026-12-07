@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-07T20:43:52.284Z",
+  "updatedAtUtc": "2026-12-07T22:43:54.385Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -25,6 +25,128 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.spacex.com/updates/#starship-to-florida",
+      "url": "https://www.spacex.com/updates/#starship-to-florida",
+      "title": "STARSHIP OPERATIONS COME TO FLORIDA",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-07",
+      "firstSeenAtUtc": "2026-12-07T22:17:51.635Z"
+    },
+    {
+      "id": "https://www.spacex.com/launches/ussf321",
+      "url": "https://www.spacex.com/launches/ussf321",
+      "title": "USSF-321 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-12",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
+    },
+    {
+      "id": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux",
+      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-07",
+      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
+    },
+    {
+      "id": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud",
+      "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-07",
+      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
+    },
+    {
+      "id": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth",
+      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-07",
+      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
+    },
+    {
+      "id": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster",
+      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-07",
+      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
+    },
+    {
+      "id": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole",
+      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-07",
+      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
+    },
+    {
+      "id": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex",
+      "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-07",
+      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
+    },
+    {
+      "id": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae",
+      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-07",
+      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
+    },
+    {
+      "id": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-07",
+      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
+    },
     {
       "id": "https://www.spacex.com/launches/sl-15-21",
       "url": "https://www.spacex.com/launches/sl-15-21",
