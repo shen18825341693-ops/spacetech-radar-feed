@@ -3,9 +3,21 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-07T14:43:54.905Z",
+  "updatedAtUtc": "2026-12-07T16:22:07.285Z",
   "launches": [],
   "news": [
+    {
+      "id": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize",
+      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize",
+      "title": "NASA Heliophysics Prize",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-07",
+      "firstSeenAtUtc": "2026-12-07T16:17:50.420Z"
+    },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10821300/content.html",
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10821300/content.html",
