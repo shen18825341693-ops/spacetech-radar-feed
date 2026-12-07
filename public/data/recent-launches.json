@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-07T12:44:12.207Z",
-  "checkedAtUtc": "2026-12-07T12:44:12.207Z",
+  "generatedAtUtc": "2026-12-07T14:43:50.410Z",
+  "checkedAtUtc": "2026-12-07T14:43:50.410Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "c476fea7-7814-4adb-91d1-98918bc2cc57",
-      "utc": "2026-11-07T13:22:00.000Z",
-      "outcome": "success",
-      "vehicle": "Soyuz 2.1b Fregat-M",
-      "mission": "Glonass-K1? (Kosmos 2621?)",
-      "provider": "Russian Space Forces",
-      "track": "national",
-      "pad": {
-        "id": 36,
-        "name": "43/3 (43L)",
-        "location": "Plesetsk Cosmodrome, Russian Federation",
-        "countryCode": "RU",
-        "lat": 62.9273,
-        "lon": 40.45
-      },
-      "url": "https://spacelaunchnow.me/launch/soyuz-21bfregat-glonass-k1-kosmos-2621"
-    },
     {
       "id": "a2423132-f965-423f-8b03-6891b775dc54",
       "utc": "2026-11-08T20:24:00.000Z",

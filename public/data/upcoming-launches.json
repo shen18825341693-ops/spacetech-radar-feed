@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-07T12:44:36.260Z",
-  "checkedAtUtc": "2026-12-07T12:44:36.260Z",
+  "generatedAtUtc": "2026-12-07T14:43:52.421Z",
+  "checkedAtUtc": "2026-12-07T14:43:52.421Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -51,29 +51,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/long-march-4b-unknown-payload"
-    },
-    {
-      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-      "netUtc": "2026-12-10T07:00:00.000Z",
-      "windowStartUtc": "2026-12-10T07:00:00.000Z",
-      "windowEndUtc": "2026-12-10T10:00:00.000Z",
-      "precision": "hour",
-      "status": "tbc",
-      "vehicle": "Long March 12",
-      "mission": "SatNet LEO Group TBD?",
-      "missionType": "Communications",
-      "orbit": "LEO",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "track": "national",
-      "pad": {
-        "name": "Commercial LC-2",
-        "location": "Wenchang Space Launch Site, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 19.59755,
-        "lon": 110.936481
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/long-march-12-satnet-leo-group-tbd"
     },
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -145,6 +122,29 @@
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-xxx-th-4"
     },
     {
+      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+      "netUtc": "2026-12-14T07:25:00.000Z",
+      "windowStartUtc": "2026-12-14T07:18:00.000Z",
+      "windowEndUtc": "2026-12-14T07:48:00.000Z",
+      "precision": "hour",
+      "status": "go",
+      "vehicle": "Long March 12",
+      "mission": "SatNet LEO Group TBD?",
+      "missionType": "Communications",
+      "orbit": "LEO",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "name": "Commercial LC-2",
+        "location": "Wenchang Space Launch Site, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 19.59755,
+        "lon": 110.936481
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/long-march-12-satnet-leo-group-tbd"
+    },
+    {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
       "netUtc": "2026-12-18T00:36:00.000Z",
       "windowStartUtc": "2026-12-18T00:36:00.000Z",
@@ -191,29 +191,6 @@
       "url": "https://spacelaunchnow.me/launch/starship-starlink-group-31-3-starship-flight-16"
     },
     {
-      "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "year",
-      "status": "tbd",
-      "vehicle": "Vikram-I",
-      "mission": "NILA III & SCOPE",
-      "missionType": "Technology",
-      "orbit": "LEO",
-      "provider": "Skyroot Aerospace",
-      "track": "commercial",
-      "pad": {
-        "name": "Satish Dhawan Space Centre First Launch Pad",
-        "location": "Satish Dhawan Space Centre, India",
-        "countryCode": "IN",
-        "lat": 13.733,
-        "lon": 80.235
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/vikram-i-nila-iii-scope"
-    },
-    {
       "id": "c5783e2b-d458-4b99-9936-4043c236190b",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -235,6 +212,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-transport-layer-f"
+    },
+    {
+      "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "year",
+      "status": "tbd",
+      "vehicle": "Vikram-I",
+      "mission": "NILA III & SCOPE",
+      "missionType": "Technology",
+      "orbit": "LEO",
+      "provider": "Skyroot Aerospace",
+      "track": "commercial",
+      "pad": {
+        "name": "Satish Dhawan Space Centre First Launch Pad",
+        "location": "Satish Dhawan Space Centre, India",
+        "countryCode": "IN",
+        "lat": 13.733,
+        "lon": 80.235
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/vikram-i-nila-iii-scope"
     },
     {
       "id": "a8d8d683-3ab0-40ab-beb0-e66bb55afd91",
@@ -306,29 +306,6 @@
       "url": "https://spacelaunchnow.me/launch/electron-loxsat-1"
     },
     {
-      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "NROL-195",
-      "missionType": "Government/Top Secret",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-195"
-    },
-    {
       "id": "8d2a11e2-51e3-4841-a616-d41589373025",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -350,6 +327,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/long-march-10a-demo-flight"
+    },
+    {
+      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "NROL-195",
+      "missionType": "Government/Top Secret",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-195"
     },
     {
       "id": "a9ee8337-127d-4f17-9e3a-a07999f80099",
@@ -651,29 +651,6 @@
       "url": "https://spacelaunchnow.me/launch/gravity-2-demo-flight"
     },
     {
-      "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "quarter",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "SDA Tranche 1 Transport Layer D",
-      "missionType": "Government/Top Secret",
-      "orbit": "PO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-transport-layer-d"
-    },
-    {
       "id": "71489c66-8ecd-4610-9847-3620a543fd75",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -695,6 +672,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/haste-leidos-5"
+    },
+    {
+      "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "quarter",
+      "status": "tbd",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "SDA Tranche 1 Transport Layer D",
+      "missionType": "Government/Top Secret",
+      "orbit": "PO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-transport-layer-d"
     },
     {
       "id": "4c78e865-8f03-4f47-a081-b507da270d19",
