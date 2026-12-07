@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-07T16:43:56.676Z",
-  "checkedAtUtc": "2026-12-07T16:43:56.676Z",
+  "generatedAtUtc": "2026-12-07T18:43:57.850Z",
+  "checkedAtUtc": "2026-12-07T18:43:57.850Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-      "netUtc": "2026-12-07T15:50:00.000Z",
-      "windowStartUtc": "2026-12-07T15:50:00.000Z",
-      "windowEndUtc": "2026-12-07T15:50:00.000Z",
-      "precision": "minute",
-      "status": "in-flight",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "OneWeb 21",
-      "missionType": "Communications",
-      "orbit": "PO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": true,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-oneweb-21"
-    },
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
       "netUtc": "2026-12-09T23:25:00.000Z",
@@ -143,6 +120,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/long-march-12-satnet-leo-group-tbd"
+    },
+    {
+      "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
+      "netUtc": "2026-12-16T02:35:00.000Z",
+      "windowStartUtc": "2026-12-16T02:35:00.000Z",
+      "windowEndUtc": "2026-12-16T06:35:00.000Z",
+      "precision": "minute",
+      "status": "tbc",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "USSF-xxx (\"R-8\")",
+      "missionType": "Government/Top Secret",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-xxx-r-8"
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -819,7 +819,7 @@
       "precision": "minute",
       "status": "go",
       "vehicle": "H3-30",
-      "mission": "IGS Optical Diversification 1",
+      "mission": "IGS Optical Time Diversification 1",
       "missionType": "Government/Top Secret",
       "orbit": "LEO",
       "provider": "Mitsubishi Heavy Industries",
@@ -832,7 +832,7 @@
         "lon": 130.97564
       },
       "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/h3-30-igs-optical-diversification-1"
+      "url": "https://spacelaunchnow.me/launch/h3-30-igs-optical-time-diversification-1"
     },
     {
       "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",

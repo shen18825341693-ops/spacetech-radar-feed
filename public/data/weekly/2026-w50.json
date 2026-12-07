@@ -3,9 +3,33 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-07T16:43:58.513Z",
+  "updatedAtUtc": "2026-12-07T18:44:02.214Z",
   "launches": [],
   "news": [
+    {
+      "id": "https://science.nasa.gov/svs/satellites-in-the-thermosphere",
+      "url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere",
+      "title": "Satellites in the Thermosphere",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-07",
+      "firstSeenAtUtc": "2026-12-07T18:17:54.974Z"
+    },
+    {
+      "id": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm",
+      "url": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm",
+      "title": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-07",
+      "firstSeenAtUtc": "2026-12-07T18:17:54.974Z"
+    },
     {
       "id": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize",
       "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize",
