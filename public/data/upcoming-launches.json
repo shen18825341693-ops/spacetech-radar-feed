@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-07T04:43:45.016Z",
-  "checkedAtUtc": "2026-12-07T04:43:45.016Z",
+  "generatedAtUtc": "2026-12-07T06:43:45.551Z",
+  "checkedAtUtc": "2026-12-07T06:43:45.551Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -559,29 +559,6 @@
       "url": "https://spacelaunchnow.me/launch/long-march-12a-flight-2"
     },
     {
-      "id": "ed2bf159-ee2d-4b60-bb8e-e964c005c8d9",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "year",
-      "status": "tbd",
-      "vehicle": "Zéphyr",
-      "mission": "Maiden Flight",
-      "missionType": "Test Flight",
-      "orbit": "LEO",
-      "provider": "Latitude",
-      "track": "commercial",
-      "pad": {
-        "name": "Launch Complex 3",
-        "location": "Etlaq Spaceport",
-        "countryCode": "OM",
-        "lat": 18.7862,
-        "lon": 56.822
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/zephyr-maiden-flight"
-    },
-    {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -812,29 +789,6 @@
       "url": "https://spacelaunchnow.me/launch/haste-leidos-3"
     },
     {
-      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-      "netUtc": "2027-01-06T00:00:00.000Z",
-      "windowStartUtc": "2027-01-06T00:00:00.000Z",
-      "windowEndUtc": "2027-01-06T00:00:00.000Z",
-      "precision": "day",
-      "status": "tbd",
-      "vehicle": "Falcon Heavy",
-      "mission": "Griffin Mission One",
-      "missionType": "Lunar Exploration",
-      "orbit": "LO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Launch Complex 39A",
-        "location": "Kennedy Space Center, FL, USA",
-        "countryCode": "US",
-        "lat": 28.60822681,
-        "lon": -80.60428186
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-heavy-griffin-mission-one"
-    },
-    {
       "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
       "netUtc": "2027-01-10T23:00:00.000Z",
       "windowStartUtc": "2027-01-10T23:00:00.000Z",
@@ -925,6 +879,52 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/electron-aspera"
+    },
+    {
+      "id": "5276b922-e440-466b-9b19-5851a2d67e75",
+      "netUtc": "2027-01-31T00:00:00.000Z",
+      "windowStartUtc": "2027-01-31T00:00:00.000Z",
+      "windowEndUtc": "2027-01-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "SDA Tranche 2 Transport Layer F",
+      "missionType": "Government/Top Secret",
+      "orbit": "PO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-2-transport-layer-f"
+    },
+    {
+      "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
+      "netUtc": "2027-01-31T00:00:00.000Z",
+      "windowStartUtc": "2027-01-31T00:00:00.000Z",
+      "windowEndUtc": "2027-01-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "New Glenn",
+      "mission": "Blue Ring-1",
+      "missionType": "Space Situational Awareness",
+      "orbit": "GTO",
+      "provider": "Blue Origin",
+      "track": "commercial",
+      "pad": {
+        "name": "Launch Complex 36A",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "countryCode": "US",
+        "lat": 28.4705556,
+        "lon": -80.542194
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/new-glenn-blue-ring-1"
     }
   ]
 }

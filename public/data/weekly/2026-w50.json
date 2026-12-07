@@ -3,9 +3,21 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-07T04:43:47.756Z",
+  "updatedAtUtc": "2026-12-07T06:43:46.907Z",
   "launches": [],
   "news": [
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan",
+      "title": "A Greener Anatahan",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-07",
+      "firstSeenAtUtc": "2026-12-07T06:17:50.410Z"
+    },
     {
       "id": "https://www.spacex.com/launches/oneweblaunch21",
       "url": "https://www.spacex.com/launches/oneweblaunch21",
