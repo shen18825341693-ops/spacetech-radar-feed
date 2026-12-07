@@ -3,9 +3,42 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-07T18:44:02.214Z",
-  "launches": [],
+  "updatedAtUtc": "2026-12-07T20:43:52.284Z",
+  "launches": [
+    {
+      "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
+      "utc": "2026-12-07T15:50:00.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "OneWeb 21",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-oneweb-21"
+    }
+  ],
   "news": [
+    {
+      "id": "https://www.spacex.com/launches/sl-15-21",
+      "url": "https://www.spacex.com/launches/sl-15-21",
+      "title": "Starlink Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-18",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-07T20:17:49.609Z"
+    },
     {
       "id": "https://science.nasa.gov/svs/satellites-in-the-thermosphere",
       "url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere",
@@ -77,7 +110,7 @@
       ],
       "publishedDate": "2026-12-07",
       "dateKind": "mission",
-      "missionPhase": "planned",
+      "missionPhase": "listed",
       "firstSeenAtUtc": "2026-12-03T19:17:56.747Z"
     }
   ]

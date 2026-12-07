@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-07T18:43:55.588Z",
-  "checkedAtUtc": "2026-12-07T18:43:55.588Z",
+  "generatedAtUtc": "2026-12-07T20:43:49.015Z",
+  "checkedAtUtc": "2026-12-07T20:43:49.015Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -473,6 +473,24 @@
         "lon": -120.611
       },
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-132"
+    },
+    {
+      "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
+      "utc": "2026-12-07T15:50:00.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "OneWeb 21",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-oneweb-21"
     }
   ]
 }

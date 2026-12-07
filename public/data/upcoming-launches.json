@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-07T18:43:57.850Z",
-  "checkedAtUtc": "2026-12-07T18:43:57.850Z",
+  "generatedAtUtc": "2026-12-07T20:43:50.432Z",
+  "checkedAtUtc": "2026-12-07T20:43:50.432Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -81,9 +81,9 @@
       "windowStartUtc": "2026-12-13T00:20:00.000Z",
       "windowEndUtc": "2026-12-13T04:20:00.000Z",
       "precision": "minute",
-      "status": "tbc",
+      "status": "go",
       "vehicle": "Falcon 9 Block 5",
-      "mission": "USSF-xxx (\"TH-4\")",
+      "mission": "USSF-321",
       "missionType": "Government/Top Secret",
       "orbit": "PO",
       "provider": "SpaceX",
@@ -96,7 +96,7 @@
         "lon": -120.611
       },
       "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-xxx-th-4"
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-321"
     },
     {
       "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
@@ -166,6 +166,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/ariane-62-metop-sg-b1"
+    },
+    {
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "netUtc": "2026-12-18T21:14:00.000Z",
+      "windowStartUtc": "2026-12-18T21:14:00.000Z",
+      "windowEndUtc": "2026-12-19T01:14:00.000Z",
+      "precision": "minute",
+      "status": "go",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "Starlink Group 15-21",
+      "missionType": "Communications",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
     },
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -488,29 +511,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-tracking-layer-c"
-    },
-    {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "Starlink Group 15-21",
-      "missionType": "Communications",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
     },
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
