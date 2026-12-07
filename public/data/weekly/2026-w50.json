@@ -3,9 +3,21 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-07T08:43:50.577Z",
+  "updatedAtUtc": "2026-12-07T10:43:42.549Z",
   "launches": [],
   "news": [
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10821300/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10821300/content.html",
+      "title": "国家航天局展台亮相第十六届中国航展",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-07T09:17:49.417Z"
+    },
     {
       "id": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan",
       "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan",
