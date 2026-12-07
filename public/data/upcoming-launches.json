@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-07T06:43:45.551Z",
-  "checkedAtUtc": "2026-12-07T06:43:45.551Z",
+  "generatedAtUtc": "2026-12-07T08:43:48.638Z",
+  "checkedAtUtc": "2026-12-07T08:43:48.638Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -97,6 +97,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-53"
+    },
+    {
+      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+      "netUtc": "2026-12-11T03:10:00.000Z",
+      "windowStartUtc": "2026-12-11T03:03:00.000Z",
+      "windowEndUtc": "2026-12-11T03:31:00.000Z",
+      "precision": "hour",
+      "status": "go",
+      "vehicle": "Long March 4B",
+      "mission": "Unknown Payload",
+      "missionType": "Unknown",
+      "orbit": "N/A",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "name": "Launch Complex 9",
+        "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 38.863128,
+        "lon": 111.589567
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/long-march-4b-unknown-payload-2"
     },
     {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
@@ -902,29 +925,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-2-transport-layer-f"
-    },
-    {
-      "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
-      "netUtc": "2027-01-31T00:00:00.000Z",
-      "windowStartUtc": "2027-01-31T00:00:00.000Z",
-      "windowEndUtc": "2027-01-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "New Glenn",
-      "mission": "Blue Ring-1",
-      "missionType": "Space Situational Awareness",
-      "orbit": "GTO",
-      "provider": "Blue Origin",
-      "track": "commercial",
-      "pad": {
-        "name": "Launch Complex 36A",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "countryCode": "US",
-        "lat": 28.4705556,
-        "lon": -80.542194
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/new-glenn-blue-ring-1"
     }
   ]
 }
