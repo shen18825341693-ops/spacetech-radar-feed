@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-07T00:43:46.655Z",
-  "checkedAtUtc": "2026-12-07T00:43:46.655Z",
+  "generatedAtUtc": "2026-12-07T02:43:41.016Z",
+  "checkedAtUtc": "2026-12-07T02:43:41.016Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "54d471e8-695c-4fa7-a3cf-dbd8b389e8ae",
-      "utc": "2026-11-07T00:48:42.000Z",
-      "outcome": "success",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "USSF-432",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "id": 16,
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-432"
-    },
     {
       "id": "c476fea7-7814-4adb-91d1-98918bc2cc57",
       "utc": "2026-11-07T13:22:00.000Z",
