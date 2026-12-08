@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-08T00:43:42.766Z",
-  "checkedAtUtc": "2026-12-08T00:43:42.766Z",
+  "generatedAtUtc": "2026-12-08T02:43:42.888Z",
+  "checkedAtUtc": "2026-12-08T02:43:42.888Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -429,12 +429,12 @@
       "provider": "Russian Federal Space Agency (ROSCOSMOS)",
       "track": "national",
       "pad": {
-        "id": 48,
-        "name": "Unknown Pad",
+        "id": 85,
+        "name": "43/4 (43R)",
         "location": "Plesetsk Cosmodrome, Russian Federation",
         "countryCode": "RU",
-        "lat": 62.925556,
-        "lon": 40.577778
+        "lat": 62.92883,
+        "lon": 40.457098
       },
       "url": "https://spacelaunchnow.me/launch/soyuz-21b-16-x-rassvet-3-3"
     },
