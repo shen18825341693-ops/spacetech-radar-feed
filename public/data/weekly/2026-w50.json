@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-08T16:43:50.718Z",
+  "updatedAtUtc": "2026-12-08T18:43:46.097Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -25,6 +25,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science",
+      "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science",
+      "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T17:17:52.551Z"
+    },
     {
       "id": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river",
       "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river",
