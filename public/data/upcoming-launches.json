@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-08T12:43:44.822Z",
-  "checkedAtUtc": "2026-12-08T12:43:44.822Z",
+  "generatedAtUtc": "2026-12-08T14:43:56.373Z",
+  "checkedAtUtc": "2026-12-08T14:43:56.373Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -536,29 +536,6 @@
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-tracking-layer-c"
     },
     {
-      "id": "e61d353c-db55-4a57-8184-0fab187231e6",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "Globalstar 2-R Mission 2 (x 9)",
-      "missionType": "Communications",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 40",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "countryCode": "US",
-        "lat": 28.56194122,
-        "lon": -80.57735736
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-globalstar-2-r-mission-2-x-9"
-    },
-    {
       "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -580,6 +557,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/long-march-12a-flight-2"
+    },
+    {
+      "id": "e61d353c-db55-4a57-8184-0fab187231e6",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "Globalstar 2-R Mission 2 (x 9)",
+      "missionType": "Communications",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 40",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "countryCode": "US",
+        "lat": 28.56194122,
+        "lon": -80.57735736
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-globalstar-2-r-mission-2-x-9"
     },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
