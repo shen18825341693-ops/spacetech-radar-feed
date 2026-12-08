@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-08T20:43:47.834Z",
+  "updatedAtUtc": "2026-12-08T22:43:57.754Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -25,6 +25,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation",
+      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation",
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T21:17:50.496Z"
+    },
     {
       "id": "https://www.spacex.com/launches/sl-15-19",
       "url": "https://www.spacex.com/launches/sl-15-19",
