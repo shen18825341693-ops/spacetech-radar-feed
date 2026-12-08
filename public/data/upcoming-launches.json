@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-08T19:06:19.084Z",
-  "checkedAtUtc": "2026-12-08T19:06:19.084Z",
+  "generatedAtUtc": "2026-12-08T20:43:46.360Z",
+  "checkedAtUtc": "2026-12-08T20:43:46.360Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -212,6 +212,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
+    },
+    {
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "netUtc": "2026-12-21T20:30:00.000Z",
+      "windowStartUtc": "2026-12-21T20:30:00.000Z",
+      "windowEndUtc": "2026-12-22T00:30:00.000Z",
+      "precision": "minute",
+      "status": "go",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "Starlink Group 15-19",
+      "missionType": "Communications",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-19"
     },
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -902,29 +925,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/electron-aspera"
-    },
-    {
-      "id": "5276b922-e440-466b-9b19-5851a2d67e75",
-      "netUtc": "2027-01-31T00:00:00.000Z",
-      "windowStartUtc": "2027-01-31T00:00:00.000Z",
-      "windowEndUtc": "2027-01-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "SDA Tranche 2 Transport Layer F",
-      "missionType": "Government/Top Secret",
-      "orbit": "PO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-2-transport-layer-f"
     }
   ]
 }

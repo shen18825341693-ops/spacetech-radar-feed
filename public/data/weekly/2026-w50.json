@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-08T19:06:20.636Z",
+  "updatedAtUtc": "2026-12-08T20:43:47.834Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -25,6 +25,140 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.spacex.com/launches/sl-15-19",
+      "url": "https://www.spacex.com/launches/sl-15-19",
+      "title": "Starlink Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-21",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
+    },
+    {
+      "id": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca",
+      "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca",
+      "title": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
+    },
+    {
+      "id": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole",
+      "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole",
+      "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
+    },
+    {
+      "id": "https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte",
+      "url": "https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte",
+      "title": "Curiosity’s Panorama of ‘Mishe Mokwa’ Butte",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
+    },
+    {
+      "id": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region",
+      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
+    },
+    {
+      "id": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon",
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
+    },
+    {
+      "id": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive",
+      "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive",
+      "title": "Perseverance Captures a Record-Breaking Drive",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
+    },
+    {
+      "id": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia",
+      "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia",
+      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
+    },
+    {
+      "id": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch",
+      "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch",
+      "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
+    },
+    {
+      "id": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance",
+      "url": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance",
+      "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
+    },
+    {
+      "id": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge",
+      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge",
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
+    },
     {
       "id": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science",
       "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science",
