@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-08T14:43:57.955Z",
+  "updatedAtUtc": "2026-12-08T16:43:50.718Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -25,6 +25,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river",
+      "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river",
+      "title": "Flooding Along the Saint Johns River",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T16:17:50.778Z"
+    },
     {
       "id": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
       "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
