@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-08T06:43:46.657Z",
+  "updatedAtUtc": "2026-12-08T08:43:47.096Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -25,6 +25,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+      "title": "First images from Roman space telescope unveiled",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T08:17:50.655Z"
+    },
     {
       "id": "https://www.spacex.com/updates/#starship-to-florida",
       "url": "https://www.spacex.com/updates/#starship-to-florida",
