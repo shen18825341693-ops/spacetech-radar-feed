@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-09T21:45:18.588Z",
+  "updatedAtUtc": "2026-12-09T22:43:46.665Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -25,6 +25,30 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead",
+      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead",
+      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-09",
+      "firstSeenAtUtc": "2026-12-09T22:17:51.188Z"
+    },
+    {
+      "id": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract",
+      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-09",
+      "firstSeenAtUtc": "2026-12-09T22:17:51.188Z"
+    },
     {
       "id": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair",
       "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair",
@@ -479,30 +503,6 @@
       "id": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole",
       "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole",
       "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-07",
-      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
-    },
-    {
-      "id": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex",
-      "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-07",
-      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
-    },
-    {
-      "id": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae",
-      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
       "sourceId": "nasa",
       "track": "national",
       "entityIds": [
