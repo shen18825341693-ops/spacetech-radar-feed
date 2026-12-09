@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-09T18:43:49.846Z",
+  "updatedAtUtc": "2026-12-09T21:45:18.588Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -25,6 +25,80 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair",
+      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair",
+      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-09",
+      "firstSeenAtUtc": "2026-12-09T21:18:01.299Z"
+    },
+    {
+      "id": "https://www.spacex.com/launches/lf-04",
+      "url": "https://www.spacex.com/launches/lf-04",
+      "title": "LF-04 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-19",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-09T20:17:53.485Z"
+    },
+    {
+      "id": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson",
+      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-09",
+      "firstSeenAtUtc": "2026-12-09T20:17:53.485Z"
+    },
+    {
+      "id": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test",
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-09",
+      "firstSeenAtUtc": "2026-12-09T20:17:53.485Z"
+    },
+    {
+      "id": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope",
+      "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope",
+      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-09",
+      "firstSeenAtUtc": "2026-12-09T19:17:53.774Z"
+    },
+    {
+      "id": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies",
+      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies",
+      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-09",
+      "firstSeenAtUtc": "2026-12-09T19:17:53.774Z"
+    },
     {
       "id": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth",
       "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth",
@@ -436,80 +510,6 @@
       ],
       "publishedDate": "2026-12-07",
       "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
-    },
-    {
-      "id": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-07",
-      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
-    },
-    {
-      "id": "https://www.spacex.com/launches/sl-15-21",
-      "url": "https://www.spacex.com/launches/sl-15-21",
-      "title": "Starlink Mission",
-      "sourceId": "spacex-missions",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-18",
-      "dateKind": "mission",
-      "missionPhase": "planned",
-      "firstSeenAtUtc": "2026-12-07T20:17:49.609Z"
-    },
-    {
-      "id": "https://science.nasa.gov/svs/satellites-in-the-thermosphere",
-      "url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere",
-      "title": "Satellites in the Thermosphere",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-07",
-      "firstSeenAtUtc": "2026-12-07T18:17:54.974Z"
-    },
-    {
-      "id": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm",
-      "url": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm",
-      "title": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-07",
-      "firstSeenAtUtc": "2026-12-07T18:17:54.974Z"
-    },
-    {
-      "id": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize",
-      "title": "NASA Heliophysics Prize",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-07",
-      "firstSeenAtUtc": "2026-12-07T16:17:50.420Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10821300/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10821300/content.html",
-      "title": "国家航天局展台亮相第十六届中国航展",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-07T09:17:49.417Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-09T18:43:47.872Z",
-  "checkedAtUtc": "2026-12-09T18:43:47.872Z",
+  "generatedAtUtc": "2026-12-09T21:45:17.434Z",
+  "checkedAtUtc": "2026-12-09T21:45:17.434Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -77,11 +77,11 @@
     },
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-      "netUtc": "2026-12-11T06:00:00.000Z",
-      "windowStartUtc": "2026-12-11T06:00:00.000Z",
-      "windowEndUtc": "2026-12-11T14:30:00.000Z",
+      "netUtc": "2026-12-11T13:15:00.000Z",
+      "windowStartUtc": "2026-12-11T13:15:00.000Z",
+      "windowEndUtc": "2026-12-11T14:35:00.000Z",
       "precision": "hour",
-      "status": "tbc",
+      "status": "go",
       "vehicle": "Electron",
       "mission": "BlackSky Gen-3 6",
       "missionType": "Earth Science",
@@ -258,6 +258,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
+    },
+    {
+      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+      "netUtc": "2026-12-19T08:53:00.000Z",
+      "windowStartUtc": "2026-12-19T08:53:00.000Z",
+      "windowEndUtc": "2026-12-19T11:18:00.000Z",
+      "precision": "minute",
+      "status": "go",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "Amazon Leo (LF-04)",
+      "missionType": "Communications",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 40",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "countryCode": "US",
+        "lat": 28.56194122,
+        "lon": -80.57735736
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-04"
     },
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -695,29 +718,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/electron-blacksky-gen-3-7"
-    },
-    {
-      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "Amazon Leo (LF-04)",
-      "missionType": "Communications",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "countryCode": "US",
-        "lat": 28.458,
-        "lon": -80.528
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-04"
     },
     {
       "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
