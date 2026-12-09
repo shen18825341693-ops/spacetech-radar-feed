@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-09T16:43:45.558Z",
+  "updatedAtUtc": "2026-12-09T18:43:49.846Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -25,6 +25,54 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth",
+      "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth",
+      "title": "NASA’s Europa Clipper Captures Crescent Earth",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-09",
+      "firstSeenAtUtc": "2026-12-09T18:18:03.533Z"
+    },
+    {
+      "id": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby",
+      "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby",
+      "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-09",
+      "firstSeenAtUtc": "2026-12-09T18:18:03.533Z"
+    },
+    {
+      "id": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope",
+      "url": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope",
+      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-09",
+      "firstSeenAtUtc": "2026-12-09T18:18:03.533Z"
+    },
+    {
+      "id": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon",
+      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon",
+      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-09",
+      "firstSeenAtUtc": "2026-12-09T18:18:03.533Z"
+    },
     {
       "id": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight",
       "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight",
@@ -462,32 +510,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-07T09:17:49.417Z"
-    },
-    {
-      "id": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan",
-      "title": "A Greener Anatahan",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-07",
-      "firstSeenAtUtc": "2026-12-07T06:17:50.410Z"
-    },
-    {
-      "id": "https://www.spacex.com/launches/oneweblaunch21",
-      "url": "https://www.spacex.com/launches/oneweblaunch21",
-      "title": "OneWeb Launch 21 Mission",
-      "sourceId": "spacex-missions",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-07",
-      "dateKind": "mission",
-      "missionPhase": "listed",
-      "firstSeenAtUtc": "2026-12-03T19:17:56.747Z"
     }
   ]
 }

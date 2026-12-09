@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-09T16:43:43.928Z",
-  "checkedAtUtc": "2026-12-09T16:43:43.928Z",
+  "generatedAtUtc": "2026-12-09T18:43:47.872Z",
+  "checkedAtUtc": "2026-12-09T18:43:47.872Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -306,6 +306,29 @@
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-19"
     },
     {
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "netUtc": "2026-12-23T00:00:00.000Z",
+      "windowStartUtc": "2026-12-23T00:00:00.000Z",
+      "windowEndUtc": "2026-12-23T00:00:00.000Z",
+      "precision": "day",
+      "status": "tbd",
+      "vehicle": "Vega-C",
+      "mission": "IRIDE 1",
+      "missionType": "Earth Science",
+      "orbit": "SSO",
+      "provider": "Avio S.p.A",
+      "track": "commercial",
+      "pad": {
+        "name": "Ariane Launch Area 1 (ELV)",
+        "location": "Guiana Space Centre, French Guiana",
+        "countryCode": "GF",
+        "lat": 5.236,
+        "lon": -52.775
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/vega-c-iride-1"
+    },
+    {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -534,29 +557,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/mir-demo-flight"
-    },
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Vega-C",
-      "mission": "IRIDE 1",
-      "missionType": "Earth Science",
-      "orbit": "SSO",
-      "provider": "Avio S.p.A",
-      "track": "commercial",
-      "pad": {
-        "name": "Ariane Launch Area 1 (ELV)",
-        "location": "Guiana Space Centre, French Guiana",
-        "countryCode": "GF",
-        "lat": 5.236,
-        "lon": -52.775
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/vega-c-iride-1"
     },
     {
       "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
