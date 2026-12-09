@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-09T14:43:45.506Z",
-  "checkedAtUtc": "2026-12-09T14:43:45.506Z",
+  "generatedAtUtc": "2026-12-09T16:43:43.928Z",
+  "checkedAtUtc": "2026-12-09T16:43:43.928Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -145,6 +145,29 @@
       "url": "https://spacelaunchnow.me/launch/long-march-12-satnet-leo-group-tbd"
     },
     {
+      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+      "netUtc": "2026-12-14T17:30:00.000Z",
+      "windowStartUtc": "2026-12-14T17:30:00.000Z",
+      "windowEndUtc": "2026-12-14T23:15:00.000Z",
+      "precision": "hour",
+      "status": "go",
+      "vehicle": "Electron",
+      "mission": "Blizzard",
+      "missionType": "Government/Top Secret",
+      "orbit": "Sub",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+        "location": "Wallops Flight Facility, Virginia, USA",
+        "countryCode": "US",
+        "lat": 37.833262,
+        "lon": -75.488235
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/haste-blizzard"
+    },
+    {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "netUtc": "2026-12-16T02:35:00.000Z",
       "windowStartUtc": "2026-12-16T02:35:00.000Z",
@@ -166,6 +189,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-xxx-r-8"
+    },
+    {
+      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+      "netUtc": "2026-12-17T02:00:00.000Z",
+      "windowStartUtc": "2026-12-17T02:00:00.000Z",
+      "windowEndUtc": "2026-12-17T06:00:00.000Z",
+      "precision": "hour",
+      "status": "tbc",
+      "vehicle": "Smart Dragon 3",
+      "mission": "Unknown Payload",
+      "missionType": "Unknown",
+      "orbit": "N/A",
+      "provider": "China Rocket Co. Ltd.",
+      "track": "national",
+      "pad": {
+        "name": "Rizhao offshore launch location",
+        "location": "Haiyang Oriental Spaceport",
+        "countryCode": "CN",
+        "lat": 35.391667,
+        "lon": 119.598667
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/smart-dragon-3-unknown-payload"
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -212,6 +258,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
+    },
+    {
+      "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+      "netUtc": "2026-12-20T23:00:00.000Z",
+      "windowStartUtc": "2026-12-20T23:00:00.000Z",
+      "windowEndUtc": "2026-12-21T02:00:00.000Z",
+      "precision": "hour",
+      "status": "tbc",
+      "vehicle": "Long March 8A",
+      "mission": "SatNet LEO Group TBD?",
+      "missionType": "Communications",
+      "orbit": "LEO",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "name": "Commercial LC-1",
+        "location": "Wenchang Space Launch Site, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 19.597275,
+        "lon": 110.930753
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/long-march-8a-satnet-leo-group-tbd"
     },
     {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -812,29 +881,6 @@
       "url": "https://spacelaunchnow.me/launch/haste-leidos-4"
     },
     {
-      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "year",
-      "status": "tbd",
-      "vehicle": "Electron",
-      "mission": "Leidos-3",
-      "missionType": null,
-      "orbit": null,
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-        "location": "Wallops Flight Facility, Virginia, USA",
-        "countryCode": "US",
-        "lat": 37.833262,
-        "lon": -75.488235
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/haste-leidos-3"
-    },
-    {
       "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
       "netUtc": "2027-01-10T23:00:00.000Z",
       "windowStartUtc": "2027-01-10T23:00:00.000Z",
@@ -879,52 +925,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/atlas-v-n22-starliner-1"
-    },
-    {
-      "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
-      "netUtc": "2027-01-22T06:00:00.000Z",
-      "windowStartUtc": "2027-01-22T06:00:00.000Z",
-      "windowEndUtc": "2027-01-22T06:20:00.000Z",
-      "precision": "minute",
-      "status": "go",
-      "vehicle": "Kii-based Advanced & Instant ROcket System",
-      "mission": "JSDF SDA Demonstration satellite",
-      "missionType": "Space Situational Awareness",
-      "orbit": "SSO",
-      "provider": "Space One",
-      "track": "commercial",
-      "pad": {
-        "name": "Space One Launch Pad",
-        "location": "Spaceport Kii, Japan",
-        "countryCode": "JP",
-        "lat": 33.544224,
-        "lon": 135.889502
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/kairos-jsdf-sda-demonstration-satellite"
-    },
-    {
-      "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
-      "netUtc": "2027-01-29T00:00:00.000Z",
-      "windowStartUtc": "2027-01-29T00:00:00.000Z",
-      "windowEndUtc": "2027-01-29T00:00:00.000Z",
-      "precision": "day",
-      "status": "tbd",
-      "vehicle": "Electron",
-      "mission": "Aspera",
-      "missionType": "Astrophysics",
-      "orbit": "LEO",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.260881,
-        "lon": 177.865826
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/electron-aspera"
     }
   ]
 }

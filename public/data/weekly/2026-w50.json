@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-09T14:43:46.973Z",
+  "updatedAtUtc": "2026-12-09T16:43:45.558Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -25,6 +25,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight",
+      "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight",
+      "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-09",
+      "firstSeenAtUtc": "2026-12-09T16:17:52.504Z"
+    },
     {
       "id": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
       "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
