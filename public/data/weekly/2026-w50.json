@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-09T10:43:47.582Z",
+  "updatedAtUtc": "2026-12-09T12:43:49.188Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -48,6 +48,18 @@
       ],
       "publishedDate": "2026-12-09",
       "firstSeenAtUtc": "2026-12-09T03:17:50.072Z"
+    },
+    {
+      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/nasa-selects-rocket-lab-build-launch-and-operate-gdc-spacecraft",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/nasa-selects-rocket-lab-build-launch-and-operate-gdc-spacecraft",
+      "title": "NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, First Step Toward Pioneering Heliophysics Constellation",
+      "sourceId": "rocket-lab",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-09T12:18:04.491Z"
     },
     {
       "id": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler",
