@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-08T22:43:57.754Z",
+  "updatedAtUtc": "2026-12-09T00:43:48.612Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -25,6 +25,30 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler",
+      "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler",
+      "title": "December 2026 Satellite Puzzler",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T23:17:51.539Z"
+    },
+    {
+      "id": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat",
+      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat",
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-08",
+      "firstSeenAtUtc": "2026-12-08T23:17:51.539Z"
+    },
     {
       "id": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation",
       "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation",
