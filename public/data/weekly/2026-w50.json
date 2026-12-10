@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-10T14:43:51.019Z",
+  "updatedAtUtc": "2026-12-10T16:43:50.112Z",
   "launches": [
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
@@ -43,6 +43,30 @@
     }
   ],
   "news": [
+    {
+      "id": "https://newsroom.arianespace.com/ariane-6-flight-va272",
+      "url": "https://newsroom.arianespace.com/ariane-6-flight-va272",
+      "title": "Ariane 6 Flight VA272",
+      "sourceId": "arianespace",
+      "track": "national",
+      "entityIds": [
+        "arianespace"
+      ],
+      "publishedDate": "2026-12-10",
+      "firstSeenAtUtc": "2026-12-10T16:17:55.101Z"
+    },
+    {
+      "id": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies",
+      "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies",
+      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-10",
+      "firstSeenAtUtc": "2026-12-10T15:17:55.636Z"
+    },
     {
       "id": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
@@ -504,30 +528,6 @@
       ],
       "publishedDate": "2026-12-08",
       "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
-    },
-    {
-      "id": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science",
-      "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science",
-      "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T17:17:52.551Z"
-    },
-    {
-      "id": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river",
-      "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river",
-      "title": "Flooding Along the Saint Johns River",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T16:17:50.778Z"
     }
   ]
 }
