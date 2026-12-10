@@ -1,8 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-10T09:17:52.475Z",
-  "newsCheckedAtUtc": "2026-12-10T09:17:52.475Z",
+  "generatedAtUtc": "2026-12-10T10:17:50.703Z",
+  "newsCheckedAtUtc": "2026-12-10T10:17:50.703Z",
   "cards": [
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "publishedDate": "2026-12-10",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T10:17:50.703Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "One mission, two independent spacecraft.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
@@ -18,7 +39,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "nasa",
@@ -35,7 +56,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "esa",
@@ -52,7 +73,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "nasa",
@@ -76,7 +97,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "nasa",
@@ -104,7 +125,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "nasa",
@@ -121,7 +142,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "nasa",
@@ -155,7 +176,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "nasa",
@@ -176,7 +197,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "nasa",
@@ -193,7 +214,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "esa",
@@ -210,7 +231,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "esa",
@@ -231,7 +252,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "esa",
@@ -252,7 +273,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "esa",
@@ -269,7 +290,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "esa",
@@ -286,7 +307,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "esa",
@@ -307,7 +328,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "esa",
@@ -324,7 +345,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "esa",
@@ -341,7 +362,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "esa",
@@ -358,7 +379,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "esa",
@@ -379,7 +400,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "esa",
@@ -400,7 +421,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "esa",
@@ -421,7 +442,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     },
     {
       "sourceId": "esa",
@@ -438,28 +459,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
-    },
-    {
-      "sourceId": "esa",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/watch-live-hera-s-first-images-of-post-impact-asteroid-dimorphos",
-      "title": "Watch live: Hera’s first images of post-impact asteroid Dimorphos",
-      "publishedDate": "2026-11-19",
-      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
-      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "A little more than four years ago, humans moved an asteroid, as NASA’s DART spacecraft impacted a body called Dimorphos.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Now the European Space Agency’s Hera spacecraft has arrived at that same asteroid to find out what happened next.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T09:17:52.475Z"
+      "sourceCheckedAtUtc": "2026-12-10T10:17:50.703Z"
     }
   ],
   "diagnostics": [
@@ -469,25 +469,25 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T09:17:52.475Z",
+      "lastAttemptAtUtc": "2026-12-10T10:17:50.703Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 6
+      "consecutiveFailures": 7
     },
     {
       "sourceId": "spacex-investor",
       "url": "https://www.sec.gov/edgar/search/",
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
-      "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-10T09:17:52.475Z",
+      "reason": "HTTP 403",
+      "lastAttemptAtUtc": "2026-12-10T10:17:50.703Z",
       "lastSuccessAtUtc": null,
-      "errorType": "parse",
+      "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 6
+      "consecutiveFailures": 7
     },
     {
       "sourceId": "spacex-sec",
@@ -495,12 +495,12 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T09:17:52.475Z",
+      "lastAttemptAtUtc": "2026-12-10T10:17:50.703Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 6
+      "consecutiveFailures": 7
     },
     {
       "sourceId": "china-rocket",
@@ -508,8 +508,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-10T09:17:52.475Z",
-      "lastSuccessAtUtc": "2026-12-10T09:17:52.475Z",
+      "lastAttemptAtUtc": "2026-12-10T10:17:50.703Z",
+      "lastSuccessAtUtc": "2026-12-10T10:17:50.703Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -521,12 +521,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-10T09:17:52.475Z",
+      "lastAttemptAtUtc": "2026-12-10T10:17:50.703Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 6
+      "consecutiveFailures": 7
     },
     {
       "sourceId": "roscosmos",
@@ -534,12 +534,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T09:17:52.475Z",
+      "lastAttemptAtUtc": "2026-12-10T10:17:50.703Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 6
+      "consecutiveFailures": 7
     },
     {
       "sourceId": "expace",
