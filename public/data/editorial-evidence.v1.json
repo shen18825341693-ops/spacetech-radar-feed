@@ -1,8 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-10T05:27:42.573Z",
-  "newsCheckedAtUtc": "2026-12-10T05:27:42.573Z",
+  "generatedAtUtc": "2026-12-10T06:17:52.819Z",
+  "newsCheckedAtUtc": "2026-12-10T06:17:52.819Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
+      "title": "A Wet Turnaround for the Four Corners",
+      "publishedDate": "2026-12-10",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-10T06:17:52.819Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
@@ -18,7 +35,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "esa",
@@ -35,7 +52,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "nasa",
@@ -59,7 +76,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "nasa",
@@ -87,7 +104,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "nasa",
@@ -104,7 +121,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "nasa",
@@ -138,7 +155,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "nasa",
@@ -159,28 +176,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope",
-      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-      "publishedDate": "2026-12-09",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Description NASA’s Europa Clipper was spotted after its Dec.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "nasa",
@@ -197,28 +193,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon",
-      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-      "publishedDate": "2026-12-09",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "3, using our home planet’s gravity for a boost on its way to the Jupiter system.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "esa",
@@ -235,7 +210,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "esa",
@@ -256,7 +231,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "esa",
@@ -277,7 +252,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "esa",
@@ -294,7 +269,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "esa",
@@ -311,7 +286,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "esa",
@@ -332,7 +307,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "esa",
@@ -349,7 +324,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "esa",
@@ -366,7 +341,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "esa",
@@ -383,7 +358,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "esa",
@@ -404,7 +379,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "esa",
@@ -425,7 +400,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "esa",
@@ -446,7 +421,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "esa",
@@ -463,7 +438,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     },
     {
       "sourceId": "esa",
@@ -484,7 +459,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+      "sourceCheckedAtUtc": "2026-12-10T06:17:52.819Z"
     }
   ],
   "diagnostics": [
@@ -494,12 +469,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastAttemptAtUtc": "2026-12-10T06:17:52.819Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
-      "previousStatus": null,
+      "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "sourceId": "spacex-investor",
@@ -507,12 +482,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastAttemptAtUtc": "2026-12-10T06:17:52.819Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "sourceId": "spacex-sec",
@@ -520,12 +495,12 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastAttemptAtUtc": "2026-12-10T06:17:52.819Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
-      "previousStatus": null,
+      "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "sourceId": "china-rocket",
@@ -533,10 +508,10 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
-      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastAttemptAtUtc": "2026-12-10T06:17:52.819Z",
+      "lastSuccessAtUtc": "2026-12-10T06:17:52.819Z",
       "errorType": null,
-      "previousStatus": "paused",
+      "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
       "consecutiveFailures": 0
     },
@@ -546,12 +521,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastAttemptAtUtc": "2026-12-10T06:17:52.819Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "sourceId": "roscosmos",
@@ -559,12 +534,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastAttemptAtUtc": "2026-12-10T06:17:52.819Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "sourceId": "expace",
