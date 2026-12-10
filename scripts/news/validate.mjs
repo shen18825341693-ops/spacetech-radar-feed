@@ -43,6 +43,11 @@ for (const card of evidence.cards) {
   const item = itemsByUrl.get(card.url);
   assert.equal(card.sourceId, item?.sourceId);
   assert.equal(card.title, item.title);
+  assert.equal(card.publishedDate, item.publishedDate);
+  const source = feed.sources.find(source => source.id === card.sourceId);
+  assert.equal(source.status, "ok");
+  assert.equal(card.sourceCheckedAtUtc, source.lastSuccessAtUtc);
+  assert.equal(new URL(card.rssUrl).protocol, "https:");
   assert.equal(card.verification, "publisher_extract_unverified");
   assert.ok(Date.parse(card.extractedAtUtc) <= Date.parse(evidence.generatedAtUtc));
   assert.ok(card.facts.length <= 2 && card.assets.length <= 4);

@@ -55,3 +55,21 @@ in an existing hourly run. Actual billing access has not been verified.
 
 Roll back the Hub reader first if deployed. Revert this PR to restore source
 and publication behavior. Existing feed paths and schema remain in service.
+
+## Review follow-up: repeated source checks
+
+A card separates the publisher date, the original extraction time for that
+evidence version and the current successful source check. An attributed 304
+keeps the prior extraction and publication date. A 200 with identical content
+also keeps the extraction time. A 200 whose current evidence is absent drops
+that card; a failed source does not carry the card forward. Conditional requests
+resume only with a matching saved card set for the evidence source. A source
+failure may cause one unconditional read at recovery.
+
+Conservative RSS selection rejects oversized summaries instead of cutting
+them, incomplete teasers and ambiguous fragments. The card points to its
+actual publisher RSS URL, article URL and full extracted sentence. Image
+labels requiring truncation are omitted. The consumer contract fixture begins
+with actual NASA and ESA artifacts from a local 2026-12-10 run, then uses the
+production lifecycle function to simulate a 304 after seven hours. This checks
+timestamp semantics without assuming the two publishers returned real 304s.

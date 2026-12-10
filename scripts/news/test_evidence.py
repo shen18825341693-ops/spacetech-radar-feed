@@ -19,3 +19,9 @@ class EvidenceTest(TestCase):
 
     def test_missing_fields_stay_missing(self):
         self.assertEqual(from_entry({}, 'https://example.org/article'), {'facts': [], 'assets': []})
+
+    def test_truncated_and_incomplete_text_is_not_emitted(self):
+        for text in ['NASA announced a major new space flight...', 'NASA announced a major new space flight…',
+                     'NASA announced a major new space flight', 'A' * 1999 + '. Extra context']:
+            fields = {'description': fromstring('<description>' + text + '</description>')}
+            self.assertEqual(from_entry(fields, 'https://example.org/article')['facts'], [])

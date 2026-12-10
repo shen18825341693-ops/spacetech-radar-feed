@@ -1,3 +1,4 @@
+import { buildCards } from "./news/evidence-lifecycle.mjs";
 import { createHash } from "node:crypto";
 import { readFile, writeFile, mkdir, rename } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
@@ -85,9 +86,10 @@ const evidenceSources = new Set(["nasa", "esa"]);
 let priorCards = [];
 try {
   const prior = JSON.parse(await readFile(evidencePath, "utf8"));
-  if (prior.schemaVersion === 1 && Array.isArray(prior.cards)) priorCards = prior.cards;
+  if (prior.schemaVersion === 1 && prior.newsCheckedAtUtc === previous?.checkedAtUtc && Array.isArray(prior.cards)) priorCards = prior.cards;
 } catch {}
 const newCards = new Map();
+const unchangedEvidenceSources = new Set();
 const targeted = [
   ["rocket-lab-newsroom", "https://www.sec.gov/edgar/browse/?CIK=1819994", "投资者公告、财报与合同补核"],
   ["spacex-investor", "https://www.sec.gov/edgar/search/", "监管披露补核；投资者列表未稳定解析"],
@@ -120,13 +122,16 @@ async function check(source) {
   try {
     if (!(await allowed(source.url))) throw Error("robots.txt disallows this path");
     const headers = {};
-    if (old?.adapterRevision === adapterRevision && old?.etag) headers["If-None-Match"] = old.etag;
-    if (old?.adapterRevision === adapterRevision && old?.lastModified)
+    const canReuse = old?.status === "ok" && old.adapterRevision === adapterRevision &&
+      (!evidenceSources.has(source.id) || priorCards.some(card => card?.sourceId === source.id));
+    if (canReuse && old?.etag) headers["If-None-Match"] = old.etag;
+    if (canReuse && old?.lastModified)
       headers["If-Modified-Since"] = old.lastModified;
     const r = await request(source.url, headers, Math.min(source.maxBytes || 3000000, 8000000),
       ["china-rocket", "spacex-sec", "rocket-lab-newsroom"].includes(source.id) ? "error" : "follow");
-    if (r.notModified && !old?.lastSuccessAtUtc)
+    if (r.notModified && (!canReuse || !old?.lastSuccessAtUtc))
       throw Error("304 without a saved successful result");
+    if (r.notModified && evidenceSources.has(source.id)) unchangedEvidenceSources.add(source.id);
     if (!r.notModified) {
       if (!source.hosts.includes(new URL(r.url).hostname.replace(/^www\./, "")))
         throw Error("Unexpected redirect host");
@@ -194,7 +199,8 @@ async function check(source) {
         if (evidenceSources.has(source.id) && entry.evidence) {
           const { facts, assets } = entry.evidence;
           if (facts.length || assets.length) newCards.set(url, {
-            sourceId: source.id, url, title, extractedAtUtc: now,
+            sourceId: source.id, url, title, publishedDate: item.publishedDate,
+            rssUrl: r.url, extractedAtUtc: now,
             verification: "publisher_extract_unverified", facts, assets,
           });
         }
@@ -281,14 +287,10 @@ await mkdir(root + "public/data", { recursive: true });
 await writeFile(output + ".tmp", JSON.stringify(data, null, 2) + "\n");
 await rename(output + ".tmp", output);
 const resultById = new Map(results.map(source => [source.id, source]));
-const savedCards = new Map(priorCards.map(card => [card.url, card]));
-const cards = items.flatMap(item => {
-  const source = resultById.get(item.sourceId);
-  const card = newCards.get(item.url) ?? savedCards.get(item.url);
-  if (source?.status !== "ok" || card?.sourceId !== item.sourceId ||
-      card?.title !== item.title || Date.parse(now) - Date.parse(card.extractedAtUtc) > 6 * 3600000) return [];
-  return [card];
-}).slice(0, 40);
+const cards = buildCards({
+  items, sources: results, collected: newCards, previous: priorCards,
+  unchanged: unchangedEvidenceSources, now,
+});
 let priorDiagnostics = [];
 try {
   const prior = JSON.parse(await readFile(evidencePath, "utf8"));
