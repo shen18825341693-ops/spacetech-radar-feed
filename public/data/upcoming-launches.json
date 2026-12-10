@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-10T20:43:48.856Z",
-  "checkedAtUtc": "2026-12-10T20:43:48.856Z",
+  "generatedAtUtc": "2026-12-10T22:43:42.844Z",
+  "checkedAtUtc": "2026-12-10T22:43:42.844Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -53,29 +53,6 @@
       "url": "https://spacelaunchnow.me/launch/angara-12-kosmos-unknown-payload"
     },
     {
-      "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-      "netUtc": "2026-12-11T13:15:00.000Z",
-      "windowStartUtc": "2026-12-11T13:15:00.000Z",
-      "windowEndUtc": "2026-12-11T14:35:00.000Z",
-      "precision": "hour",
-      "status": "go",
-      "vehicle": "Electron",
-      "mission": "BlackSky Gen-3 6",
-      "missionType": "Earth Science",
-      "orbit": "LEO",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.260881,
-        "lon": 177.865826
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/electron-blacksky-gen-3-6"
-    },
-    {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "netUtc": "2026-12-11T14:00:00.000Z",
       "windowStartUtc": "2026-12-11T14:00:00.000Z",
@@ -97,6 +74,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-53"
+    },
+    {
+      "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+      "netUtc": "2026-12-12T12:45:00.000Z",
+      "windowStartUtc": "2026-12-12T12:45:00.000Z",
+      "windowEndUtc": "2026-12-12T14:35:00.000Z",
+      "precision": "hour",
+      "status": "go",
+      "vehicle": "Electron",
+      "mission": "BlackSky Gen-3 6",
+      "missionType": "Earth Science",
+      "orbit": "LEO",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "name": "Unknown Pad",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.260881,
+        "lon": 177.865826
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/electron-blacksky-gen-3-6"
     },
     {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
@@ -192,9 +192,9 @@
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "netUtc": "2026-12-16T02:35:00.000Z",
-      "windowStartUtc": "2026-12-16T02:35:00.000Z",
-      "windowEndUtc": "2026-12-16T06:35:00.000Z",
+      "netUtc": "2026-12-17T02:21:00.000Z",
+      "windowStartUtc": "2026-12-17T02:21:00.000Z",
+      "windowEndUtc": "2026-12-17T06:21:00.000Z",
       "precision": "minute",
       "status": "tbc",
       "vehicle": "Falcon 9 Block 5",
