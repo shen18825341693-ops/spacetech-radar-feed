@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-10T06:43:47.059Z",
+  "updatedAtUtc": "2026-12-10T08:43:46.518Z",
   "launches": [
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
@@ -43,6 +43,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.spacex.com/updates/#supercomputer-principles",
+      "url": "https://www.spacex.com/updates/#supercomputer-principles",
+      "title": "Building the World’s Largest Supercomputer Campuses and Delivering Long-Lasting Value for the Communities Where We Operate",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-10",
+      "firstSeenAtUtc": "2026-12-10T06:53:28.512Z"
+    },
     {
       "id": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
       "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
@@ -516,18 +528,6 @@
       ],
       "publishedDate": "2026-12-08",
       "firstSeenAtUtc": "2026-12-08T08:17:50.655Z"
-    },
-    {
-      "id": "https://www.spacex.com/updates/#starship-to-florida",
-      "url": "https://www.spacex.com/updates/#starship-to-florida",
-      "title": "STARSHIP OPERATIONS COME TO FLORIDA",
-      "sourceId": "spacex",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-07",
-      "firstSeenAtUtc": "2026-12-07T22:17:51.635Z"
     }
   ]
 }
