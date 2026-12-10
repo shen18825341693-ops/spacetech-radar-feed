@@ -1,0 +1,583 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-10T05:27:42.573Z",
+  "newsCheckedAtUtc": "2026-12-10T05:27:42.573Z",
+  "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
+      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+      "publishedDate": "2026-12-09",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
+      "title": "Deep space first: Hera asteroid mission learns to fly itself",
+      "publishedDate": "2026-12-09",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "In a first for any European deep space mission, ESA’s Hera spacecraft fired its thrusters to change its course with no supervision from ground control on Earth.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead",
+      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+      "publishedDate": "2026-12-09",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://science.nasa.gov/wp-content/uploads/2026/05/cropped-james-riordion-300x300.jpg",
+          "label": "James Riordon",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract",
+      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+      "publishedDate": "2026-12-09",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
+          "label": "NASA insignia.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair",
+      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+      "publishedDate": "2026-12-09",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson",
+      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+      "publishedDate": "2026-12-09",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "The future of space exploration is taking shape in Houston.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The Texas A&M University Space Institute opened on Nov.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg?w=2048",
+          "label": "Visitors view an Artemis technology exhibit featuring a large spherical testing device and lunar exploration displays.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg?w=2048",
+          "label": "Group poses with spacesuit demonstrators and a Texas A&M Space Institute flag inside a lunar simulation facility.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test",
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+      "publishedDate": "2026-12-09",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope",
+      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+      "publishedDate": "2026-12-09",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Description NASA’s Europa Clipper was spotted after its Dec.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies",
+      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+      "publishedDate": "2026-12-09",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon",
+      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+      "publishedDate": "2026-12-09",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "3, using our home planet’s gravity for a boost on its way to the Jupiter system.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+      "title": "First images from Roman space telescope unveiled",
+      "publishedDate": "2026-12-08",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+      "title": "BepiColombo orbiters to separate on 9–10 December",
+      "publishedDate": "2026-12-04",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
+      "title": "Hera’s asteroid shows its crater face",
+      "publishedDate": "2026-12-03",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "The outsized asteroid crater due to a spacecraft impact is picked out in shadow in this image from the European Space Agency’s Hera mission.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The entire side of the smaller asteroid, Dimorphos, facing the larger asteroid Didymos, was turned into a flattened crater by NASA’s DART spacecraft colliding with it in 2022.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms",
+      "title": "Swarm unveils the impacts of different geomagnetic storms",
+      "publishedDate": "2026-12-02",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Swarm reveals how three different types of geomagnetic storm affect Earth’s upper atmosphere, shedding new light on the complex processes that shape our near-Earth space environment.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "publishedDate": "2026-12-02",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission",
+      "title": "Hera Assemble! 10 ways we made ESA's asteroid mission",
+      "publishedDate": "2026-12-01",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Space missions are the last word in ‘form follows function’.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Why then did the European Space Agency’s Hera spacecraft – extending human presence far beyond the limits of astronaut survivability, to a binary asteroid system millions of kilometres from Earth – end up taking the shape it did?",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-5p/ozone-hole-one-of-the-largest-in-decades",
+      "title": "Ozone hole one of the largest in decades",
+      "publishedDate": "2026-11-26",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "In contrast to the 2025 seasonal ozone hole above Antarctica, which was the fifth smallest since 1992, this year’s ozone hole ranks as one of the largest in 48 years.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
+      "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
+      "publishedDate": "2026-11-26",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Join the European Space Agency and Gaia mission representatives on Wednesday 2 December for the unveiling of Gaia Data Release 4, the mission’s first principal data release.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+      "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
+      "publishedDate": "2026-11-25",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Arriving at the site of humankind's first planetary defence experiment, the European Space Agency's Hera mission has found a miniature world of surprises.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years",
+      "title": "Euclid breaks own quasar record by 40 million years",
+      "publishedDate": "2026-11-24",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "The European Space Agency’s Euclid space telescope has discovered the most distant quasar to date: a rare 360 million-sun-mass galactic core seen just 630 million years after the Big Bang.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The discovery breaks Euclid’s own previous record, announced only a few months ago[1.1], by peering back in time an additional 40 million years.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+      "title": "BepiColombo safely in Mercury orbit despite unexpected challenge",
+      "publishedDate": "2026-11-23",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "On 21 November, starting at 18:24 UTC, BepiColombo achieved Mercury orbit insertion (MOI), the second major milestone of its planetary arrival phase.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "As soon as the signal from the spacecraft was re-established after a scheduled loss of contact, the Mission Control Team at the European Space Operations Centre (ESOC) in Darmstadt, Germany, saw that the spacecraft had entered safe mode.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-didymos-asteroid-in-eclipse",
+      "title": "Hera’s Didymos asteroid in eclipse",
+      "publishedDate": "2026-11-23",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "A solar eclipse in deep space, shown in this early view of the Didymos binary asteroids from the European Space Agency’s Hera mission for planetary defence.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The smaller Dimorphos moonlet is seen casting its shadow across part of its Didymos parent body, to blank out the Sun across the shaded stretch of rocky surface.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/earthcare/rain-breaks-up-earth-s-natural-sunshades",
+      "title": "Rain breaks up Earth’s natural sunshades",
+      "publishedDate": "2026-11-19",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "EarthCARE sheds light on one of the processes that leads to the breakup of vast, bright clouds that help keep our planet cool – with rain emerging as a key driver.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/watch-live-hera-s-first-images-of-post-impact-asteroid-dimorphos",
+      "title": "Watch live: Hera’s first images of post-impact asteroid Dimorphos",
+      "publishedDate": "2026-11-19",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "A little more than four years ago, humans moved an asteroid, as NASA’s DART spacecraft impacted a body called Dimorphos.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Now the European Space Agency’s Hera spacecraft has arrived at that same asteroid to find out what happened next.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T05:27:42.573Z"
+    }
+  ],
+  "diagnostics": [
+    {
+      "sourceId": "rocket-lab-newsroom",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=1819994",
+      "gap": "投资者公告、财报与合同补核",
+      "status": "error",
+      "reason": "HTTP 403",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": null,
+      "errorType": "access",
+      "previousStatus": null,
+      "lastNewItemAtUtc": null,
+      "consecutiveFailures": 1
+    },
+    {
+      "sourceId": "spacex-investor",
+      "url": "https://www.sec.gov/edgar/search/",
+      "gap": "监管披露补核；投资者列表未稳定解析",
+      "status": "error",
+      "reason": "HTTP 403",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": null,
+      "errorType": "access",
+      "previousStatus": "error",
+      "lastNewItemAtUtc": null,
+      "consecutiveFailures": 1
+    },
+    {
+      "sourceId": "spacex-sec",
+      "url": "https://ir.spacex.com/updates/",
+      "gap": "SEC 仅覆盖监管披露；投资者活动另核",
+      "status": "error",
+      "reason": "robots.txt unavailable: HTTP 403",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": null,
+      "errorType": "access",
+      "previousStatus": null,
+      "lastNewItemAtUtc": null,
+      "consecutiveFailures": 1
+    },
+    {
+      "sourceId": "china-rocket",
+      "url": "https://calt.spacechina.com/n482/n2653/index.html",
+      "gap": "捷龙原始任务及发布日期补核",
+      "status": "ok",
+      "reason": null,
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "errorType": null,
+      "previousStatus": "paused",
+      "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "sourceId": "blue-origin",
+      "url": "https://www.blueorigin.com/news",
+      "gap": "官网限流，合作任务查 NASA",
+      "status": "error",
+      "reason": "robots.txt unavailable: HTTP 429",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": null,
+      "errorType": "rate_limit",
+      "previousStatus": "error",
+      "lastNewItemAtUtc": null,
+      "consecutiveFailures": 1
+    },
+    {
+      "sourceId": "roscosmos",
+      "url": "https://www.nasa.gov/blogs/spacestation/",
+      "gap": "仅覆盖国际空间站合作任务",
+      "status": "error",
+      "reason": "robots.txt unavailable: HTTP 403",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": null,
+      "errorType": "access",
+      "previousStatus": "error",
+      "lastNewItemAtUtc": null,
+      "consecutiveFailures": 1
+    },
+    {
+      "sourceId": "expace",
+      "url": "https://kjj.wuhan.gov.cn/xwzx_8/kjspxw/202612/t20261209_2891729.html",
+      "gap": "快舟官方稳定入口待核实",
+      "status": "paused",
+      "reason": "Official news endpoint awaits verification / 官方新闻入口待核实",
+      "lastAttemptAtUtc": null,
+      "lastSuccessAtUtc": null,
+      "errorType": "paused",
+      "previousStatus": "paused",
+      "lastNewItemAtUtc": null,
+      "consecutiveFailures": 0
+    }
+  ]
+}

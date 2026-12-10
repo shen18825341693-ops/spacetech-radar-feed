@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAtUtc": "2026-12-10T05:17:51.015Z",
-  "lastSuccessfulCheckAtUtc": "2026-12-10T05:17:51.015Z",
+  "checkedAtUtc": "2026-12-10T05:27:42.573Z",
+  "lastSuccessfulCheckAtUtc": "2026-12-10T05:27:42.573Z",
   "status": "partial",
   "cadenceHours": 1,
   "sources": [
@@ -20,13 +20,13 @@
         "en": "Official Updates only; excludes X posts and mission pages.",
         "zh": "仅官网 Updates 公告；不包含 X 帖子和任务页。"
       },
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": null,
-      "lastModified": "Thu, 10 Dec 2026 05:08:47 GMT",
+      "lastModified": "Thu, 10 Dec 2026 05:10:15 GMT",
       "collectedCount": 27,
       "newestItemDate": "2026-12-07",
       "lastNewItemAtUtc": "2026-12-07T22:17:51.635Z"
@@ -47,13 +47,13 @@
         "zh": "官网任务页；日期为任务日期，不是发布日期。列有任务不代表已成功发射。"
       },
       "dateKind": "mission",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": null,
-      "lastModified": "Thu, 10 Dec 2026 05:08:48 GMT",
+      "lastModified": "Thu, 10 Dec 2026 05:12:03 GMT",
       "collectedCount": 27,
       "newestItemDate": "2026-12-21",
       "lastNewItemAtUtc": "2026-12-09T20:17:53.485Z"
@@ -73,7 +73,7 @@
         "en": "Official investor update page. Access failures are reported; not a complete regulatory or X feed.",
         "zh": "官方投资者公告页；访问失败会明确显示，不代表完整监管公告或 X 动态。"
       },
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
       "lastSuccessAtUtc": null,
       "status": "error",
       "reason": "HTTP 403",
@@ -84,10 +84,31 @@
       "lastNewItemAtUtc": null
     },
     {
+      "id": "spacex-sec",
+      "name": {
+        "en": "SpaceX · SEC filings",
+        "zh": "SpaceX · SEC 披露"
+      },
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "url": "https://data.sec.gov/submissions/CIK0001181412.json",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": null,
+      "status": "error",
+      "reason": "robots.txt unavailable: HTTP 403",
+      "etag": null,
+      "lastModified": null,
+      "collectedCount": 0,
+      "newestItemDate": null,
+      "lastNewItemAtUtc": null
+    },
+    {
       "id": "rocket-lab",
       "name": {
-        "en": "Rocket Lab",
-        "zh": "Rocket Lab"
+        "en": "Rocket Lab · legacy investor feed",
+        "zh": "Rocket Lab · 旧投资者来源"
       },
       "track": "commercial",
       "entityIds": [
@@ -96,13 +117,32 @@
       "url": "https://investors.rocketlabcorp.com/news",
       "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
       "lastSuccessAtUtc": "2026-12-09T23:17:59.037Z",
-      "status": "error",
-      "reason": "robots.txt unavailable: HTTP 403",
-      "etag": "\"1796768216\"",
-      "lastModified": "Tue, 08 Dec 2026 22:16:56 GMT",
+      "status": "paused",
+      "reason": "Legacy investor robots denied; newsroom and manual EDGAR coverage",
       "collectedCount": 11,
       "newestItemDate": "2026-12-08",
       "lastNewItemAtUtc": "2026-12-09T12:18:04.491Z"
+    },
+    {
+      "id": "rocket-lab-newsroom",
+      "name": {
+        "en": "Rocket Lab",
+        "zh": "Rocket Lab"
+      },
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "url": "https://rocketlabcorp.com/UPDATES/",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": null,
+      "status": "error",
+      "reason": "HTTP 403",
+      "etag": null,
+      "lastModified": null,
+      "collectedCount": 0,
+      "newestItemDate": null,
+      "lastNewItemAtUtc": null
     },
     {
       "id": "blue-origin",
@@ -115,7 +155,7 @@
         "blue-origin"
       ],
       "url": "https://www.blueorigin.com/news",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
       "lastSuccessAtUtc": null,
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
@@ -136,9 +176,9 @@
         "firefly"
       ],
       "url": "https://fireflyspace.com/feed/",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": "\"90dbbb179ed73af0ea18e5ff7de36482\"",
@@ -158,9 +198,9 @@
         "ula"
       ],
       "url": "https://newsroom.ulalaunch.com/",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": null,
@@ -184,12 +224,12 @@
         "en": "Public server-rendered newsroom article cards and their CMS publication dates only; excludes client-side search results. The public cards may be older than the latest release.",
         "zh": "仅官网服务端公开的新闻卡片及其CMS发布日期；不含动态搜索结果，公开卡片可能早于最新公告。"
       },
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
-      "etag": "\"sype2hcpr31yb6\"",
+      "etag": "W/\"sype2hcpr31yb6\"",
       "lastModified": null,
       "collectedCount": 1,
       "newestItemDate": "2026-06-03",
@@ -225,13 +265,13 @@
         "astra"
       ],
       "url": "https://astra.com/news",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": null,
-      "lastModified": "Mon, 07 Dec 2026 11:38:12 GMT",
+      "lastModified": "Mon, 07 Dec 2026 13:17:52 GMT",
       "collectedCount": 9,
       "newestItemDate": "2026-06-12",
       "lastNewItemAtUtc": "2026-11-28T04:39:39.545Z"
@@ -247,9 +287,9 @@
         "arianespace"
       ],
       "url": "https://newsroom.arianespace.com/",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": null,
@@ -269,9 +309,9 @@
         "isar"
       ],
       "url": "https://isaraerospace.com/newsroom",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": null,
@@ -291,9 +331,9 @@
         "landspace"
       ],
       "url": "https://www.landspace.com/",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": null,
@@ -313,9 +353,9 @@
         "galactic-energy"
       ],
       "url": "https://www.galactic-energy.cn/",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": null,
@@ -335,9 +375,9 @@
         "cas-space"
       ],
       "url": "https://imech.cas.cn/casls/news/qydt/",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": null,
@@ -361,9 +401,9 @@
         "en": "Public official news API; dates are the published create_time fields, not launch dates.",
         "zh": "官网公开新闻接口；日期采用公告时间字段，不当作发射时间。"
       },
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": null,
@@ -383,9 +423,9 @@
         "space-pioneer"
       ],
       "url": "https://www.spacepioneer.cc/",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": "\"c7fa-Dz9MRtKk4xdhUy4mYlYV0hZVXKs\"",
@@ -409,9 +449,9 @@
         "en": "Articles linked by the official newsroom, including WeChat-hosted coverage; dates come from the company listing. Not the complete WeChat feed.",
         "zh": "官网新闻栏目所链接的文章（含微信承载的报道）；日期取官网列表，不代表完整公众号动态。"
       },
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": "\"56d30-TPvqASgIrDygTgFQaIrPInx3uk0\"",
@@ -449,14 +489,17 @@
       "entityIds": [
         "china-rocket"
       ],
-      "url": null,
-      "lastAttemptAtUtc": null,
-      "lastSuccessAtUtc": null,
-      "status": "paused",
-      "reason": "Official news endpoint awaits verification / 官方新闻入口待核实",
-      "collectedCount": 0,
-      "newestItemDate": null,
-      "lastNewItemAtUtc": null
+      "url": "https://www.spacechina.com/n25/n148/n272/n4791/index.html",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
+      "status": "ok",
+      "reason": null,
+      "etag": "W/\"6a72e30f-a167\"",
+      "lastModified": "Wed, 05 Aug 2026 07:15:27 GMT",
+      "collectedCount": 1,
+      "newestItemDate": "2026-08-05",
+      "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z"
     },
     {
       "id": "skyroot",
@@ -473,9 +516,9 @@
         "en": "Official newsroom links to government and partner announcements only. Listing dates can differ from original publication dates, so unverified publication dates remain empty.",
         "zh": "仅官网所链接的政府、合作方公告；列表日期可能与原文不同，未经核实的原文发布日期留空。"
       },
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": null,
@@ -495,11 +538,10 @@
         "china"
       ],
       "url": "https://www.cnsa.gov.cn/",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
       "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
-      "status": "ok",
-      "reason": null,
+      "status": "error",
+      "reason": "robots.txt unavailable: fetch failed",
       "etag": "\"6b1a1cd6-2a80b\"",
       "lastModified": "Thu, 10 Dec 2026 03:30:30 GMT",
       "collectedCount": 19,
@@ -517,9 +559,9 @@
         "china"
       ],
       "url": "https://www.cmse.gov.cn/xwzx/zhxw/",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": null,
@@ -539,9 +581,9 @@
         "usa"
       ],
       "url": "https://www.nasa.gov/news-release/feed/",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": "W/\"63cd630a6d23b3fa818db5864668216e\"",
@@ -561,9 +603,9 @@
         "europe"
       ],
       "url": "https://www.esa.int/rss/latest-news-homepage.rss",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": null,
@@ -583,13 +625,13 @@
         "japan"
       ],
       "url": "https://global.jaxa.jp/rss/press.rdf",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
-      "etag": "\"2f14-6623ffbedac37\"",
-      "lastModified": "Thu, 10 Dec 2026 04:26:49 GMT",
+      "etag": "\"2f14-66240d37e380f\"",
+      "lastModified": "Thu, 10 Dec 2026 05:27:05 GMT",
       "collectedCount": 23,
       "newestItemDate": "2026-12-03",
       "lastNewItemAtUtc": "2026-12-03T07:17:52.326Z"
@@ -605,9 +647,9 @@
         "india"
       ],
       "url": "https://www.isro.gov.in/",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
-      "lastSuccessAtUtc": "2026-12-10T05:17:51.015Z",
-      "adapterRevision": "bbfeca96652c4a992648a5934085b421ef9bd3977c0e63b593880d5f40a0c0e3",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
+      "lastSuccessAtUtc": "2026-12-10T05:27:42.573Z",
+      "adapterRevision": "9c5cc4ca6dc7ed6fbbb5ed25ba0e04ffed16a534261338fe64f224e88db031a0",
       "status": "ok",
       "reason": null,
       "etag": null,
@@ -627,7 +669,7 @@
         "russia"
       ],
       "url": "https://www.roscosmos.ru/news/",
-      "lastAttemptAtUtc": "2026-12-10T05:17:51.015Z",
+      "lastAttemptAtUtc": "2026-12-10T05:27:42.573Z",
       "lastSuccessAtUtc": null,
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
@@ -638,8 +680,8 @@
       "lastNewItemAtUtc": null
     }
   ],
-  "addedCount": 0,
-  "lastNewItemAtUtc": "2026-12-10T04:17:50.821Z",
+  "addedCount": 1,
+  "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
   "items": [
     {
       "url": "https://www.spacex.com/launches/sl-15-19",
@@ -3382,6 +3424,18 @@
       ],
       "firstSeenAtUtc": "2026-11-28T04:41:30.495Z",
       "id": "https://www.spacex.com/updates/#terafab"
+    },
+    {
+      "url": "https://www.spacechina.com/n25/n148/n272/n4791/c4679932/content.html",
+      "title": "捷龙三号火箭成功发射东方慧眼高光谱01、02星",
+      "publishedDate": "2026-08-05",
+      "sourceId": "china-rocket",
+      "track": "national",
+      "entityIds": [
+        "china-rocket"
+      ],
+      "firstSeenAtUtc": "2026-12-10T05:27:42.573Z",
+      "id": "https://www.spacechina.com/n25/n148/n272/n4791/c4679932/content.html"
     },
     {
       "url": "https://global.jaxa.jp/press/2026/08/20260803-1_e.html",
