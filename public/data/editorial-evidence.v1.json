@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-10T12:17:59.079Z",
-  "newsCheckedAtUtc": "2026-12-10T12:17:59.079Z",
+  "generatedAtUtc": "2026-12-10T13:17:50.958Z",
+  "newsCheckedAtUtc": "2026-12-10T13:17:50.958Z",
   "cards": [
     {
       "sourceId": "esa",
@@ -22,41 +22,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
-      "title": "A Wet Turnaround for the Four Corners",
-      "publishedDate": "2026-12-10",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-10T06:17:52.819Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
-      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-      "publishedDate": "2026-12-09",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
+      "sourceCheckedAtUtc": "2026-12-10T13:17:50.958Z"
     },
     {
       "sourceId": "esa",
@@ -73,148 +39,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead",
-      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-      "publishedDate": "2026-12-09",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://science.nasa.gov/wp-content/uploads/2026/05/cropped-james-riordion-300x300.jpg",
-          "label": "James Riordon",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract",
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "publishedDate": "2026-12-09",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
-          "label": "NASA insignia.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair",
-      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-      "publishedDate": "2026-12-09",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson",
-      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-      "publishedDate": "2026-12-09",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "The future of space exploration is taking shape in Houston.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "The Texas A&M University Space Institute opened on Nov.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg?w=2048",
-          "label": "Visitors view an Artemis technology exhibit featuring a large spherical testing device and lunar exploration displays.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg?w=2048",
-          "label": "Group poses with spacesuit demonstrators and a Texas A&M Space Institute flag inside a lunar simulation facility.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test",
-      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-      "publishedDate": "2026-12-09",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies",
-      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-      "publishedDate": "2026-12-09",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
+      "sourceCheckedAtUtc": "2026-12-10T13:17:50.958Z"
     },
     {
       "sourceId": "esa",
@@ -231,7 +56,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
+      "sourceCheckedAtUtc": "2026-12-10T13:17:50.958Z"
     },
     {
       "sourceId": "esa",
@@ -252,7 +77,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
+      "sourceCheckedAtUtc": "2026-12-10T13:17:50.958Z"
     },
     {
       "sourceId": "esa",
@@ -273,7 +98,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
+      "sourceCheckedAtUtc": "2026-12-10T13:17:50.958Z"
     },
     {
       "sourceId": "esa",
@@ -290,7 +115,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
+      "sourceCheckedAtUtc": "2026-12-10T13:17:50.958Z"
     },
     {
       "sourceId": "esa",
@@ -307,7 +132,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
+      "sourceCheckedAtUtc": "2026-12-10T13:17:50.958Z"
     },
     {
       "sourceId": "esa",
@@ -328,7 +153,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
+      "sourceCheckedAtUtc": "2026-12-10T13:17:50.958Z"
     },
     {
       "sourceId": "esa",
@@ -345,7 +170,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
+      "sourceCheckedAtUtc": "2026-12-10T13:17:50.958Z"
     },
     {
       "sourceId": "esa",
@@ -362,7 +187,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
+      "sourceCheckedAtUtc": "2026-12-10T13:17:50.958Z"
     },
     {
       "sourceId": "esa",
@@ -379,7 +204,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
+      "sourceCheckedAtUtc": "2026-12-10T13:17:50.958Z"
     },
     {
       "sourceId": "esa",
@@ -400,7 +225,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
+      "sourceCheckedAtUtc": "2026-12-10T13:17:50.958Z"
     },
     {
       "sourceId": "esa",
@@ -421,7 +246,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
+      "sourceCheckedAtUtc": "2026-12-10T13:17:50.958Z"
     },
     {
       "sourceId": "esa",
@@ -442,7 +267,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
+      "sourceCheckedAtUtc": "2026-12-10T13:17:50.958Z"
     },
     {
       "sourceId": "esa",
@@ -459,7 +284,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T12:17:59.079Z"
+      "sourceCheckedAtUtc": "2026-12-10T13:17:50.958Z"
     }
   ],
   "diagnostics": [
@@ -469,25 +294,25 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T12:17:59.079Z",
+      "lastAttemptAtUtc": "2026-12-10T13:17:50.958Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 9
+      "consecutiveFailures": 10
     },
     {
       "sourceId": "spacex-investor",
       "url": "https://www.sec.gov/edgar/search/",
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
-      "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T12:17:59.079Z",
+      "reason": "No matching headlines; parser or access needs review",
+      "lastAttemptAtUtc": "2026-12-10T13:17:50.958Z",
       "lastSuccessAtUtc": null,
-      "errorType": "access",
+      "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 9
+      "consecutiveFailures": 10
     },
     {
       "sourceId": "spacex-sec",
@@ -495,12 +320,12 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T12:17:59.079Z",
+      "lastAttemptAtUtc": "2026-12-10T13:17:50.958Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 9
+      "consecutiveFailures": 10
     },
     {
       "sourceId": "china-rocket",
@@ -508,8 +333,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-10T12:17:59.079Z",
-      "lastSuccessAtUtc": "2026-12-10T12:17:59.079Z",
+      "lastAttemptAtUtc": "2026-12-10T13:17:50.958Z",
+      "lastSuccessAtUtc": "2026-12-10T13:17:50.958Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -521,12 +346,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-10T12:17:59.079Z",
+      "lastAttemptAtUtc": "2026-12-10T13:17:50.958Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 9
+      "consecutiveFailures": 10
     },
     {
       "sourceId": "roscosmos",
@@ -534,12 +359,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T12:17:59.079Z",
+      "lastAttemptAtUtc": "2026-12-10T13:17:50.958Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 9
+      "consecutiveFailures": 10
     },
     {
       "sourceId": "expace",
