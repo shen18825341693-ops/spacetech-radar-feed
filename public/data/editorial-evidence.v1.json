@@ -1,8 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-10T14:17:59.068Z",
-  "newsCheckedAtUtc": "2026-12-10T14:17:59.068Z",
+  "generatedAtUtc": "2026-12-10T15:17:55.636Z",
+  "newsCheckedAtUtc": "2026-12-10T15:17:55.636Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies",
+      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+      "publishedDate": "2026-12-10",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-10T15:17:55.636Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The progress was highlighted during a technical review and working group meetings held Nov.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/november-2026-group-photo.jpg?w=1800",
+          "label": "HiCAM technical review participants pose outdoors in rows, with a participant in the front holding an Advanced Composites Consortium HiCAM sign.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
+    },
     {
       "sourceId": "esa",
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
@@ -22,7 +50,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "nasa",
@@ -39,7 +67,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "nasa",
@@ -56,7 +84,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "esa",
@@ -73,7 +101,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "nasa",
@@ -97,7 +125,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "nasa",
@@ -125,7 +153,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "nasa",
@@ -142,7 +170,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "nasa",
@@ -176,7 +204,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "nasa",
@@ -197,24 +225,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies",
-      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-      "publishedDate": "2026-12-09",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-10T14:17:59.068Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "esa",
@@ -231,7 +242,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "esa",
@@ -252,7 +263,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "esa",
@@ -273,7 +284,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "esa",
@@ -290,7 +301,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "esa",
@@ -307,7 +318,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "esa",
@@ -328,7 +339,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "esa",
@@ -345,7 +356,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "esa",
@@ -362,7 +373,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "esa",
@@ -379,7 +390,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "esa",
@@ -400,7 +411,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "esa",
@@ -421,7 +432,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "esa",
@@ -442,7 +453,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     },
     {
       "sourceId": "esa",
@@ -459,7 +470,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T14:17:59.068Z"
+      "sourceCheckedAtUtc": "2026-12-10T15:17:55.636Z"
     }
   ],
   "diagnostics": [
@@ -469,12 +480,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T14:17:59.068Z",
+      "lastAttemptAtUtc": "2026-12-10T15:17:55.636Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "spacex-investor",
@@ -482,12 +493,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-10T14:17:59.068Z",
+      "lastAttemptAtUtc": "2026-12-10T15:17:55.636Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "spacex-sec",
@@ -495,12 +506,12 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T14:17:59.068Z",
+      "lastAttemptAtUtc": "2026-12-10T15:17:55.636Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "china-rocket",
@@ -508,8 +519,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-10T14:17:59.068Z",
-      "lastSuccessAtUtc": "2026-12-10T14:17:59.068Z",
+      "lastAttemptAtUtc": "2026-12-10T15:17:55.636Z",
+      "lastSuccessAtUtc": "2026-12-10T15:17:55.636Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -521,12 +532,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-10T14:17:59.068Z",
+      "lastAttemptAtUtc": "2026-12-10T15:17:55.636Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "roscosmos",
@@ -534,12 +545,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T14:17:59.068Z",
+      "lastAttemptAtUtc": "2026-12-10T15:17:55.636Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "expace",
