@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-10T12:43:39.662Z",
-  "checkedAtUtc": "2026-12-10T12:43:39.662Z",
+  "generatedAtUtc": "2026-12-10T14:43:47.841Z",
+  "checkedAtUtc": "2026-12-10T14:43:47.841Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -404,7 +404,7 @@
     },
     {
       "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
-      "utc": "2026-12-03T03:30:00.000Z",
+      "utc": "2026-12-03T03:22:00.000Z",
       "outcome": "success",
       "vehicle": "Soyuz 2.1b",
       "mission": "16 x Rassvet-3",

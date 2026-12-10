@@ -3,7 +3,7 @@
   "fromDate": "2026-11-30",
   "toDate": "2026-12-06",
   "final": true,
-  "updatedAtUtc": "2026-12-10T12:43:41.979Z",
+  "updatedAtUtc": "2026-12-10T14:43:51.019Z",
   "launches": [
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -43,7 +43,7 @@
     },
     {
       "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
-      "utc": "2026-12-03T03:30:00.000Z",
+      "utc": "2026-12-03T03:22:00.000Z",
       "outcome": "success",
       "vehicle": "Soyuz 2.1b",
       "mission": "16 x Rassvet-3",
