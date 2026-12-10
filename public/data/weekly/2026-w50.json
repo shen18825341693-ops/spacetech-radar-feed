@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-10T16:43:50.112Z",
+  "updatedAtUtc": "2026-12-10T18:43:47.001Z",
   "launches": [
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
@@ -43,6 +43,30 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure",
+      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure",
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-10",
+      "firstSeenAtUtc": "2026-12-10T17:18:01.724Z"
+    },
+    {
+      "id": "https://www.spacex.com/updates/#sharing-the-sky",
+      "url": "https://www.spacex.com/updates/#sharing-the-sky",
+      "title": "Sharing the Sky",
+      "sourceId": "spacex",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-10",
+      "firstSeenAtUtc": "2026-12-10T17:18:01.724Z"
+    },
     {
       "id": "https://newsroom.arianespace.com/ariane-6-flight-va272",
       "url": "https://newsroom.arianespace.com/ariane-6-flight-va272",
@@ -497,30 +521,6 @@
       "id": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch",
       "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch",
       "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
-    },
-    {
-      "id": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance",
-      "url": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance",
-      "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
-    },
-    {
-      "id": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge",
-      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge",
-      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
       "sourceId": "nasa",
       "track": "national",
       "entityIds": [
