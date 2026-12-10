@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-10T08:43:46.518Z",
+  "updatedAtUtc": "2026-12-10T10:43:43.423Z",
   "launches": [
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
@@ -43,6 +43,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-10",
+      "firstSeenAtUtc": "2026-12-10T10:17:50.703Z"
+    },
     {
       "id": "https://www.spacex.com/updates/#supercomputer-principles",
       "url": "https://www.spacex.com/updates/#supercomputer-principles",
@@ -516,18 +528,6 @@
       ],
       "publishedDate": "2026-12-08",
       "firstSeenAtUtc": "2026-12-08T16:17:50.778Z"
-    },
-    {
-      "id": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
-      "title": "First images from Roman space telescope unveiled",
-      "sourceId": "esa",
-      "track": "national",
-      "entityIds": [
-        "europe"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T08:17:50.655Z"
     }
   ]
 }
