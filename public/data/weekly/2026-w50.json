@@ -3,8 +3,26 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-09T22:43:46.665Z",
+  "updatedAtUtc": "2026-12-10T00:43:47.092Z",
   "launches": [
+    {
+      "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+      "utc": "2026-12-09T23:27:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 4B",
+      "mission": "Yaogan 56-22 to 27",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 22,
+        "name": "Launch Area 94 (SLS-2 / 603)",
+        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 40.960482,
+        "lon": 100.298059
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-4b-yaogan-56-22-to-27"
+    },
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
       "utc": "2026-12-07T15:50:00.000Z",
@@ -25,6 +43,44 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.spacex.com/launches/nrol53",
+      "url": "https://www.spacex.com/launches/nrol53",
+      "title": "NROL-53 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-10",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-03T17:18:09.152Z"
+    },
+    {
+      "id": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
+      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
+      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-09",
+      "firstSeenAtUtc": "2026-12-10T00:17:53.600Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
+      "url": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
+      "title": "Deep space first: Hera asteroid mission learns to fly itself",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-09",
+      "firstSeenAtUtc": "2026-12-10T00:17:53.600Z"
+    },
     {
       "id": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead",
       "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead",
@@ -467,42 +523,6 @@
       "id": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud",
       "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud",
       "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-07",
-      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
-    },
-    {
-      "id": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth",
-      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-07",
-      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
-    },
-    {
-      "id": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster",
-      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-07",
-      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
-    },
-    {
-      "id": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole",
-      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
       "sourceId": "nasa",
       "track": "national",
       "entityIds": [

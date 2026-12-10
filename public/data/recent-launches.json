@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-09T22:43:44.311Z",
-  "checkedAtUtc": "2026-12-09T22:43:44.311Z",
+  "generatedAtUtc": "2026-12-10T00:43:44.300Z",
+  "checkedAtUtc": "2026-12-10T00:43:44.300Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -473,6 +473,24 @@
         "lon": -120.611
       },
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-oneweb-21"
+    },
+    {
+      "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+      "utc": "2026-12-09T23:27:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 4B",
+      "mission": "Yaogan 56-22 to 27",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 22,
+        "name": "Launch Area 94 (SLS-2 / 603)",
+        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 40.960482,
+        "lon": 100.298059
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-4b-yaogan-56-22-to-27"
     }
   ]
 }
