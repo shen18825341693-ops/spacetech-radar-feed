@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+  pull_request:
+    paths: [".github/workflows/official-news.yml", "scripts/news/**", "scripts/sync-news.mjs", "data/news-sources.json"]
   push:
     branches: [main]
     paths:
@@ -25,7 +27,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          persist-credentials: ${{ github.event_name != 'pull_request' }}
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
@@ -35,15 +37,17 @@ jobs:
           python3 -m unittest discover -s scripts/news -p 'test_*.py'
           node --test scripts/news/*.test.mjs
       - name: Collect official headlines
+        if: github.event_name != 'pull_request'
         id: collect
         continue-on-error: true
         run: node scripts/sync-news.mjs
       - name: Publish validated data
+        if: github.event_name != 'pull_request'
         run: |
           node scripts/news/validate.mjs
           git config user.name 'spacetech-radar-bot'
           git config user.email 'actions@users.noreply.github.com'
-          git add public/data/official-news.json
+          git add public/data/official-news.json public/data/editorial-evidence.v1.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'data: refresh official space headlines'
           # A concurrent editorial update must never be overwritten.

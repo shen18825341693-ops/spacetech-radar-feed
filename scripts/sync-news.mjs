@@ -18,12 +18,13 @@ if (previous && (previous.schemaVersion !== 1 || !Array.isArray(previous.items))
 const now = new Date().toISOString();
 const agent = "SpaceTechRadar/1.0 (+https://github.com/shen18825341693-ops/spacetech-radar)";
 const robots = new Map();
-async function request(url, headers = {}, maxBytes = 3000000) {
+async function request(url, headers = {}, maxBytes = 3000000, redirect = "follow") {
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
       const r = await fetch(url, {
         headers: { "User-Agent": agent, ...headers },
         signal: AbortSignal.timeout(16000),
+        redirect,
       });
       if (r.status === 304) return { notModified: true, headers: r.headers, url: r.url };
       if (!r.ok) {
@@ -73,11 +74,29 @@ async function allowed(url) {
 const adapterRevision = createHash("sha256")
   .update(JSON.stringify(config))
   .update(await readFile(root + "scripts/news/parse-source.py"))
+  .update(await readFile(root + "scripts/news/evidence.py"))
   .update(await readFile(root + "src/lib/ingest.ts"))
   .update(await readFile(fileURLToPath(import.meta.url)))
   .digest("hex");
 const oldSources = new Map((previous?.sources || []).map((s) => [s.id, s]));
 const incoming = [];
+const evidencePath = root + "public/data/editorial-evidence.v1.json";
+const evidenceSources = new Set(["nasa", "esa"]);
+let priorCards = [];
+try {
+  const prior = JSON.parse(await readFile(evidencePath, "utf8"));
+  if (prior.schemaVersion === 1 && Array.isArray(prior.cards)) priorCards = prior.cards;
+} catch {}
+const newCards = new Map();
+const targeted = [
+  ["rocket-lab-newsroom", "https://www.sec.gov/edgar/browse/?CIK=1819994", "投资者公告、财报与合同补核"],
+  ["spacex-investor", "https://www.sec.gov/edgar/search/", "监管披露补核；投资者列表未稳定解析"],
+  ["spacex-sec", "https://ir.spacex.com/updates/", "SEC 仅覆盖监管披露；投资者活动另核"],
+  ["china-rocket", "https://calt.spacechina.com/n482/n2653/index.html", "捷龙原始任务及发布日期补核"],
+  ["blue-origin", "https://www.blueorigin.com/news", "官网限流，合作任务查 NASA"],
+  ["roscosmos", "https://www.nasa.gov/blogs/spacestation/", "仅覆盖国际空间站合作任务"],
+  ["expace", "https://kjj.wuhan.gov.cn/xwzx_8/kjspxw/202612/t20261209_2891729.html", "快舟官方稳定入口待核实"],
+];
 async function check(source) {
   const old = oldSources.get(source.id);
   const base = {
@@ -104,7 +123,8 @@ async function check(source) {
     if (old?.adapterRevision === adapterRevision && old?.etag) headers["If-None-Match"] = old.etag;
     if (old?.adapterRevision === adapterRevision && old?.lastModified)
       headers["If-Modified-Since"] = old.lastModified;
-    const r = await request(source.url, headers, Math.min(source.maxBytes || 3000000, 8000000));
+    const r = await request(source.url, headers, Math.min(source.maxBytes || 3000000, 8000000),
+      ["china-rocket", "spacex-sec", "rocket-lab-newsroom"].includes(source.id) ? "error" : "follow");
     if (r.notModified && !old?.lastSuccessAtUtc)
       throw Error("304 without a saved successful result");
     if (!r.notModified) {
@@ -118,6 +138,7 @@ async function check(source) {
         }),
       );
       const selected = new Map();
+      let detailBudget = 2;
       for (const entry of parsed) {
         let url;
         try {
@@ -135,6 +156,20 @@ async function check(source) {
         )
           continue;
         if (source.titlePattern && !new RegExp(source.titlePattern, "i").test(title)) continue;
+        if (source.id === "china-rocket" && !entry.publishedDate && detailBudget > 0) {
+          const known = previous?.items.find(item => item.sourceId === source.id && item.url === url);
+          if (known?.publishedDate) entry.publishedDate = known.publishedDate;
+          else {
+            detailBudget--;
+            try {
+              if (await allowed(url)) {
+                const detail = await request(url, {}, 500000, "error");
+                const date = /日期[：:]\s*(20\d{2})年(\d{2})月(\d{2})日/.exec(detail.text);
+                if (date) entry.publishedDate = date.slice(1).join("-");
+              }
+            } catch { /* A listing without a verified year remains undated. */ }
+          }
+        }
         if (
           entry.publishedDate &&
           (entry.publishedDate >
@@ -156,6 +191,13 @@ async function check(source) {
           entityIds: source.entityIds,
           firstSeenAtUtc: now,
         };
+        if (evidenceSources.has(source.id) && entry.evidence) {
+          const { facts, assets } = entry.evidence;
+          if (facts.length || assets.length) newCards.set(url, {
+            sourceId: source.id, url, title, extractedAtUtc: now,
+            verification: "publisher_extract_unverified", facts, assets,
+          });
+        }
         // Prefer complete non-truncated headlines over carousel duplicates.
         const prior = selected.get(url);
         if (!prior || (/\.\.\.|…/.test(prior.title) && !/\.\.\.|…/.test(title)))
@@ -238,6 +280,39 @@ const data = {
 await mkdir(root + "public/data", { recursive: true });
 await writeFile(output + ".tmp", JSON.stringify(data, null, 2) + "\n");
 await rename(output + ".tmp", output);
+const resultById = new Map(results.map(source => [source.id, source]));
+const savedCards = new Map(priorCards.map(card => [card.url, card]));
+const cards = items.flatMap(item => {
+  const source = resultById.get(item.sourceId);
+  const card = newCards.get(item.url) ?? savedCards.get(item.url);
+  if (source?.status !== "ok" || card?.sourceId !== item.sourceId ||
+      card?.title !== item.title || Date.parse(now) - Date.parse(card.extractedAtUtc) > 6 * 3600000) return [];
+  return [card];
+}).slice(0, 40);
+let priorDiagnostics = [];
+try {
+  const prior = JSON.parse(await readFile(evidencePath, "utf8"));
+  if (Array.isArray(prior.diagnostics)) priorDiagnostics = prior.diagnostics;
+} catch {}
+const diagnostics = targeted.map(([sourceId, url, gap]) => {
+  const current = resultById.get(sourceId);
+  const prior = oldSources.get(sourceId);
+  const status = current?.status ?? "unknown";
+  const reason = current?.reason ?? null;
+  return { sourceId, url, gap, status, reason, lastAttemptAtUtc: current?.lastAttemptAtUtc ?? null,
+    lastSuccessAtUtc: current?.lastSuccessAtUtc ?? null,
+    errorType: status === "paused" ? "paused" : status !== "error" ? null :
+      /429/.test(reason) ? "rate_limit" : /403|disallows/.test(reason) ? "access" :
+        /No matching|parser/.test(reason) ? "parse" : "fetch",
+    previousStatus: prior?.status ?? null,
+    lastNewItemAtUtc: enrichedResults.find(source => source.id === sourceId)?.lastNewItemAtUtc ?? null,
+    consecutiveFailures: status === "error" ?
+      1 + (priorDiagnostics.find(row => row.sourceId === sourceId)?.consecutiveFailures ?? 0) : 0 };
+});
+await writeFile(evidencePath + ".tmp", JSON.stringify({
+  schemaVersion: 1, generatedAtUtc: now, newsCheckedAtUtc: now, cards, diagnostics,
+}, null, 2) + "\n");
+await rename(evidencePath + ".tmp", evidencePath);
 console.log(
   JSON.stringify(
     {

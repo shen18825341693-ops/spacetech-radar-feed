@@ -1,6 +1,7 @@
 """Bounded RSS/Atom/RDF or HTML headline extraction. No scripts are executed."""
 import sys, json, re, html, email.utils
 import xml.etree.ElementTree as ET
+from evidence import from_entry
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 
@@ -65,6 +66,23 @@ def iso_date(s, day_first=False):
     return None
 
 def extract(text, kind):
+    if kind == 'spacex-sec':
+        data = json.loads(text)
+        if str(data.get('cik', '')).lstrip('0') != '1181412':
+            raise ValueError('Unexpected SEC issuer')
+        recent = data['filings']['recent']
+        result = []
+        for form, date, accession, document in zip(
+            recent['form'], recent['filingDate'], recent['accessionNumber'], recent['primaryDocument']
+        ):
+            if form not in ('8-K', '10-Q', '10-K', '6-K') or not iso_date(date):
+                continue
+            if not re.fullmatch(r'[0-9-]{20}', accession) or not re.fullmatch(r'[a-zA-Z0-9_.-]+[.]htm[l]?', document):
+                continue
+            result.append({'title': 'SpaceX SEC filing ' + form + ' · ' + date,
+                           'url': 'https://www.sec.gov/Archives/edgar/data/1181412/' + accession.replace('-', '') + '/' + document,
+                           'publishedDate': date})
+        return result
     if kind == 'northrop':
         m=re.search(r'<script\b[^>]*id=[\"\']__NEXT_DATA__[\"\'][^>]*>(.*?)</script>',text,re.S)
         if not m: raise ValueError('Missing newsroom public CMS data')
@@ -105,7 +123,8 @@ def extract(text, kind):
             title=fields.get('title'); link=fields.get('link')
             if title is None or link is None: continue
             date=next((fields[k].text for k in ('pubDate','published','date','updated') if k in fields),None)
-            result.append({'title':clean(''.join(title.itertext())), 'url':link.attrib.get('href') or clean(link.text), 'publishedDate':iso_date(date)})
+            url = link.attrib.get('href') or clean(link.text)
+            result.append({'title':clean(''.join(title.itertext())), 'url':url, 'publishedDate':iso_date(date), 'evidence':from_entry(fields, url)})
         return result
     tree=Tree();tree.feed(text); result=[]
     for a in tree.links:
