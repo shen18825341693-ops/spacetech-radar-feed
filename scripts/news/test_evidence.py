@@ -25,3 +25,15 @@ class EvidenceTest(TestCase):
                      'NASA announced a major new space flight', 'A' * 1999 + '. Extra context']:
             fields = {'description': fromstring('<description>' + text + '</description>')}
             self.assertEqual(from_entry(fields, 'https://example.org/article')['facts'], [])
+
+    def test_image_label_over_180_is_excluded_without_truncation(self):
+        label = "A" * 180
+        fields = {'encoded': fromstring(
+            '<encoded><![CDATA['
+            f'<img src="/at-limit.jpg" alt="{label}">'
+            f'<img src="/over-limit.jpg" alt="{label}B">'
+            ']]></encoded>'
+        )}
+        assets = from_entry(fields, 'https://example.org/article')['assets']
+        self.assertEqual([(asset['url'], asset['label']) for asset in assets],
+                         [('https://example.org/at-limit.jpg', label)])
