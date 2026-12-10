@@ -19,7 +19,21 @@ concurrency:
   group: official-news-sync
   cancel-in-progress: false
 jobs:
+  check-pr:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: |
+          python3 -m unittest discover -s scripts/news -p 'test_*.py'
+          node --test scripts/news/*.test.mjs
   sync:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -27,7 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: ${{ github.event_name != 'pull_request' }}
+          ref: main
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
@@ -37,12 +51,10 @@ jobs:
           python3 -m unittest discover -s scripts/news -p 'test_*.py'
           node --test scripts/news/*.test.mjs
       - name: Collect official headlines
-        if: github.event_name != 'pull_request'
         id: collect
         continue-on-error: true
         run: node scripts/sync-news.mjs
       - name: Publish validated data
-        if: github.event_name != 'pull_request'
         run: |
           node scripts/news/validate.mjs
           git config user.name 'spacetech-radar-bot'
