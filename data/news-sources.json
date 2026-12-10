@@ -54,17 +54,39 @@
     }
   },
   {
+    "id": "spacex-sec",
+    "name": { "en": "SpaceX · SEC filings", "zh": "SpaceX · SEC 披露" },
+    "url": "https://data.sec.gov/submissions/CIK0001181412.json",
+    "kind": "spacex-sec",
+    "articlePattern": "^https://www[.]sec[.]gov/Archives/edgar/data/1181412/",
+    "track": "commercial",
+    "entityIds": ["spacex"],
+    "hosts": ["data.sec.gov", "sec.gov"]
+  },
+  {
     "id": "rocket-lab",
-    "name": {
-      "en": "Rocket Lab",
-      "zh": "Rocket Lab"
-    },
+    "name": { "en": "Rocket Lab · legacy investor feed", "zh": "Rocket Lab · 旧投资者来源" },
     "url": "https://investors.rocketlabcorp.com/news",
     "kind": "html",
     "articlePattern": "/news-releases/news-release-details/",
     "track": "commercial",
     "entityIds": ["rocket-lab"],
-    "hosts": ["investors.rocketlabcorp.com"]
+    "hosts": ["investors.rocketlabcorp.com"],
+    "enabled": false,
+    "reason": "Legacy investor robots denied; newsroom and manual EDGAR coverage"
+  },
+  {
+    "id": "rocket-lab-newsroom",
+    "name": {
+      "en": "Rocket Lab",
+      "zh": "Rocket Lab"
+    },
+    "url": "https://rocketlabcorp.com/UPDATES/",
+    "kind": "html",
+    "articlePattern": "/updates/[^/?#]+/?$",
+    "track": "commercial",
+    "entityIds": ["rocket-lab"],
+    "hosts": ["rocketlabcorp.com"]
   },
   {
     "id": "blue-origin",
@@ -298,14 +320,13 @@
       "en": "China Rocket",
       "zh": "中国火箭"
     },
-    "url": null,
+    "url": "https://www.spacechina.com/n25/n148/n272/n4791/index.html",
     "kind": "html",
-    "articlePattern": "",
+    "articlePattern": "/c[0-9]+/content[.]html$",
     "track": "national",
     "entityIds": ["china-rocket"],
-    "hosts": [""],
-    "enabled": false,
-    "reason": "Official news endpoint awaits verification / 官方新闻入口待核实"
+    "hosts": ["spacechina.com"],
+    "titlePattern": "捷龙"
   },
   {
     "id": "skyroot",

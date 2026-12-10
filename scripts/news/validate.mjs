@@ -30,3 +30,25 @@ for (const item of feed.items) {
 console.log(
   `Validated ${feed.items.length} official headlines and ${feed.sources.length} source states`,
 );
+const evidence = JSON.parse(
+  await readFile(new URL("../../public/data/editorial-evidence.v1.json", import.meta.url), "utf8"),
+);
+assert.equal(evidence.schemaVersion, 1);
+assert.equal(evidence.newsCheckedAtUtc, feed.checkedAtUtc);
+assert.equal(evidence.generatedAtUtc, feed.checkedAtUtc);
+assert.ok(Array.isArray(evidence.cards) && evidence.cards.length <= 40);
+assert.ok(Array.isArray(evidence.diagnostics) && evidence.diagnostics.length <= 20);
+const itemsByUrl = new Map(feed.items.map(item => [item.url, item]));
+for (const card of evidence.cards) {
+  const item = itemsByUrl.get(card.url);
+  assert.equal(card.sourceId, item?.sourceId);
+  assert.equal(card.title, item.title);
+  assert.equal(card.publishedDate, item.publishedDate);
+  const source = feed.sources.find(source => source.id === card.sourceId);
+  assert.equal(source.status, "ok");
+  assert.equal(card.sourceCheckedAtUtc, source.lastSuccessAtUtc);
+  assert.equal(new URL(card.rssUrl).protocol, "https:");
+  assert.equal(card.verification, "publisher_extract_unverified");
+  assert.ok(Date.parse(card.extractedAtUtc) <= Date.parse(evidence.generatedAtUtc));
+  assert.ok(card.facts.length <= 2 && card.assets.length <= 4);
+}
