@@ -1,8 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-10T16:17:55.101Z",
-  "newsCheckedAtUtc": "2026-12-10T16:17:55.101Z",
+  "generatedAtUtc": "2026-12-10T17:18:01.724Z",
+  "newsCheckedAtUtc": "2026-12-10T17:18:01.724Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure",
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "publishedDate": "2026-12-10",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-10T17:18:01.724Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Getting humans to the Moon and Mars is one challenge.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies",
@@ -29,7 +50,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "esa",
@@ -50,7 +71,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "nasa",
@@ -67,7 +88,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "nasa",
@@ -84,7 +105,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "esa",
@@ -101,7 +122,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "nasa",
@@ -125,7 +146,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "nasa",
@@ -153,7 +174,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "nasa",
@@ -170,41 +191,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson",
-      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-      "publishedDate": "2026-12-09",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-10T14:17:59.068Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "The future of space exploration is taking shape in Houston.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "The Texas A&M University Space Institute opened on Nov.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427285.jpg?w=2048",
-          "label": "Visitors view an Artemis technology exhibit featuring a large spherical testing device and lunar exploration displays.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427011.jpg?w=2048",
-          "label": "Group poses with spacesuit demonstrators and a Texas A&M Space Institute flag inside a lunar simulation facility.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "nasa",
@@ -225,7 +212,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "esa",
@@ -242,7 +229,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "esa",
@@ -263,7 +250,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "esa",
@@ -284,7 +271,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "esa",
@@ -301,7 +288,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "esa",
@@ -318,7 +305,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "esa",
@@ -339,7 +326,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "esa",
@@ -356,7 +343,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "esa",
@@ -373,7 +360,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "esa",
@@ -390,7 +377,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "esa",
@@ -411,7 +398,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "esa",
@@ -432,7 +419,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "esa",
@@ -453,7 +440,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     },
     {
       "sourceId": "esa",
@@ -470,7 +457,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T16:17:55.101Z"
+      "sourceCheckedAtUtc": "2026-12-10T17:18:01.724Z"
     }
   ],
   "diagnostics": [
@@ -480,12 +467,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T16:17:55.101Z",
+      "lastAttemptAtUtc": "2026-12-10T17:18:01.724Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 13
+      "consecutiveFailures": 14
     },
     {
       "sourceId": "spacex-investor",
@@ -493,12 +480,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-10T16:17:55.101Z",
+      "lastAttemptAtUtc": "2026-12-10T17:18:01.724Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 13
+      "consecutiveFailures": 14
     },
     {
       "sourceId": "spacex-sec",
@@ -506,12 +493,12 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T16:17:55.101Z",
+      "lastAttemptAtUtc": "2026-12-10T17:18:01.724Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 13
+      "consecutiveFailures": 14
     },
     {
       "sourceId": "china-rocket",
@@ -519,8 +506,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-10T16:17:55.101Z",
-      "lastSuccessAtUtc": "2026-12-10T16:17:55.101Z",
+      "lastAttemptAtUtc": "2026-12-10T17:18:01.724Z",
+      "lastSuccessAtUtc": "2026-12-10T17:18:01.724Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -532,12 +519,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-10T16:17:55.101Z",
+      "lastAttemptAtUtc": "2026-12-10T17:18:01.724Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 13
+      "consecutiveFailures": 14
     },
     {
       "sourceId": "roscosmos",
@@ -545,12 +532,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T16:17:55.101Z",
+      "lastAttemptAtUtc": "2026-12-10T17:18:01.724Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 13
+      "consecutiveFailures": 14
     },
     {
       "sourceId": "expace",
