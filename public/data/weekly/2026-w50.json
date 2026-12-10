@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-10T02:43:45.276Z",
+  "updatedAtUtc": "2026-12-10T04:43:50.812Z",
   "launches": [
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
@@ -43,6 +43,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822459/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822459/content.html",
+      "title": "第十六届中国航展在广东珠海开幕",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-10T04:17:50.821Z"
+    },
     {
       "id": "https://www.spacex.com/launches/nrol53",
       "url": "https://www.spacex.com/launches/nrol53",
@@ -511,18 +523,6 @@
       "id": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux",
       "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux",
       "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-07",
-      "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
-    },
-    {
-      "id": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud",
-      "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
       "sourceId": "nasa",
       "track": "national",
       "entityIds": [
