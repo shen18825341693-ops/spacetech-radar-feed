@@ -1,94 +1,261 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T12:17:50.179Z",
-  "newsCheckedAtUtc": "2026-12-11T12:17:50.179Z",
+  "generatedAtUtc": "2026-12-11T13:17:51.327Z",
+  "newsCheckedAtUtc": "2026-12-11T13:17:51.327Z",
   "cards": [
     {
       "sourceId": "nasa",
-      "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
-      "title": "Twin Cyclones, Opposite Spin",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/baseball-motion-curveball-interactive",
+      "title": "Baseball Motion Interactive Simulator",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T06:17:50.134Z",
+      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers",
-      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-      "publishedDate": "2026-12-10",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T02:17:52.553Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Baseball Motion Interactive Simulator Curveball With this simulator you can investigate how a big league pitcher throws a curveball by changing the values of the factors that affect the aerodynamic forces on the ball.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         },
         {
-          "text": "Thirty of these papers have volunteers as first authors!",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure",
-      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-      "publishedDate": "2026-12-10",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T02:17:52.553Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Getting humans to the Moon and Mars is one challenge.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies",
-      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-      "publishedDate": "2026-12-10",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T02:17:52.553Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "The progress was highlighted during a technical review and working group meetings held Nov.",
+          "text": "These are the same forces that generate the lift and drag of an aircraft wing.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/november-2026-group-photo.jpg?w=1800",
-          "label": "HiCAM technical review participants pose outdoors in rows, with a participant in the front holding an Advanced Composites Consortium HiCAM sign.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/03/curveball.jpg?w=619",
+          "label": "Computer graphics of spinning baseball. Side force depends on speed of pitch, amount of spin and density of the air.",
           "kind": "unclassified",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curve-ball-pitch-interactive",
+      "title": "Curve Ball Pitch Interactive",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Curve Ball Pitch Interactive With this simulation you can investigate how a big league pitcher throws a curveball by changing the values of the factors that affect the aerodynamic forces on the ball.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "These are the same forces that generate the lift of an aircraft wing.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curveball-trajectory",
+      "title": "Curveball Trajectory",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Curveball Trajectory All that is necessary to create lift is to turn a flow of air.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The airfoil of a wing turns a flow, but so does a spinning baseball.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/btraj-600x382-1.jpg?w=600",
+          "label": "Graph showing the curveball trajectory.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/btraj2.gif?w=537",
+          "label": "Graph showing the curvature distance D compared to Distance Y.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-on-a-baseball",
+      "title": "Drag on a Baseball",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Drag on a Baseball As an object moves through the air, the air resists the motion of the object.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "This resistance is called aerodynamic drag.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/balldrag-600x377-1.jpg?w=600",
+          "label": "Drag on a baseball graphic a smooth ball versus a baseball, a line graph with the difference and math equations that associated with it.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fly-ball-results",
+      "title": "Fly Ball Results",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Speed Angle Locale Temp.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-baseball",
+      "title": "Forces on a Baseball",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Forces on a Baseball When a baseball is thrown or hit, the resulting motion of the ball is determined by Newton’s laws of motion.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "From Newton’s first law, we know that the moving ball will stay in motion in a straight line unless acted on by external forces.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/ballforce-600x387-1-1.jpg?w=600",
+          "label": "Force on a Baseball graphic showing a baseball and lift, weight and drag.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-soccer-ball",
+      "title": "Forces on a Soccer Ball",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Forces on a Soccer Ball When a soccer ball is kicked the resulting motion of the ball is determined by Newton’s laws of motion.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "From Newton’s first law, we know that the moving ball will stay in motion in a straight line unless acted on by external forces.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/07/socforce.jpg?w=720",
+          "label": "Graphic showing the forces on a soccer ball. The axis of rotation, flight direction, lift, drag and weight.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-interactive",
+      "title": "Hit Modeler Interactive Simulator",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Hit Modeler Interactive Simulator Aerodynamic Forces With this simulator you can investigate how a baseball flies through the air by changing the values of the factors that affect the aerodynamic forces on the ball.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "These are the same forces that generate the drag of an aircraft wing.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-weather-interactive",
+      "title": "Hit Modeler Weather Interactive Simulator",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Hit Modeler Weather Interactive Simulator Flight Trajectory With this simulator you can investigate how a baseball flies through the air by changing the values of the factors that affect the aerodynamic forces on the ball.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "These are the same forces that generate the drag of an aircraft wing.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ideal-flow-spinning-ball",
+      "title": "Ideal Flow Around a Spinning Ball",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Ideal Flow Around a Spinning Ball All that is necessary to create lift is to turn a flow of air.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The airfoil of a wing turns a flow, but so does a spinning ball.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/bball.jpg?w=673",
+          "label": "Ideal Flow Around a Spinning Ball graphic showing a ball rotating counter-clockwise.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     },
     {
       "sourceId": "esa",
@@ -109,41 +276,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
-      "title": "A Wet Turnaround for the Four Corners",
-      "publishedDate": "2026-12-10",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T02:17:52.553Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
-      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-      "publishedDate": "2026-12-09",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T02:17:52.553Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     },
     {
       "sourceId": "esa",
@@ -160,35 +293,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract",
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "publishedDate": "2026-12-09",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T02:17:52.553Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
-          "label": "NASA insignia.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     },
     {
       "sourceId": "esa",
@@ -205,7 +310,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     },
     {
       "sourceId": "esa",
@@ -226,7 +331,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     },
     {
       "sourceId": "esa",
@@ -247,7 +352,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     },
     {
       "sourceId": "esa",
@@ -264,7 +369,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     },
     {
       "sourceId": "esa",
@@ -281,7 +386,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     },
     {
       "sourceId": "esa",
@@ -302,7 +407,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     },
     {
       "sourceId": "esa",
@@ -319,7 +424,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     },
     {
       "sourceId": "esa",
@@ -336,7 +441,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     },
     {
       "sourceId": "esa",
@@ -353,7 +458,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     },
     {
       "sourceId": "esa",
@@ -374,7 +479,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     },
     {
       "sourceId": "esa",
@@ -395,7 +500,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     },
     {
       "sourceId": "esa",
@@ -416,7 +521,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     },
     {
       "sourceId": "esa",
@@ -433,7 +538,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T12:17:50.179Z"
+      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
     }
   ],
   "diagnostics": [
@@ -443,12 +548,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T12:17:50.179Z",
+      "lastAttemptAtUtc": "2026-12-11T13:17:51.327Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 34
+      "consecutiveFailures": 35
     },
     {
       "sourceId": "spacex-investor",
@@ -456,12 +561,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-11T12:17:50.179Z",
+      "lastAttemptAtUtc": "2026-12-11T13:17:51.327Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 34
+      "consecutiveFailures": 35
     },
     {
       "sourceId": "spacex-sec",
@@ -469,12 +574,12 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T12:17:50.179Z",
+      "lastAttemptAtUtc": "2026-12-11T13:17:51.327Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 34
+      "consecutiveFailures": 35
     },
     {
       "sourceId": "china-rocket",
@@ -482,8 +587,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-11T12:17:50.179Z",
-      "lastSuccessAtUtc": "2026-12-11T12:17:50.179Z",
+      "lastAttemptAtUtc": "2026-12-11T13:17:51.327Z",
+      "lastSuccessAtUtc": "2026-12-11T13:17:51.327Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -495,12 +600,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-11T12:17:50.179Z",
+      "lastAttemptAtUtc": "2026-12-11T13:17:51.327Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 34
+      "consecutiveFailures": 35
     },
     {
       "sourceId": "roscosmos",
@@ -508,12 +613,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T12:17:50.179Z",
+      "lastAttemptAtUtc": "2026-12-11T13:17:51.327Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 34
+      "consecutiveFailures": 35
     },
     {
       "sourceId": "expace",
