@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-10T22:43:44.172Z",
+  "updatedAtUtc": "2026-12-11T00:43:45.741Z",
   "launches": [
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
@@ -43,6 +43,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers",
+      "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers",
+      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-10",
+      "firstSeenAtUtc": "2026-12-11T00:08:33.544Z"
+    },
     {
       "id": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure",
       "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure",
@@ -509,18 +521,6 @@
       "id": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia",
       "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia",
       "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
-    },
-    {
-      "id": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch",
-      "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch",
-      "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
       "sourceId": "nasa",
       "track": "national",
       "entityIds": [
