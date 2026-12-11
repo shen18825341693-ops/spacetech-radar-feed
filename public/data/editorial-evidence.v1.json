@@ -1,8 +1,200 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T14:17:50.577Z",
-  "newsCheckedAtUtc": "2026-12-11T14:17:50.577Z",
+  "generatedAtUtc": "2026-12-11T15:02:13.350Z",
+  "newsCheckedAtUtc": "2026-12-11T15:02:13.350Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/earth-atmosphere-equation-imperial",
+      "title": "Earth Atmosphere Equation – Imperial",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T15:02:13.350Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Earth Atmosphere Equation – Imperial Atmosphere of Earth The Earth’s atmosphere is an extremely thin sheet of air extending from the surface of the Earth to the edge of space, about 60 miles above the surface of the Earth.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/bga-earth-atmosphere-imperial.png?w=600",
+          "label": "Earth atmosphere equation - Imperial units",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/earth-atmosphere-equation-metric",
+      "title": "Earth Atmosphere Equation – Metric",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T15:02:13.350Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Earth Atmosphere Equation – Metric Atmosphere of Earth The Earth’s atmosphere is an extremely thin sheet of air extending from the surface of the Earth to the edge of space.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "If the Earth were the size of a basketball, a tightly held pillowcase would represent the thickness of the atmosphere.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2025/08/bga-earth-atmos-equation-metric.gif?w=600",
+          "label": "Earth Atmosphere Equation - Metric shows a computer drawing of the equations used to model the Earth's atmosphere in Metric Units.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-coefficient-of-a-rocket",
+      "title": "Lift Coefficient of a Rocket",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T15:02:13.350Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Lift Coefficient of a Rocket Lift Coefficient The lift coefficient is a number that engineers use to model all of the complex dependencies of shape, inclination, and some flow conditions on lift.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "This equation is simply a rearrangement of the lift equation where we solve for the lift coefficient in terms of the other variables.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/bga-lift-coefficient-rocket-e1771950575396.png?w=599",
+          "label": "Lift Coefficient of a rocket Equation: Cl = L over rho times Velocity squared times the wing area A divided by 2 (half of the wing area)",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-equation-of-a-rocket",
+      "title": "Lift Equation of a Rocket",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T15:02:13.350Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Lift Equation of a Rocket Lift Lift depends on the density of the air, the square of the velocity, the air’s viscosity and compressibility, the surface area over which the air flows, the shape of the body, and the body’s inclination to the flow.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "In general, the dependence on body shape, inclination, air viscosity, and compressibility are very complex.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/bga-lift-equation-rocket-e1771949580510.png?w=600",
+          "label": "The Lift Equation of a rocket",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mars-atmosphere-equation-imperial",
+      "title": "Mars Atmosphere Equation – Imperial",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T15:02:13.350Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Mars Atmosphere Equation – Imperial Atmosphere of Mars The Martian atmosphere is an extremely thin sheet of gas, principally carbon dioxide, that extends from the surface of Mars to the edge of space.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The Martian atmosphere is less dense than the Earth’s atmosphere, but there are many similarities.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/bga-mars-atmosphere-imperial-e1771950652359.png?w=599",
+          "label": "Mars Atmosphere Equation - Imperial Diagram",
+          "kind": "illustration",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mars-atmosphere-equation-metric",
+      "title": "Mars Atmosphere Equation – Metric",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T15:02:13.350Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Mars Atmosphere Equation – Metric Atmosphere of Mars The Martian atmosphere is an extremely thin sheet of gas, principally carbon dioxide, that extends from the surface of Mars to the edge of space.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The Martian atmosphere is less dense than the Earth’s atmosphere, but there are many similarities.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2025/08/bga-mars-atmosphere-equation-metric.gif?w=600",
+          "label": "Mars Atmosphere Equation - Metric Diagram",
+          "kind": "illustration",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/navier-stokes-equation",
+      "title": "Navier-Stokes Equation",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T15:02:13.350Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS 3D form of Navier-Stokes Equation On this page we show the three-dimensional unsteady form of the Navier-Stokes Equations.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "These equations describe how the velocity, pressure, temperature, and density of a moving fluid are related.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2025/08/bga-navier-stokes-equation.jpg?w=600",
+          "label": "The Navier-Stokes equations of fluid dynamics in three-dimensional, unsteady form.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+    },
     {
       "sourceId": "esa",
       "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
@@ -22,231 +214,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/external-force-balan",
-      "title": "External Force Balance",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS External Force Balance Aerodynamicists use wind tunnels to test models of proposed aircraft and engine components.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "During a test, the model is placed in the test section of the tunnel and air is made to flow past the model.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-15-163840.png?w=1053",
-          "label": "External force balance diagram",
-          "kind": "illustration",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity",
-      "title": "Hot-Wire Velocity Probe",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Hot-Wire Velocity Probe In some wind tunnel tests, the model is instrumented to provide diagnostic information about the flow of air around the model.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Diagnostic instrumentation includes static pressure taps, total pressure rakes, laser Doppler velocimetry, and hot-wire velocity probes.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-16-100105.png?w=1056",
-          "label": "Hot-Wire Velocity Probe Picture and Diagram",
-          "kind": "illustration",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/internal-force-balan",
-      "title": "Internal Force Balance",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Internal Force Balance In some wind tunnels, the measuring devices are located external to the model and the test section.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "In other tunnels, the measuring devices are placed inside the model.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-16-092508.png?w=1054",
-          "label": "Three component internal force balance",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/pitot-static-tube-speedometer",
-      "title": "Pitot – Static Tube – Speedometer",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Pitot – Static Tube – Speedometer Pitot-Static Tubes This page shows a schematic drawing of a pitot-static tube.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Pitot-Static tubes, which are also called Prandtl tubes, are used on aircraft as speedometers.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/pitot-static-tube.png?w=1280",
-          "label": "Pitot – Static Tube – Speedometer graphic showing pitot-static tube and Bernoulli's equation.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/smoke-flow-and-tufts",
-      "title": "Smoke Flow and Tufts",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Smoke Flow and Tufts In some wind tunnel tests, the model is instrumented to provide diagnostic information about the flow of air around the model.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "In some wind tunnel tests, flow visualization techniques are used to provide diagnostic information about the flow around the model.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-16-101100.png?w=1057",
-          "label": "Smoke Flow and Tufts diagram on an airplane",
-          "kind": "illustration",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/static-pressure",
-      "title": "Static Pressure Measurement",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Static Pressure Measurement This page shows two photographs of a wind tunnel model of a turbine blade.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "The model is used for diagnostic testing to determine the pressure distribution around the blade.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-15-155244.png?w=1054",
-          "label": "Static Pressure Measurement Diagram",
-          "kind": "illustration",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/surface-oil-flow",
-      "title": "Surface Oil Flow",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS The figure at the top of the page shows two flow visualization techniques, tufts and surface oil flows.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "The low-speed inlet shown in the photo uses tufts, which are described on a separate page, on the yellow external surfaces.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-16-101815.png?w=1055",
-          "label": "Surface Oil Flow diagram",
-          "kind": "illustration",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/total-pressure-measu",
-      "title": "Total Pressure Measurement",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS This page shows two photographs of a total pressure boundary layer rake.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "The rake is used for diagnostic wind tunnel testing to determine the total pressure distribution along the wall of a model or within the tunnel itself.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-15-161531.png?w=1053",
-          "label": "Picture of total pressure measurement",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
     },
     {
       "sourceId": "esa",
@@ -267,7 +235,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
     },
     {
       "sourceId": "esa",
@@ -284,7 +252,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
     },
     {
       "sourceId": "esa",
@@ -301,7 +269,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
     },
     {
       "sourceId": "esa",
@@ -322,7 +290,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
     },
     {
       "sourceId": "esa",
@@ -343,7 +311,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
     },
     {
       "sourceId": "esa",
@@ -360,7 +328,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
     },
     {
       "sourceId": "esa",
@@ -377,7 +345,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
     },
     {
       "sourceId": "esa",
@@ -398,7 +366,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
     },
     {
       "sourceId": "esa",
@@ -415,7 +383,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
     },
     {
       "sourceId": "esa",
@@ -432,7 +400,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
     },
     {
       "sourceId": "esa",
@@ -449,7 +417,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
     },
     {
       "sourceId": "esa",
@@ -470,7 +438,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
     },
     {
       "sourceId": "esa",
@@ -491,7 +459,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
     },
     {
       "sourceId": "esa",
@@ -512,7 +480,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
     }
   ],
   "diagnostics": [
@@ -522,12 +490,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T14:17:50.577Z",
+      "lastAttemptAtUtc": "2026-12-11T15:02:13.350Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 36
+      "consecutiveFailures": 37
     },
     {
       "sourceId": "spacex-investor",
@@ -535,12 +503,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-11T14:17:50.577Z",
+      "lastAttemptAtUtc": "2026-12-11T15:02:13.350Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 36
+      "consecutiveFailures": 37
     },
     {
       "sourceId": "spacex-sec",
@@ -548,12 +516,12 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T14:17:50.577Z",
+      "lastAttemptAtUtc": "2026-12-11T15:02:13.350Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 36
+      "consecutiveFailures": 37
     },
     {
       "sourceId": "china-rocket",
@@ -561,8 +529,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-11T14:17:50.577Z",
-      "lastSuccessAtUtc": "2026-12-11T14:17:50.577Z",
+      "lastAttemptAtUtc": "2026-12-11T15:02:13.350Z",
+      "lastSuccessAtUtc": "2026-12-11T15:02:13.350Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -574,12 +542,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-11T14:17:50.577Z",
+      "lastAttemptAtUtc": "2026-12-11T15:02:13.350Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 36
+      "consecutiveFailures": 37
     },
     {
       "sourceId": "roscosmos",
@@ -587,12 +555,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T14:17:50.577Z",
+      "lastAttemptAtUtc": "2026-12-11T15:02:13.350Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 36
+      "consecutiveFailures": 37
     },
     {
       "sourceId": "expace",
