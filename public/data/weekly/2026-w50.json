@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-11T18:43:51.075Z",
+  "updatedAtUtc": "2026-12-11T20:43:48.087Z",
   "launches": [
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -97,6 +97,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery",
+      "title": "Historical Wind Tunnel Gallery",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T20:17:51.047Z"
+    },
     {
       "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law",
@@ -557,18 +569,6 @@
       "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/pitot-static-tube-speedometer",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/pitot-static-tube-speedometer",
       "title": "Pitot – Static Tube – Speedometer",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/smoke-flow-and-tufts",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/smoke-flow-and-tufts",
-      "title": "Smoke Flow and Tufts",
       "sourceId": "nasa",
       "track": "national",
       "entityIds": [
