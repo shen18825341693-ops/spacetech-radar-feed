@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-11T16:43:55.360Z",
+  "updatedAtUtc": "2026-12-11T18:43:51.075Z",
   "launches": [
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -97,6 +97,90 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law",
+      "title": "Aircraft Motion – Newton’s first law",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T17:17:51.301Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations",
+      "title": "Aircraft Translations",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T17:17:51.301Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function",
+      "title": "Airplane Parts and Function",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T17:17:51.301Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion",
+      "title": "Basic Object Motion",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T17:17:51.301Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance",
+      "title": "Falling Object with Air Resistance",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T17:17:51.301Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance",
+      "title": "Free Fall without Air Resistance",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T17:17:51.301Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object",
+      "title": "Motion of Free Falling Object",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T17:17:51.301Z"
+    },
     {
       "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-cruise",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-cruise",
@@ -492,90 +576,6 @@
       ],
       "publishedDate": "2026-12-11",
       "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/static-pressure",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/static-pressure",
-      "title": "Static Pressure Measurement",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/surface-oil-flow",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/surface-oil-flow",
-      "title": "Surface Oil Flow",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/total-pressure-measu",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/total-pressure-measu",
-      "title": "Total Pressure Measurement",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/baseball-motion-curveball-interactive",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/baseball-motion-curveball-interactive",
-      "title": "Baseball Motion Interactive Simulator",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curve-ball-pitch-interactive",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curve-ball-pitch-interactive",
-      "title": "Curve Ball Pitch Interactive",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curveball-trajectory",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curveball-trajectory",
-      "title": "Curveball Trajectory",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-on-a-baseball",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-on-a-baseball",
-      "title": "Drag on a Baseball",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
     }
   ]
 }
