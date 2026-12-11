@@ -1,8 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T19:17:54.389Z",
-  "newsCheckedAtUtc": "2026-12-11T19:17:54.389Z",
+  "generatedAtUtc": "2026-12-11T20:17:51.047Z",
+  "newsCheckedAtUtc": "2026-12-11T20:17:51.047Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery",
+      "title": "Historical Wind Tunnel Gallery",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T20:17:51.047Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "These are historical photographs of wind tunnels currently used by NASA.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg?w=1440",
+          "label": "E-7 Stoval Wind Tunnel Test",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/mach620inch-5.jpeg?w=640",
+          "label": "NASA X-43A scramjet research vehicle mounted on a Pegasus booster rocket inside a wind tunnel.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2025/03/grc-2006-c-01466.jpg?w=2048",
+          "label": "This is an aerial view of the 10x10 Supersonic Wind Tunnel test facility",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/windtunnelpic2-5.jpg?w=382",
+          "label": "This historical aerial photograph appears to show the 8x6-Foot Supersonic Wind Tunnel complex at NASA's Glenn Research Center.",
+          "kind": "photo",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law",
@@ -25,7 +71,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "nasa",
@@ -53,7 +99,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "nasa",
@@ -81,7 +127,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "nasa",
@@ -109,7 +155,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "nasa",
@@ -137,7 +183,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "nasa",
@@ -161,7 +207,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "nasa",
@@ -185,7 +231,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "esa",
@@ -206,7 +252,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "esa",
@@ -227,7 +273,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "esa",
@@ -244,7 +290,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "esa",
@@ -261,7 +307,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "esa",
@@ -282,7 +328,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "esa",
@@ -303,7 +349,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "esa",
@@ -320,7 +366,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "esa",
@@ -337,7 +383,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "esa",
@@ -358,7 +404,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "esa",
@@ -375,7 +421,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "esa",
@@ -392,7 +438,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "esa",
@@ -409,7 +455,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "esa",
@@ -430,7 +476,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "esa",
@@ -451,7 +497,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     },
     {
       "sourceId": "esa",
@@ -472,7 +518,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T19:17:54.389Z"
+      "sourceCheckedAtUtc": "2026-12-11T20:17:51.047Z"
     }
   ],
   "diagnostics": [
@@ -482,12 +528,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T19:17:54.389Z",
+      "lastAttemptAtUtc": "2026-12-11T20:17:51.047Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 42
+      "consecutiveFailures": 43
     },
     {
       "sourceId": "spacex-investor",
@@ -495,12 +541,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-11T19:17:54.389Z",
+      "lastAttemptAtUtc": "2026-12-11T20:17:51.047Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 42
+      "consecutiveFailures": 43
     },
     {
       "sourceId": "spacex-sec",
@@ -508,12 +554,12 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T19:17:54.389Z",
+      "lastAttemptAtUtc": "2026-12-11T20:17:51.047Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 42
+      "consecutiveFailures": 43
     },
     {
       "sourceId": "china-rocket",
@@ -521,8 +567,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-11T19:17:54.389Z",
-      "lastSuccessAtUtc": "2026-12-11T19:17:54.389Z",
+      "lastAttemptAtUtc": "2026-12-11T20:17:51.047Z",
+      "lastSuccessAtUtc": "2026-12-11T20:17:51.047Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -534,12 +580,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-11T19:17:54.389Z",
+      "lastAttemptAtUtc": "2026-12-11T20:17:51.047Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 42
+      "consecutiveFailures": 43
     },
     {
       "sourceId": "roscosmos",
@@ -547,12 +593,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T19:17:54.389Z",
+      "lastAttemptAtUtc": "2026-12-11T20:17:51.047Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 42
+      "consecutiveFailures": 43
     },
     {
       "sourceId": "expace",
