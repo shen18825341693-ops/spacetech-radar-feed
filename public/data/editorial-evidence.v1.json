@@ -1,247 +1,191 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T16:17:51.747Z",
-  "newsCheckedAtUtc": "2026-12-11T16:17:51.747Z",
+  "generatedAtUtc": "2026-12-11T17:17:51.301Z",
+  "newsCheckedAtUtc": "2026-12-11T17:17:51.301Z",
   "cards": [
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-cruise",
-      "title": "Airplane Cruise – Balanced Forces",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law",
+      "title": "Aircraft Motion – Newton’s first law",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
+      "extractedAtUtc": "2026-12-11T17:17:51.301Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Cruise – Balanced Forces Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "A force is a vector quantity which means that it has both a magnitude (size) and a direction associated with it.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/cruise.jpg?w=704",
-          "label": "Airplane Cruise Graphic diagram showing an airplane and airspeed.",
-          "kind": "illustration",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/carnot-cycle",
-      "title": "Carnot Cycle",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Carnot Cycle Gases have various properties that we can observe with our senses, including the gas pressure \\(p\\), temperature \\(T\\), and volume \\(V\\) that contains the gas.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/img-0748-600x492-1.jpg?w=600",
-          "label": "Diagram of the Ideal Carnot Cycle",
-          "kind": "illustration",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/excess-thrust",
-      "title": "Excess Thrust (Thrust – Drag)",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Excess Thrust (Thrust-Drag) Propulsion System The propulsion system of an aircraft must perform two important roles: Vector Quantities Thrust T and drag D are forces and are vector quantities which have a magnitude and a direction associated with them.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "The thrust minus the drag of the aircraft is called the excess thrust and is also a vector quantity.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/05/exthrst-600x381-1.jpg?w=600",
-          "label": "An aircraft graphic above with the Excess Thrust formula below and Newton's second law formula as well.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg?w=600",
+          "label": "Aircraft Motion - Newton's first law graphic showing thrust, airspeed and drag.",
           "kind": "unclassified",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb",
-      "title": "Forces in a Climb",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations",
+      "title": "Aircraft Translations",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
+      "extractedAtUtc": "2026-12-11T17:17:51.301Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Forces in a Climb Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         },
         {
-          "text": "The motion of the aircraft through the air depends on the relative size of the various forces and the orientation of the aircraft.",
+          "text": "Objects can move within this domain in two ways.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/climb.jpg?w=702",
-          "label": "Diagram of an aircraft showing the forces in a climb in altitude and the equations around it.",
-          "kind": "illustration",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/maximum-flight-time",
-      "title": "Maximum Flight Time",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Maximum Flight Time Aircraft Range An airplane can cruise at a constant speed and level flight in which the lift is equal to the weight, and the thrust is equal to the drag.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2025/07/ftime-600x382-1.jpg?w=600",
-          "label": "Maximum Flight Time graphic showing an airplane and map as well as math equations.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-translations.jpg?w=600",
+          "label": "Aircraft Translations graphic showing two airplanes, one at the initial position and the other at its final position. It also has math equations on the image.",
           "kind": "unclassified",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/p-v-and-t-s-diagrams",
-      "title": "P-V and T-S Diagrams",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function",
+      "title": "Airplane Parts and Function",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
+      "extractedAtUtc": "2026-12-11T17:17:51.301Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS P-V and T-S Diagrams Gas Propulsion The propulsion system of an aircraft generates thrust by accelerating a working fluid, usually a heated gas.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         },
         {
-          "text": "In response to Newton’s third law of motion, the propulsion system and the aircraft are accelerated in the opposite direction.",
+          "text": "Airplanes are transportation devices which are designed to move people and cargo from one place to another.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/img-0744-600x492-1.jpg?w=600",
-          "label": "An image containing p-V and T-s diagrams",
-          "kind": "illustration",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-constant-velocity",
-      "title": "Range-Constant Velocity",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Range-Constant Velocity Speed As discussed on the airplane cruise slide, an airplane can maintain a constant speed and level flight, in which the lift is equal to the weight, and the thrust is equal to the drag.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2025/07/range-600x380-1.jpg?w=600",
-          "label": "Airplane range equations for Range-Constant Velocity.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg?w=2048",
+          "label": "Airplane parts and function graphic showing parts of an airplane.",
           "kind": "unclassified",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-to-weight-ratio",
-      "title": "Thrust-to-Weight Ratio",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion",
+      "title": "Basic Object Motion",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
+      "extractedAtUtc": "2026-12-11T17:17:51.301Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Thrust to Weight Ratio Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         },
         {
-          "text": "Forces are vector quantities having both a magnitude and a direction.",
+          "text": "Objects move within this domain in two ways.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/05/thrust-weight-ratio.jpg?w=703",
-          "label": "Showing an airplane graphic and the Thrust to Weight Ratio formula.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg?w=701",
+          "label": "Basic Object Motion graphic showing an aircraft in initial position to later position, as well as another later position with translation plus rotation.",
           "kind": "unclassified",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vectored-thrust",
-      "title": "Vectored Thrust",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance",
+      "title": "Falling Object with Air Resistance",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
+      "extractedAtUtc": "2026-12-11T17:17:51.301Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Vectored Thrust Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         },
         {
-          "text": "The motion of the aircraft through the air depends on the relative size of the various forces and the orientation of the aircraft.",
+          "text": "The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/vecthrst.jpg?w=704",
-          "label": "Vectored Thrust graphic diagram showing an airplane and force equations.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg?w=600",
+          "label": "Falling Object with Air Resistance graphic showing a ball Drag and Weight and math formulas.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance",
+      "title": "Free Fall without Air Resistance",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T17:17:51.301Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg?w=600",
+          "label": "Weight equation diagram for the Free fall without air resistance page.",
           "kind": "illustration",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object",
+      "title": "Motion of Free Falling Object",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T17:17:51.301Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg?w=600",
+          "label": "Graphic showing motion of free falling object, a ball and airplane falling at the same rate in a vacuum.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "esa",
@@ -262,7 +206,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "esa",
@@ -283,7 +227,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "esa",
@@ -300,7 +244,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "esa",
@@ -317,7 +261,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "esa",
@@ -338,7 +282,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "esa",
@@ -359,7 +303,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "esa",
@@ -376,7 +320,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "esa",
@@ -393,7 +337,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "esa",
@@ -414,7 +358,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "esa",
@@ -431,7 +375,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "esa",
@@ -448,7 +392,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "esa",
@@ -465,7 +409,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "esa",
@@ -486,7 +430,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "esa",
@@ -507,7 +451,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     },
     {
       "sourceId": "esa",
@@ -528,7 +472,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+      "sourceCheckedAtUtc": "2026-12-11T17:17:51.301Z"
     }
   ],
   "diagnostics": [
@@ -538,12 +482,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T16:17:51.747Z",
+      "lastAttemptAtUtc": "2026-12-11T17:17:51.301Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 39
+      "consecutiveFailures": 40
     },
     {
       "sourceId": "spacex-investor",
@@ -551,12 +495,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-11T16:17:51.747Z",
+      "lastAttemptAtUtc": "2026-12-11T17:17:51.301Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 39
+      "consecutiveFailures": 40
     },
     {
       "sourceId": "spacex-sec",
@@ -564,12 +508,12 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T16:17:51.747Z",
+      "lastAttemptAtUtc": "2026-12-11T17:17:51.301Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 39
+      "consecutiveFailures": 40
     },
     {
       "sourceId": "china-rocket",
@@ -577,8 +521,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-11T16:17:51.747Z",
-      "lastSuccessAtUtc": "2026-12-11T16:17:51.747Z",
+      "lastAttemptAtUtc": "2026-12-11T17:17:51.301Z",
+      "lastSuccessAtUtc": "2026-12-11T17:17:51.301Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -590,12 +534,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-11T16:17:51.747Z",
+      "lastAttemptAtUtc": "2026-12-11T17:17:51.301Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 39
+      "consecutiveFailures": 40
     },
     {
       "sourceId": "roscosmos",
@@ -603,12 +547,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T16:17:51.747Z",
+      "lastAttemptAtUtc": "2026-12-11T17:17:51.301Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 39
+      "consecutiveFailures": 40
     },
     {
       "sourceId": "expace",
