@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-11T06:11:40.158Z",
+  "updatedAtUtc": "2026-12-11T06:43:44.500Z",
   "launches": [
     {
       "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
@@ -61,6 +61,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
+      "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
+      "title": "Twin Cyclones, Opposite Spin",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T06:17:50.134Z"
+    },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
@@ -527,18 +539,6 @@
       "id": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon",
       "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon",
       "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
-    },
-    {
-      "id": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive",
-      "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive",
-      "title": "Perseverance Captures a Record-Breaking Drive",
       "sourceId": "nasa",
       "track": "national",
       "entityIds": [
