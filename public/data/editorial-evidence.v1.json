@@ -1,8 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-10T23:17:56.870Z",
-  "newsCheckedAtUtc": "2026-12-10T23:17:56.870Z",
+  "generatedAtUtc": "2026-12-11T00:08:33.544Z",
+  "newsCheckedAtUtc": "2026-12-11T00:08:33.544Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers",
+      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+      "publishedDate": "2026-12-10",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T00:08:33.544Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Thirty of these papers have volunteers as first authors!",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure",
@@ -22,7 +43,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "nasa",
@@ -50,7 +71,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "esa",
@@ -71,7 +92,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "nasa",
@@ -88,7 +109,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "nasa",
@@ -105,7 +126,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "esa",
@@ -122,7 +143,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "nasa",
@@ -146,7 +167,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "nasa",
@@ -174,24 +195,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair",
-      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-      "publishedDate": "2026-12-09",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-10T14:17:59.068Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "nasa",
@@ -212,7 +216,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "esa",
@@ -229,7 +233,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "esa",
@@ -250,7 +254,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "esa",
@@ -271,7 +275,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "esa",
@@ -288,7 +292,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "esa",
@@ -305,7 +309,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "esa",
@@ -326,7 +330,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "esa",
@@ -343,7 +347,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "esa",
@@ -360,7 +364,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "esa",
@@ -377,7 +381,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "esa",
@@ -398,7 +402,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "esa",
@@ -419,7 +423,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "esa",
@@ -440,7 +444,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     },
     {
       "sourceId": "esa",
@@ -457,7 +461,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-10T23:17:56.870Z"
+      "sourceCheckedAtUtc": "2026-12-11T00:08:33.544Z"
     }
   ],
   "diagnostics": [
@@ -467,25 +471,25 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T23:17:56.870Z",
+      "lastAttemptAtUtc": "2026-12-11T00:08:33.544Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 20
+      "consecutiveFailures": 21
     },
     {
       "sourceId": "spacex-investor",
       "url": "https://www.sec.gov/edgar/search/",
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
-      "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T23:17:56.870Z",
+      "reason": "No matching headlines; parser or access needs review",
+      "lastAttemptAtUtc": "2026-12-11T00:08:33.544Z",
       "lastSuccessAtUtc": null,
-      "errorType": "access",
+      "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 20
+      "consecutiveFailures": 21
     },
     {
       "sourceId": "spacex-sec",
@@ -493,12 +497,12 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T23:17:56.870Z",
+      "lastAttemptAtUtc": "2026-12-11T00:08:33.544Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 20
+      "consecutiveFailures": 21
     },
     {
       "sourceId": "china-rocket",
@@ -506,8 +510,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-10T23:17:56.870Z",
-      "lastSuccessAtUtc": "2026-12-10T23:17:56.870Z",
+      "lastAttemptAtUtc": "2026-12-11T00:08:33.544Z",
+      "lastSuccessAtUtc": "2026-12-11T00:08:33.544Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -519,12 +523,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-10T23:17:56.870Z",
+      "lastAttemptAtUtc": "2026-12-11T00:08:33.544Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 20
+      "consecutiveFailures": 21
     },
     {
       "sourceId": "roscosmos",
@@ -532,12 +536,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-10T23:17:56.870Z",
+      "lastAttemptAtUtc": "2026-12-11T00:08:33.544Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 20
+      "consecutiveFailures": 21
     },
     {
       "sourceId": "expace",
