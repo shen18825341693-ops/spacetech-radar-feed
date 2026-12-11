@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-11T10:43:42.770Z",
-  "checkedAtUtc": "2026-12-11T10:43:42.770Z",
+  "generatedAtUtc": "2026-12-11T12:43:52.969Z",
+  "checkedAtUtc": "2026-12-11T12:43:52.969Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "d66590ab-b273-47ff-b85a-608b62851b4b",
-      "utc": "2026-11-11T11:41:00.000Z",
-      "outcome": "success",
-      "vehicle": "Long March 2D",
-      "mission": "CAS Pathfinder-1",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "track": "national",
-      "pad": {
-        "id": 22,
-        "name": "Launch Area 94 (SLS-2 / 603)",
-        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 40.960482,
-        "lon": 100.298059
-      },
-      "url": "https://spacelaunchnow.me/launch/long-march-2d-cas-pathfinder-1"
-    },
     {
       "id": "6aa7b90b-e5ed-45d8-a52e-04fbf399d178",
       "utc": "2026-11-12T04:36:30.000Z",
