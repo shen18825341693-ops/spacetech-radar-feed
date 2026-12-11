@@ -1,199 +1,282 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T15:02:13.350Z",
-  "newsCheckedAtUtc": "2026-12-11T15:02:13.350Z",
+  "generatedAtUtc": "2026-12-11T15:18:01.373Z",
+  "newsCheckedAtUtc": "2026-12-11T15:18:01.373Z",
   "cards": [
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/earth-atmosphere-equation-imperial",
-      "title": "Earth Atmosphere Equation – Imperial",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/bottle-rockets",
+      "title": "Fun with Bottle Rockets",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:02:13.350Z",
+      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Earth Atmosphere Equation – Imperial Atmosphere of Earth The Earth’s atmosphere is an extremely thin sheet of air extending from the surface of the Earth to the edge of space, about 60 miles above the surface of the Earth.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Fun with Bottle Rockets Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and motion.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "There are many different types of model rockets and one of the first and simplest type of rocket that a student encounters is the bottle rocket.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/flight-of-a-model-rocket",
+      "title": "Flight of a Model Rocket",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Flight of a Model Rocket Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of vehicles to external forces.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Like an airplane in flight, a model rocket is subjected to the forces of weight, thrust, and the aerodynamic forces, lift and drag.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/bga-earth-atmosphere-imperial.png?w=600",
-          "label": "Earth atmosphere equation - Imperial units",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rktflight-e1751905456751-600x387-1.gif?w=600",
+          "label": "Image showing the phases of the flight of a model rocket.",
           "kind": "unclassified",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/earth-atmosphere-equation-metric",
-      "title": "Earth Atmosphere Equation – Metric",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/flight-of-a-water-rocket",
+      "title": "Flight of a Water Rocket",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:02:13.350Z",
+      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Earth Atmosphere Equation – Metric Atmosphere of Earth The Earth’s atmosphere is an extremely thin sheet of air extending from the surface of the Earth to the edge of space.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "If the Earth were the size of a basketball, a tightly held pillowcase would represent the thickness of the atmosphere.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Flight of a Water Rocket Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of a vehicle to external forces.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2025/08/bga-earth-atmos-equation-metric.gif?w=600",
-          "label": "Earth Atmosphere Equation - Metric shows a computer drawing of the equations used to model the Earth's atmosphere in Metric Units.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-coefficient-of-a-rocket",
-      "title": "Lift Coefficient of a Rocket",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:02:13.350Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Lift Coefficient of a Rocket Lift Coefficient The lift coefficient is a number that engineers use to model all of the complex dependencies of shape, inclination, and some flow conditions on lift.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "This equation is simply a rearrangement of the lift equation where we solve for the lift coefficient in terms of the other variables.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/bga-lift-coefficient-rocket-e1771950575396.png?w=599",
-          "label": "Lift Coefficient of a rocket Equation: Cl = L over rho times Velocity squared times the wing area A divided by 2 (half of the wing area)",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-equation-of-a-rocket",
-      "title": "Lift Equation of a Rocket",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:02:13.350Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Lift Equation of a Rocket Lift Lift depends on the density of the air, the square of the velocity, the air’s viscosity and compressibility, the surface area over which the air flows, the shape of the body, and the body’s inclination to the flow.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "In general, the dependence on body shape, inclination, air viscosity, and compressibility are very complex.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/bga-lift-equation-rocket-e1771949580510.png?w=600",
-          "label": "The Lift Equation of a rocket",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mars-atmosphere-equation-imperial",
-      "title": "Mars Atmosphere Equation – Imperial",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:02:13.350Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Mars Atmosphere Equation – Imperial Atmosphere of Mars The Martian atmosphere is an extremely thin sheet of gas, principally carbon dioxide, that extends from the surface of Mars to the edge of space.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "The Martian atmosphere is less dense than the Earth’s atmosphere, but there are many similarities.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/bga-mars-atmosphere-imperial-e1771950652359.png?w=599",
-          "label": "Mars Atmosphere Equation - Imperial Diagram",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rktbflght-e1771367412521.gif?w=709",
+          "label": "An illustration depicting the different stages of the flight of a water rocket.",
           "kind": "illustration",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mars-atmosphere-equation-metric",
-      "title": "Mars Atmosphere Equation – Metric",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rocket-engine-designation",
+      "title": "Model Rocket Engine Designation",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:02:13.350Z",
+      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Mars Atmosphere Equation – Metric Atmosphere of Mars The Martian atmosphere is an extremely thin sheet of gas, principally carbon dioxide, that extends from the surface of Mars to the edge of space.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Model Rocket Engine Designation Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of vehicles to external forces.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         },
         {
-          "text": "The Martian atmosphere is less dense than the Earth’s atmosphere, but there are many similarities.",
+          "text": "Like an airplane, a model rocket is subjected to the forces of weight, thrust, and aerodynamics during its flight.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2025/08/bga-mars-atmosphere-equation-metric.gif?w=600",
-          "label": "Mars Atmosphere Equation - Metric Diagram",
-          "kind": "illustration",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/navier-stokes-equation",
-      "title": "Navier-Stokes Equation",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:02:13.350Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS 3D form of Navier-Stokes Equation On this page we show the three-dimensional unsteady form of the Navier-Stokes Equations.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "These equations describe how the velocity, pressure, temperature, and density of a moving fluid are related.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2025/08/bga-navier-stokes-equation.jpg?w=600",
-          "label": "The Navier-Stokes equations of fluid dynamics in three-dimensional, unsteady form.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rktenglab-e1751905491698-600x378-1.gif?w=600",
+          "label": "Model Rocket Engine Designation graphic showing the typical performance curves for several different rocket engines",
           "kind": "unclassified",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rocket-engine-performance-animated",
+      "title": "Model Rocket Engine Performance Animated",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Model Rocket Engine Performance Animated Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of vehicles to external forces.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Like an airplane, a model rocket is subjected to the forces of weight, thrust, and aerodynamics during its flight.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rktengperf-600x450-1-e1771886938615.gif?w=600",
+          "label": "Model Rocket Engine Performance Animation showing the typical performance curves for several different rocket engines.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/flamefr.gif?w=508",
+          "label": "An animation showing the shape and location of the flame front for a C6-4 engine.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rocket-safety",
+      "title": "Model Rocket Safety",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Model Rocket Safety Flying Model Rockets Flying model rockets is a relatively inexpensive, fun-filled way for students to learn the basics of forces and the response of a vehicle to external forces.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Students can also learn some of the basics of full-scale rocket operation and performance by flying model rockets.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rktsafe-e1751905507205-600x387-1.gif?w=600",
+          "label": "An image depicting unsafe places to fly a model rocket- near trees, homes, roads, and powerlines",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rockets",
+      "title": "Model Rockets",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Model Rockets Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of a vehicle to external forces.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Like an airplane, a model rocket is subjected to the forces of weight, thrust, and aerodynamics during its flight.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rktparts-e1751905433703-600x386-1.gif?w=600",
+          "label": "Diagram of a model rocket and its parts",
+          "kind": "illustration",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-solid-rocket-engine",
+      "title": "Model Solid Rocket Engine",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Model Solid Rocket Engine Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of vehicles to external forces.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Like an airplane, a model rocket is subjected to the forces of weight, thrust, and aerodynamics during its flight.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rktengine-e1751905473492-600x374-1.gif?w=600",
+          "label": "An image showing the parts of a model solid rocket engine",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-parts",
+      "title": "Rocket Parts",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Rocket Parts The Systems of Rockets The study of rockets is an excellent way for students to learn the basics of forces and the response of an object to external forces.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "In flight, a rocket is subjected to the forces of weight, thrust, and aerodynamics.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rockpart-600x449-1-e1771946477192.gif?w=599",
+          "label": "Rocket parts digital drawing of a rocket with the parts labeled.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/whoosh-rocket",
+      "title": "Whoosh Rocket",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of a vehicle to external forces.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Any rocket is subjected to four forces in flight: weight, thrust, and the aerodynamic forces, lift and drag.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/whoosh-e1751905617620-600x380-1.gif?w=600",
+          "label": "An illustration depicting the launching of a whoosh rocket using a model rocket launch pad",
+          "kind": "illustration",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "esa",
@@ -214,7 +297,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "esa",
@@ -235,7 +318,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "esa",
@@ -252,7 +335,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "esa",
@@ -269,7 +352,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "esa",
@@ -290,7 +373,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "esa",
@@ -311,7 +394,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "esa",
@@ -328,7 +411,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "esa",
@@ -345,7 +428,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "esa",
@@ -366,7 +449,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "esa",
@@ -383,7 +466,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "esa",
@@ -400,7 +483,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "esa",
@@ -417,7 +500,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "esa",
@@ -438,7 +521,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "esa",
@@ -459,7 +542,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     },
     {
       "sourceId": "esa",
@@ -480,7 +563,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:02:13.350Z"
+      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
     }
   ],
   "diagnostics": [
@@ -490,12 +573,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T15:02:13.350Z",
+      "lastAttemptAtUtc": "2026-12-11T15:18:01.373Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 37
+      "consecutiveFailures": 38
     },
     {
       "sourceId": "spacex-investor",
@@ -503,12 +586,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-11T15:02:13.350Z",
+      "lastAttemptAtUtc": "2026-12-11T15:18:01.373Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 37
+      "consecutiveFailures": 38
     },
     {
       "sourceId": "spacex-sec",
@@ -516,12 +599,12 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T15:02:13.350Z",
+      "lastAttemptAtUtc": "2026-12-11T15:18:01.373Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 37
+      "consecutiveFailures": 38
     },
     {
       "sourceId": "china-rocket",
@@ -529,8 +612,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-11T15:02:13.350Z",
-      "lastSuccessAtUtc": "2026-12-11T15:02:13.350Z",
+      "lastAttemptAtUtc": "2026-12-11T15:18:01.373Z",
+      "lastSuccessAtUtc": "2026-12-11T15:18:01.373Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -542,12 +625,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-11T15:02:13.350Z",
+      "lastAttemptAtUtc": "2026-12-11T15:18:01.373Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 37
+      "consecutiveFailures": 38
     },
     {
       "sourceId": "roscosmos",
@@ -555,12 +638,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T15:02:13.350Z",
+      "lastAttemptAtUtc": "2026-12-11T15:18:01.373Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 37
+      "consecutiveFailures": 38
     },
     {
       "sourceId": "expace",
