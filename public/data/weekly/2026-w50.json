@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-11T00:43:45.741Z",
+  "updatedAtUtc": "2026-12-11T02:43:45.714Z",
   "launches": [
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
@@ -43,6 +43,20 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.spacex.com/launches/nrol53",
+      "url": "https://www.spacex.com/launches/nrol53",
+      "title": "NROL-53 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-11",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-03T17:18:09.152Z"
+    },
     {
       "id": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers",
       "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers",
@@ -162,20 +176,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-10T04:17:50.821Z"
-    },
-    {
-      "id": "https://www.spacex.com/launches/nrol53",
-      "url": "https://www.spacex.com/launches/nrol53",
-      "title": "NROL-53 Mission",
-      "sourceId": "spacex-missions",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-10",
-      "dateKind": "mission",
-      "missionPhase": "planned",
-      "firstSeenAtUtc": "2026-12-03T17:18:09.152Z"
     },
     {
       "id": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
