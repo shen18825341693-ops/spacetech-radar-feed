@@ -1,282 +1,247 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T15:18:01.373Z",
-  "newsCheckedAtUtc": "2026-12-11T15:18:01.373Z",
+  "generatedAtUtc": "2026-12-11T16:17:51.747Z",
+  "newsCheckedAtUtc": "2026-12-11T16:17:51.747Z",
   "cards": [
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/bottle-rockets",
-      "title": "Fun with Bottle Rockets",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-cruise",
+      "title": "Airplane Cruise – Balanced Forces",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
+      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Fun with Bottle Rockets Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and motion.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Cruise – Balanced Forces Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         },
         {
-          "text": "There are many different types of model rockets and one of the first and simplest type of rocket that a student encounters is the bottle rocket.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/flight-of-a-model-rocket",
-      "title": "Flight of a Model Rocket",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Flight of a Model Rocket Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of vehicles to external forces.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Like an airplane in flight, a model rocket is subjected to the forces of weight, thrust, and the aerodynamic forces, lift and drag.",
+          "text": "A force is a vector quantity which means that it has both a magnitude (size) and a direction associated with it.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rktflight-e1751905456751-600x387-1.gif?w=600",
-          "label": "Image showing the phases of the flight of a model rocket.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/flight-of-a-water-rocket",
-      "title": "Flight of a Water Rocket",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Flight of a Water Rocket Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of a vehicle to external forces.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rktbflght-e1771367412521.gif?w=709",
-          "label": "An illustration depicting the different stages of the flight of a water rocket.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/cruise.jpg?w=704",
+          "label": "Airplane Cruise Graphic diagram showing an airplane and airspeed.",
           "kind": "illustration",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rocket-engine-designation",
-      "title": "Model Rocket Engine Designation",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/carnot-cycle",
+      "title": "Carnot Cycle",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
+      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Model Rocket Engine Designation Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of vehicles to external forces.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Like an airplane, a model rocket is subjected to the forces of weight, thrust, and aerodynamics during its flight.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Carnot Cycle Gases have various properties that we can observe with our senses, including the gas pressure \\(p\\), temperature \\(T\\), and volume \\(V\\) that contains the gas.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rktenglab-e1751905491698-600x378-1.gif?w=600",
-          "label": "Model Rocket Engine Designation graphic showing the typical performance curves for several different rocket engines",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rocket-engine-performance-animated",
-      "title": "Model Rocket Engine Performance Animated",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Model Rocket Engine Performance Animated Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of vehicles to external forces.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Like an airplane, a model rocket is subjected to the forces of weight, thrust, and aerodynamics during its flight.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rktengperf-600x450-1-e1771886938615.gif?w=600",
-          "label": "Model Rocket Engine Performance Animation showing the typical performance curves for several different rocket engines.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/flamefr.gif?w=508",
-          "label": "An animation showing the shape and location of the flame front for a C6-4 engine.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rocket-safety",
-      "title": "Model Rocket Safety",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Model Rocket Safety Flying Model Rockets Flying model rockets is a relatively inexpensive, fun-filled way for students to learn the basics of forces and the response of a vehicle to external forces.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Students can also learn some of the basics of full-scale rocket operation and performance by flying model rockets.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rktsafe-e1751905507205-600x387-1.gif?w=600",
-          "label": "An image depicting unsafe places to fly a model rocket- near trees, homes, roads, and powerlines",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rockets",
-      "title": "Model Rockets",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Model Rockets Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of a vehicle to external forces.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Like an airplane, a model rocket is subjected to the forces of weight, thrust, and aerodynamics during its flight.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rktparts-e1751905433703-600x386-1.gif?w=600",
-          "label": "Diagram of a model rocket and its parts",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/img-0748-600x492-1.jpg?w=600",
+          "label": "Diagram of the Ideal Carnot Cycle",
           "kind": "illustration",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-solid-rocket-engine",
-      "title": "Model Solid Rocket Engine",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/excess-thrust",
+      "title": "Excess Thrust (Thrust – Drag)",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
+      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Model Solid Rocket Engine Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of vehicles to external forces.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Excess Thrust (Thrust-Drag) Propulsion System The propulsion system of an aircraft must perform two important roles: Vector Quantities Thrust T and drag D are forces and are vector quantities which have a magnitude and a direction associated with them.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         },
         {
-          "text": "Like an airplane, a model rocket is subjected to the forces of weight, thrust, and aerodynamics during its flight.",
+          "text": "The thrust minus the drag of the aircraft is called the excess thrust and is also a vector quantity.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rktengine-e1751905473492-600x374-1.gif?w=600",
-          "label": "An image showing the parts of a model solid rocket engine",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/05/exthrst-600x381-1.jpg?w=600",
+          "label": "An aircraft graphic above with the Excess Thrust formula below and Newton's second law formula as well.",
           "kind": "unclassified",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-parts",
-      "title": "Rocket Parts",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb",
+      "title": "Forces in a Climb",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
+      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Rocket Parts The Systems of Rockets The study of rockets is an excellent way for students to learn the basics of forces and the response of an object to external forces.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Forces in a Climb Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         },
         {
-          "text": "In flight, a rocket is subjected to the forces of weight, thrust, and aerodynamics.",
+          "text": "The motion of the aircraft through the air depends on the relative size of the various forces and the orientation of the aircraft.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/rockpart-600x449-1-e1771946477192.gif?w=599",
-          "label": "Rocket parts digital drawing of a rocket with the parts labeled.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/whoosh-rocket",
-      "title": "Whoosh Rocket",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T15:18:01.373Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of a vehicle to external forces.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Any rocket is subjected to four forces in flight: weight, thrust, and the aerodynamic forces, lift and drag.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/whoosh-e1751905617620-600x380-1.gif?w=600",
-          "label": "An illustration depicting the launching of a whoosh rocket using a model rocket launch pad",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/climb.jpg?w=702",
+          "label": "Diagram of an aircraft showing the forces in a climb in altitude and the equations around it.",
           "kind": "illustration",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/maximum-flight-time",
+      "title": "Maximum Flight Time",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Maximum Flight Time Aircraft Range An airplane can cruise at a constant speed and level flight in which the lift is equal to the weight, and the thrust is equal to the drag.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2025/07/ftime-600x382-1.jpg?w=600",
+          "label": "Maximum Flight Time graphic showing an airplane and map as well as math equations.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/p-v-and-t-s-diagrams",
+      "title": "P-V and T-S Diagrams",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS P-V and T-S Diagrams Gas Propulsion The propulsion system of an aircraft generates thrust by accelerating a working fluid, usually a heated gas.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "In response to Newton’s third law of motion, the propulsion system and the aircraft are accelerated in the opposite direction.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/img-0744-600x492-1.jpg?w=600",
+          "label": "An image containing p-V and T-s diagrams",
+          "kind": "illustration",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-constant-velocity",
+      "title": "Range-Constant Velocity",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Range-Constant Velocity Speed As discussed on the airplane cruise slide, an airplane can maintain a constant speed and level flight, in which the lift is equal to the weight, and the thrust is equal to the drag.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2025/07/range-600x380-1.jpg?w=600",
+          "label": "Airplane range equations for Range-Constant Velocity.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-to-weight-ratio",
+      "title": "Thrust-to-Weight Ratio",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Thrust to Weight Ratio Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Forces are vector quantities having both a magnitude and a direction.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/05/thrust-weight-ratio.jpg?w=703",
+          "label": "Showing an airplane graphic and the Thrust to Weight Ratio formula.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vectored-thrust",
+      "title": "Vectored Thrust",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T16:17:51.747Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Vectored Thrust Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The motion of the aircraft through the air depends on the relative size of the various forces and the orientation of the aircraft.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/vecthrst.jpg?w=704",
+          "label": "Vectored Thrust graphic diagram showing an airplane and force equations.",
+          "kind": "illustration",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "esa",
@@ -297,7 +262,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "esa",
@@ -318,7 +283,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "esa",
@@ -335,7 +300,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "esa",
@@ -352,7 +317,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "esa",
@@ -373,7 +338,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "esa",
@@ -394,7 +359,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "esa",
@@ -411,7 +376,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "esa",
@@ -428,7 +393,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "esa",
@@ -449,7 +414,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "esa",
@@ -466,7 +431,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "esa",
@@ -483,7 +448,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "esa",
@@ -500,7 +465,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "esa",
@@ -521,7 +486,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "esa",
@@ -542,7 +507,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     },
     {
       "sourceId": "esa",
@@ -563,7 +528,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T15:18:01.373Z"
+      "sourceCheckedAtUtc": "2026-12-11T16:17:51.747Z"
     }
   ],
   "diagnostics": [
@@ -573,12 +538,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T15:18:01.373Z",
+      "lastAttemptAtUtc": "2026-12-11T16:17:51.747Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 38
+      "consecutiveFailures": 39
     },
     {
       "sourceId": "spacex-investor",
@@ -586,12 +551,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-11T15:18:01.373Z",
+      "lastAttemptAtUtc": "2026-12-11T16:17:51.747Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 38
+      "consecutiveFailures": 39
     },
     {
       "sourceId": "spacex-sec",
@@ -599,12 +564,12 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T15:18:01.373Z",
+      "lastAttemptAtUtc": "2026-12-11T16:17:51.747Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 38
+      "consecutiveFailures": 39
     },
     {
       "sourceId": "china-rocket",
@@ -612,8 +577,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-11T15:18:01.373Z",
-      "lastSuccessAtUtc": "2026-12-11T15:18:01.373Z",
+      "lastAttemptAtUtc": "2026-12-11T16:17:51.747Z",
+      "lastSuccessAtUtc": "2026-12-11T16:17:51.747Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -625,12 +590,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-11T15:18:01.373Z",
+      "lastAttemptAtUtc": "2026-12-11T16:17:51.747Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 38
+      "consecutiveFailures": 39
     },
     {
       "sourceId": "roscosmos",
@@ -638,12 +603,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T15:18:01.373Z",
+      "lastAttemptAtUtc": "2026-12-11T16:17:51.747Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 38
+      "consecutiveFailures": 39
     },
     {
       "sourceId": "expace",
