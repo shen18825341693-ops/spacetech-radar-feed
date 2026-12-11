@@ -3,8 +3,44 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-11T14:43:45.861Z",
+  "updatedAtUtc": "2026-12-11T16:43:55.360Z",
   "launches": [
+    {
+      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+      "utc": "2026-12-11T14:00:00.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "NROL-53",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-53"
+    },
+    {
+      "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
+      "utc": "2026-12-11T13:30:00.000Z",
+      "outcome": "success",
+      "vehicle": "Angara 1.2",
+      "mission": "Kosmos (Unknown Payload)",
+      "provider": "Russian Space Forces",
+      "track": "national",
+      "pad": {
+        "id": 42,
+        "name": "35/1",
+        "location": "Plesetsk Cosmodrome, Russian Federation",
+        "countryCode": "RU",
+        "lat": 62.927319,
+        "lon": 40.574897
+      },
+      "url": "https://spacelaunchnow.me/launch/angara-12-kosmos-unknown-payload"
+    },
     {
       "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
       "utc": "2026-12-11T03:11:00.000Z",
@@ -61,6 +97,330 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-cruise",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-cruise",
+      "title": "Airplane Cruise – Balanced Forces",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T16:17:51.747Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/carnot-cycle",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/carnot-cycle",
+      "title": "Carnot Cycle",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T16:17:51.747Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/excess-thrust",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/excess-thrust",
+      "title": "Excess Thrust (Thrust – Drag)",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T16:17:51.747Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb",
+      "title": "Forces in a Climb",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T16:17:51.747Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/maximum-flight-time",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/maximum-flight-time",
+      "title": "Maximum Flight Time",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T16:17:51.747Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/p-v-and-t-s-diagrams",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/p-v-and-t-s-diagrams",
+      "title": "P-V and T-S Diagrams",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T16:17:51.747Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-constant-velocity",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-constant-velocity",
+      "title": "Range-Constant Velocity",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T16:17:51.747Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-games-interactive",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-games-interactive",
+      "title": "Range Games Interactive Simulator",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T16:17:51.747Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-to-weight-ratio",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-to-weight-ratio",
+      "title": "Thrust-to-Weight Ratio",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T16:17:51.747Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vectored-thrust",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vectored-thrust",
+      "title": "Vectored Thrust",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T16:17:51.747Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/bottle-rockets",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/bottle-rockets",
+      "title": "Fun with Bottle Rockets",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/flight-of-a-model-rocket",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/flight-of-a-model-rocket",
+      "title": "Flight of a Model Rocket",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/flight-of-a-water-rocket",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/flight-of-a-water-rocket",
+      "title": "Flight of a Water Rocket",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rocket-engine-designation",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rocket-engine-designation",
+      "title": "Model Rocket Engine Designation",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rocket-engine-performance-animated",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rocket-engine-performance-animated",
+      "title": "Model Rocket Engine Performance Animated",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rocket-safety",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rocket-safety",
+      "title": "Model Rocket Safety",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rockets",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rockets",
+      "title": "Model Rockets",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-solid-rocket-engine",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-solid-rocket-engine",
+      "title": "Model Solid Rocket Engine",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-parts",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-parts",
+      "title": "Rocket Parts",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/whoosh-rocket",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/whoosh-rocket",
+      "title": "Whoosh Rocket",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:18:01.373Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/earth-atmosphere-equation-imperial",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/earth-atmosphere-equation-imperial",
+      "title": "Earth Atmosphere Equation – Imperial",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:02:13.350Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/earth-atmosphere-equation-metric",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/earth-atmosphere-equation-metric",
+      "title": "Earth Atmosphere Equation – Metric",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:02:13.350Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-coefficient-of-a-rocket",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-coefficient-of-a-rocket",
+      "title": "Lift Coefficient of a Rocket",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:02:13.350Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-equation-of-a-rocket",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-equation-of-a-rocket",
+      "title": "Lift Equation of a Rocket",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:02:13.350Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mars-atmosphere-equation-imperial",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mars-atmosphere-equation-imperial",
+      "title": "Mars Atmosphere Equation – Imperial",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:02:13.350Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mars-atmosphere-equation-metric",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mars-atmosphere-equation-metric",
+      "title": "Mars Atmosphere Equation – Metric",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:02:13.350Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/navier-stokes-equation",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/navier-stokes-equation",
+      "title": "Navier-Stokes Equation",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T15:02:13.350Z"
+    },
     {
       "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
       "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
@@ -216,334 +576,6 @@
       ],
       "publishedDate": "2026-12-11",
       "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fly-ball-results",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fly-ball-results",
-      "title": "Fly Ball Results",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-baseball",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-baseball",
-      "title": "Forces on a Baseball",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-soccer-ball",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-soccer-ball",
-      "title": "Forces on a Soccer Ball",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-interactive",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-interactive",
-      "title": "Hit Modeler Interactive Simulator",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-weather-interactive",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-weather-interactive",
-      "title": "Hit Modeler Weather Interactive Simulator",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ideal-flow-spinning-ball",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ideal-flow-spinning-ball",
-      "title": "Ideal Flow Around a Spinning Ball",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
-    },
-    {
-      "id": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
-      "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
-      "title": "Twin Cyclones, Opposite Spin",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T06:17:50.134Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
-      "title": "我国成功发射高分七号02卫星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-11T04:17:50.645Z"
-    },
-    {
-      "id": "https://www.spacex.com/launches/nrol53",
-      "url": "https://www.spacex.com/launches/nrol53",
-      "title": "NROL-53 Mission",
-      "sourceId": "spacex-missions",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-11",
-      "dateKind": "mission",
-      "missionPhase": "planned",
-      "firstSeenAtUtc": "2026-12-03T17:18:09.152Z"
-    },
-    {
-      "id": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers",
-      "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers",
-      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-10",
-      "firstSeenAtUtc": "2026-12-11T00:08:33.544Z"
-    },
-    {
-      "id": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure",
-      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure",
-      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-10",
-      "firstSeenAtUtc": "2026-12-10T17:18:01.724Z"
-    },
-    {
-      "id": "https://www.spacex.com/updates/#sharing-the-sky",
-      "url": "https://www.spacex.com/updates/#sharing-the-sky",
-      "title": "Sharing the Sky",
-      "sourceId": "spacex",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-10",
-      "firstSeenAtUtc": "2026-12-10T17:18:01.724Z"
-    },
-    {
-      "id": "https://newsroom.arianespace.com/ariane-6-flight-va272",
-      "url": "https://newsroom.arianespace.com/ariane-6-flight-va272",
-      "title": "Ariane 6 Flight VA272",
-      "sourceId": "arianespace",
-      "track": "national",
-      "entityIds": [
-        "arianespace"
-      ],
-      "publishedDate": "2026-12-10",
-      "firstSeenAtUtc": "2026-12-10T16:17:55.101Z"
-    },
-    {
-      "id": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies",
-      "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies",
-      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-10",
-      "firstSeenAtUtc": "2026-12-10T15:17:55.636Z"
-    },
-    {
-      "id": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-      "sourceId": "esa",
-      "track": "national",
-      "entityIds": [
-        "europe"
-      ],
-      "publishedDate": "2026-12-10",
-      "firstSeenAtUtc": "2026-12-10T10:17:50.703Z"
-    },
-    {
-      "id": "https://www.spacex.com/updates/#supercomputer-principles",
-      "url": "https://www.spacex.com/updates/#supercomputer-principles",
-      "title": "Building the World’s Largest Supercomputer Campuses and Delivering Long-Lasting Value for the Communities Where We Operate",
-      "sourceId": "spacex",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-10",
-      "firstSeenAtUtc": "2026-12-10T06:53:28.512Z"
-    },
-    {
-      "id": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
-      "title": "A Wet Turnaround for the Four Corners",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-10",
-      "firstSeenAtUtc": "2026-12-10T06:17:52.819Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
-      "title": "我国成功发射遥感五十六号22-27星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-10T06:17:52.819Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822459/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822459/content.html",
-      "title": "第十六届中国航展在广东珠海开幕",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-10T04:17:50.821Z"
-    },
-    {
-      "id": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
-      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
-      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-10T00:17:53.600Z"
-    },
-    {
-      "id": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
-      "url": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
-      "title": "Deep space first: Hera asteroid mission learns to fly itself",
-      "sourceId": "esa",
-      "track": "national",
-      "entityIds": [
-        "europe"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-10T00:17:53.600Z"
-    },
-    {
-      "id": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead",
-      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead",
-      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-09T22:17:51.188Z"
-    },
-    {
-      "id": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract",
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-09T22:17:51.188Z"
-    },
-    {
-      "id": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair",
-      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair",
-      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-09T21:18:01.299Z"
-    },
-    {
-      "id": "https://www.spacex.com/launches/lf-04",
-      "url": "https://www.spacex.com/launches/lf-04",
-      "title": "LF-04 Mission",
-      "sourceId": "spacex-missions",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-19",
-      "dateKind": "mission",
-      "missionPhase": "planned",
-      "firstSeenAtUtc": "2026-12-09T20:17:53.485Z"
-    },
-    {
-      "id": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson",
-      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-09T20:17:53.485Z"
-    },
-    {
-      "id": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test",
-      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-09T20:17:53.485Z"
     }
   ]
 }

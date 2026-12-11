@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-11T14:43:41.604Z",
-  "checkedAtUtc": "2026-12-11T14:43:41.604Z",
+  "generatedAtUtc": "2026-12-11T16:43:47.554Z",
+  "checkedAtUtc": "2026-12-11T16:43:47.554Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -491,6 +491,42 @@
         "lon": 111.589567
       },
       "url": "https://spacelaunchnow.me/launch/long-march-4b-gaofen-7-02"
+    },
+    {
+      "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
+      "utc": "2026-12-11T13:30:00.000Z",
+      "outcome": "success",
+      "vehicle": "Angara 1.2",
+      "mission": "Kosmos (Unknown Payload)",
+      "provider": "Russian Space Forces",
+      "track": "national",
+      "pad": {
+        "id": 42,
+        "name": "35/1",
+        "location": "Plesetsk Cosmodrome, Russian Federation",
+        "countryCode": "RU",
+        "lat": 62.927319,
+        "lon": 40.574897
+      },
+      "url": "https://spacelaunchnow.me/launch/angara-12-kosmos-unknown-payload"
+    },
+    {
+      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+      "utc": "2026-12-11T14:00:00.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "NROL-53",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-53"
     }
   ]
 }
