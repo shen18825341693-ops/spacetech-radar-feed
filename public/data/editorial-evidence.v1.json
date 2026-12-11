@@ -1,261 +1,252 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T13:17:51.327Z",
-  "newsCheckedAtUtc": "2026-12-11T13:17:51.327Z",
+  "generatedAtUtc": "2026-12-11T14:17:50.577Z",
+  "newsCheckedAtUtc": "2026-12-11T14:17:50.577Z",
   "cards": [
     {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/baseball-motion-curveball-interactive",
-      "title": "Baseball Motion Interactive Simulator",
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
+      "title": "Hera’s asteroids glimpsed in alignment",
       "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Baseball Motion Interactive Simulator Curveball With this simulator you can investigate how a big league pitcher throws a curveball by changing the values of the factors that affect the aerodynamic forces on the ball.",
+          "text": "Two asteroids seem to become one in these latest images from the European Space Agency’s Hera mission for planetary defence.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         },
         {
-          "text": "These are the same forces that generate the lift and drag of an aircraft wing.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/03/curveball.jpg?w=619",
-          "label": "Computer graphics of spinning baseball. Side force depends on speed of pitch, amount of spin and density of the air.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curve-ball-pitch-interactive",
-      "title": "Curve Ball Pitch Interactive",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Curve Ball Pitch Interactive With this simulation you can investigate how a big league pitcher throws a curveball by changing the values of the factors that affect the aerodynamic forces on the ball.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "These are the same forces that generate the lift of an aircraft wing.",
+          "text": "The 151-m-diameter Dimorphos moonlet appears like a mound on the surface of the 730-m diameter Didymos asteroid it orbits around – but in fact the pair are a kilometre apart from each other in space.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curveball-trajectory",
-      "title": "Curveball Trajectory",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/external-force-balan",
+      "title": "External Force Balance",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
+      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Curveball Trajectory All that is necessary to create lift is to turn a flow of air.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS External Force Balance Aerodynamicists use wind tunnels to test models of proposed aircraft and engine components.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         },
         {
-          "text": "The airfoil of a wing turns a flow, but so does a spinning baseball.",
+          "text": "During a test, the model is placed in the test section of the tunnel and air is made to flow past the model.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/btraj-600x382-1.jpg?w=600",
-          "label": "Graph showing the curveball trajectory.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/btraj2.gif?w=537",
-          "label": "Graph showing the curvature distance D compared to Distance Y.",
-          "kind": "unclassified",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-15-163840.png?w=1053",
+          "label": "External force balance diagram",
+          "kind": "illustration",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-on-a-baseball",
-      "title": "Drag on a Baseball",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity",
+      "title": "Hot-Wire Velocity Probe",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
+      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Drag on a Baseball As an object moves through the air, the air resists the motion of the object.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Hot-Wire Velocity Probe In some wind tunnel tests, the model is instrumented to provide diagnostic information about the flow of air around the model.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         },
         {
-          "text": "This resistance is called aerodynamic drag.",
+          "text": "Diagnostic instrumentation includes static pressure taps, total pressure rakes, laser Doppler velocimetry, and hot-wire velocity probes.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/balldrag-600x377-1.jpg?w=600",
-          "label": "Drag on a baseball graphic a smooth ball versus a baseball, a line graph with the difference and math equations that associated with it.",
-          "kind": "unclassified",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-16-100105.png?w=1056",
+          "label": "Hot-Wire Velocity Probe Picture and Diagram",
+          "kind": "illustration",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fly-ball-results",
-      "title": "Fly Ball Results",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/internal-force-balan",
+      "title": "Internal Force Balance",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
+      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Speed Angle Locale Temp.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-baseball",
-      "title": "Forces on a Baseball",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Forces on a Baseball When a baseball is thrown or hit, the resulting motion of the ball is determined by Newton’s laws of motion.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Internal Force Balance In some wind tunnels, the measuring devices are located external to the model and the test section.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         },
         {
-          "text": "From Newton’s first law, we know that the moving ball will stay in motion in a straight line unless acted on by external forces.",
+          "text": "In other tunnels, the measuring devices are placed inside the model.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/ballforce-600x387-1-1.jpg?w=600",
-          "label": "Force on a Baseball graphic showing a baseball and lift, weight and drag.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-16-092508.png?w=1054",
+          "label": "Three component internal force balance",
           "kind": "unclassified",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-soccer-ball",
-      "title": "Forces on a Soccer Ball",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/pitot-static-tube-speedometer",
+      "title": "Pitot – Static Tube – Speedometer",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
+      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Forces on a Soccer Ball When a soccer ball is kicked the resulting motion of the ball is determined by Newton’s laws of motion.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Pitot – Static Tube – Speedometer Pitot-Static Tubes This page shows a schematic drawing of a pitot-static tube.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         },
         {
-          "text": "From Newton’s first law, we know that the moving ball will stay in motion in a straight line unless acted on by external forces.",
+          "text": "Pitot-Static tubes, which are also called Prandtl tubes, are used on aircraft as speedometers.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/07/socforce.jpg?w=720",
-          "label": "Graphic showing the forces on a soccer ball. The axis of rotation, flight direction, lift, drag and weight.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/pitot-static-tube.png?w=1280",
+          "label": "Pitot – Static Tube – Speedometer graphic showing pitot-static tube and Bernoulli's equation.",
           "kind": "unclassified",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-interactive",
-      "title": "Hit Modeler Interactive Simulator",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/smoke-flow-and-tufts",
+      "title": "Smoke Flow and Tufts",
       "publishedDate": "2026-12-11",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
+      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Hit Modeler Interactive Simulator Aerodynamic Forces With this simulator you can investigate how a baseball flies through the air by changing the values of the factors that affect the aerodynamic forces on the ball.",
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Smoke Flow and Tufts In some wind tunnel tests, the model is instrumented to provide diagnostic information about the flow of air around the model.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         },
         {
-          "text": "These are the same forces that generate the drag of an aircraft wing.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-weather-interactive",
-      "title": "Hit Modeler Weather Interactive Simulator",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Hit Modeler Weather Interactive Simulator Flight Trajectory With this simulator you can investigate how a baseball flies through the air by changing the values of the factors that affect the aerodynamic forces on the ball.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "These are the same forces that generate the drag of an aircraft wing.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ideal-flow-spinning-ball",
-      "title": "Ideal Flow Around a Spinning Ball",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T13:17:51.327Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Ideal Flow Around a Spinning Ball All that is necessary to create lift is to turn a flow of air.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "The airfoil of a wing turns a flow, but so does a spinning ball.",
+          "text": "In some wind tunnel tests, flow visualization techniques are used to provide diagnostic information about the flow around the model.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/bball.jpg?w=673",
-          "label": "Ideal Flow Around a Spinning Ball graphic showing a ball rotating counter-clockwise.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-16-101100.png?w=1057",
+          "label": "Smoke Flow and Tufts diagram on an airplane",
+          "kind": "illustration",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/static-pressure",
+      "title": "Static Pressure Measurement",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Static Pressure Measurement This page shows two photographs of a wind tunnel model of a turbine blade.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The model is used for diagnostic testing to determine the pressure distribution around the blade.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-15-155244.png?w=1054",
+          "label": "Static Pressure Measurement Diagram",
+          "kind": "illustration",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/surface-oil-flow",
+      "title": "Surface Oil Flow",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS The figure at the top of the page shows two flow visualization techniques, tufts and surface oil flows.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The low-speed inlet shown in the photo uses tufts, which are described on a separate page, on the yellow external surfaces.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-16-101815.png?w=1055",
+          "label": "Surface Oil Flow diagram",
+          "kind": "illustration",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/total-pressure-measu",
+      "title": "Total Pressure Measurement",
+      "publishedDate": "2026-12-11",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-11T14:17:50.577Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS This page shows two photographs of a total pressure boundary layer rake.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The rake is used for diagnostic wind tunnel testing to determine the total pressure distribution along the wall of a model or within the tunnel itself.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-15-161531.png?w=1053",
+          "label": "Picture of total pressure measurement",
           "kind": "unclassified",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "esa",
@@ -276,7 +267,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "esa",
@@ -293,7 +284,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "esa",
@@ -310,7 +301,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "esa",
@@ -331,7 +322,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "esa",
@@ -352,7 +343,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "esa",
@@ -369,7 +360,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "esa",
@@ -386,7 +377,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "esa",
@@ -407,7 +398,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "esa",
@@ -424,7 +415,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "esa",
@@ -441,7 +432,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "esa",
@@ -458,7 +449,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "esa",
@@ -479,7 +470,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "esa",
@@ -500,7 +491,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     },
     {
       "sourceId": "esa",
@@ -521,24 +512,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
-    },
-    {
-      "sourceId": "esa",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/earthcare/rain-breaks-up-earth-s-natural-sunshades",
-      "title": "Rain breaks up Earth’s natural sunshades",
-      "publishedDate": "2026-11-19",
-      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
-      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "EarthCARE sheds light on one of the processes that leads to the breakup of vast, bright clouds that help keep our planet cool – with rain emerging as a key driver.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-11T13:17:51.327Z"
+      "sourceCheckedAtUtc": "2026-12-11T14:17:50.577Z"
     }
   ],
   "diagnostics": [
@@ -548,12 +522,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T13:17:51.327Z",
+      "lastAttemptAtUtc": "2026-12-11T14:17:50.577Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 35
+      "consecutiveFailures": 36
     },
     {
       "sourceId": "spacex-investor",
@@ -561,12 +535,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-11T13:17:51.327Z",
+      "lastAttemptAtUtc": "2026-12-11T14:17:50.577Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 35
+      "consecutiveFailures": 36
     },
     {
       "sourceId": "spacex-sec",
@@ -574,12 +548,12 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T13:17:51.327Z",
+      "lastAttemptAtUtc": "2026-12-11T14:17:50.577Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 35
+      "consecutiveFailures": 36
     },
     {
       "sourceId": "china-rocket",
@@ -587,8 +561,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-11T13:17:51.327Z",
-      "lastSuccessAtUtc": "2026-12-11T13:17:51.327Z",
+      "lastAttemptAtUtc": "2026-12-11T14:17:50.577Z",
+      "lastSuccessAtUtc": "2026-12-11T14:17:50.577Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -600,12 +574,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-11T13:17:51.327Z",
+      "lastAttemptAtUtc": "2026-12-11T14:17:50.577Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 35
+      "consecutiveFailures": 36
     },
     {
       "sourceId": "roscosmos",
@@ -613,12 +587,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-11T13:17:51.327Z",
+      "lastAttemptAtUtc": "2026-12-11T14:17:50.577Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 35
+      "consecutiveFailures": 36
     },
     {
       "sourceId": "expace",
