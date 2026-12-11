@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-11T02:43:43.388Z",
-  "checkedAtUtc": "2026-12-11T02:43:43.388Z",
+  "generatedAtUtc": "2026-12-11T04:43:48.340Z",
+  "checkedAtUtc": "2026-12-11T04:43:48.340Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -491,6 +491,24 @@
         "lon": 100.298059
       },
       "url": "https://spacelaunchnow.me/launch/long-march-4b-yaogan-56-22-to-27"
+    },
+    {
+      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+      "utc": "2026-12-11T03:11:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 4B",
+      "mission": "Gaofen 7-02",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 25,
+        "name": "Launch Complex 9",
+        "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 38.863128,
+        "lon": 111.589567
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-4b-gaofen-7-02"
     }
   ]
 }

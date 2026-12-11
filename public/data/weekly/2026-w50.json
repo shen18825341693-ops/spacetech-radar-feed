@@ -3,8 +3,26 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-11T02:43:45.714Z",
+  "updatedAtUtc": "2026-12-11T04:43:51.777Z",
   "launches": [
+    {
+      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+      "utc": "2026-12-11T03:11:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 4B",
+      "mission": "Gaofen 7-02",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 25,
+        "name": "Launch Complex 9",
+        "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 38.863128,
+        "lon": 111.589567
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-4b-gaofen-7-02"
+    },
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
       "utc": "2026-12-09T23:27:00.000Z",
@@ -43,6 +61,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
+      "title": "我国成功发射高分七号02卫星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-11T04:17:50.645Z"
+    },
     {
       "id": "https://www.spacex.com/launches/nrol53",
       "url": "https://www.spacex.com/launches/nrol53",
@@ -509,18 +539,6 @@
       "id": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive",
       "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive",
       "title": "Perseverance Captures a Record-Breaking Drive",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
-    },
-    {
-      "id": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia",
-      "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia",
-      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
       "sourceId": "nasa",
       "track": "national",
       "entityIds": [

@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-11T02:43:44.135Z",
-  "checkedAtUtc": "2026-12-11T02:43:44.135Z",
+  "generatedAtUtc": "2026-12-11T04:43:49.423Z",
+  "checkedAtUtc": "2026-12-11T04:43:49.423Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-      "netUtc": "2026-12-11T03:10:00.000Z",
-      "windowStartUtc": "2026-12-11T03:03:00.000Z",
-      "windowEndUtc": "2026-12-11T03:31:00.000Z",
-      "precision": "hour",
-      "status": "go",
-      "vehicle": "Long March 4B",
-      "mission": "Unknown Payload",
-      "missionType": "Unknown",
-      "orbit": "N/A",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "track": "national",
-      "pad": {
-        "name": "Launch Complex 9",
-        "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 38.863128,
-        "lon": 111.589567
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/long-march-4b-unknown-payload"
-    },
     {
       "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
       "netUtc": "2026-12-11T06:00:00.000Z",
@@ -925,6 +902,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/atlas-v-n22-starliner-1"
+    },
+    {
+      "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
+      "netUtc": "2027-01-22T06:00:00.000Z",
+      "windowStartUtc": "2027-01-22T06:00:00.000Z",
+      "windowEndUtc": "2027-01-22T06:20:00.000Z",
+      "precision": "minute",
+      "status": "go",
+      "vehicle": "Kii-based Advanced & Instant ROcket System",
+      "mission": "JSDF SDA Demonstration satellite",
+      "missionType": "Space Situational Awareness",
+      "orbit": "SSO",
+      "provider": "Space One",
+      "track": "commercial",
+      "pad": {
+        "name": "Space One Launch Pad",
+        "location": "Spaceport Kii, Japan",
+        "countryCode": "JP",
+        "lat": 33.544224,
+        "lon": 135.889502
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/kairos-jsdf-sda-demonstration-satellite"
     }
   ]
 }
