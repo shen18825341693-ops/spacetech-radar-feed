@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-11T12:43:55.964Z",
+  "updatedAtUtc": "2026-12-11T14:43:45.861Z",
   "launches": [
     {
       "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
@@ -61,6 +61,234 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
+      "title": "Hera’s asteroids glimpsed in alignment",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/external-force-balan",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/external-force-balan",
+      "title": "External Force Balance",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity",
+      "title": "Hot-Wire Velocity Probe",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/internal-force-balan",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/internal-force-balan",
+      "title": "Internal Force Balance",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/pitot-static-tube-speedometer",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/pitot-static-tube-speedometer",
+      "title": "Pitot – Static Tube – Speedometer",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/smoke-flow-and-tufts",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/smoke-flow-and-tufts",
+      "title": "Smoke Flow and Tufts",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/static-pressure",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/static-pressure",
+      "title": "Static Pressure Measurement",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/surface-oil-flow",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/surface-oil-flow",
+      "title": "Surface Oil Flow",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/total-pressure-measu",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/total-pressure-measu",
+      "title": "Total Pressure Measurement",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/baseball-motion-curveball-interactive",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/baseball-motion-curveball-interactive",
+      "title": "Baseball Motion Interactive Simulator",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curve-ball-pitch-interactive",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curve-ball-pitch-interactive",
+      "title": "Curve Ball Pitch Interactive",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curveball-trajectory",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curveball-trajectory",
+      "title": "Curveball Trajectory",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-on-a-baseball",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-on-a-baseball",
+      "title": "Drag on a Baseball",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fly-ball-results",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fly-ball-results",
+      "title": "Fly Ball Results",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-baseball",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-baseball",
+      "title": "Forces on a Baseball",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-soccer-ball",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-soccer-ball",
+      "title": "Forces on a Soccer Ball",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-interactive",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-interactive",
+      "title": "Hit Modeler Interactive Simulator",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-weather-interactive",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-weather-interactive",
+      "title": "Hit Modeler Weather Interactive Simulator",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
+    },
+    {
+      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ideal-flow-spinning-ball",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ideal-flow-spinning-ball",
+      "title": "Ideal Flow Around a Spinning Ball",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2026-12-11T13:17:51.327Z"
+    },
     {
       "id": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
       "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
@@ -316,236 +544,6 @@
       ],
       "publishedDate": "2026-12-09",
       "firstSeenAtUtc": "2026-12-09T20:17:53.485Z"
-    },
-    {
-      "id": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope",
-      "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope",
-      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-09T19:17:53.774Z"
-    },
-    {
-      "id": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies",
-      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies",
-      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-09T19:17:53.774Z"
-    },
-    {
-      "id": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth",
-      "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth",
-      "title": "NASA’s Europa Clipper Captures Crescent Earth",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-09T18:18:03.533Z"
-    },
-    {
-      "id": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby",
-      "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby",
-      "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-09T18:18:03.533Z"
-    },
-    {
-      "id": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope",
-      "url": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope",
-      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-09T18:18:03.533Z"
-    },
-    {
-      "id": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon",
-      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon",
-      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-09T18:18:03.533Z"
-    },
-    {
-      "id": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight",
-      "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight",
-      "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-09T16:17:52.504Z"
-    },
-    {
-      "id": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
-      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
-      "title": "Hunting for Hidden Fires in the Amazon",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-09T06:17:50.710Z"
-    },
-    {
-      "id": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras",
-      "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras",
-      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-09",
-      "firstSeenAtUtc": "2026-12-09T03:17:50.072Z"
-    },
-    {
-      "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/nasa-selects-rocket-lab-build-launch-and-operate-gdc-spacecraft",
-      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/nasa-selects-rocket-lab-build-launch-and-operate-gdc-spacecraft",
-      "title": "NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, First Step Toward Pioneering Heliophysics Constellation",
-      "sourceId": "rocket-lab",
-      "track": "commercial",
-      "entityIds": [
-        "rocket-lab"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-09T12:18:04.491Z"
-    },
-    {
-      "id": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler",
-      "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler",
-      "title": "December 2026 Satellite Puzzler",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T23:17:51.539Z"
-    },
-    {
-      "id": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat",
-      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat",
-      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T23:17:51.539Z"
-    },
-    {
-      "id": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation",
-      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation",
-      "title": "NASA Selects First Vendors for Space Weather Constellation",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T21:17:50.496Z"
-    },
-    {
-      "id": "https://www.spacex.com/launches/sl-15-19",
-      "url": "https://www.spacex.com/launches/sl-15-19",
-      "title": "Starlink Mission",
-      "sourceId": "spacex-missions",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-21",
-      "dateKind": "mission",
-      "missionPhase": "planned",
-      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
-    },
-    {
-      "id": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca",
-      "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca",
-      "title": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
-    },
-    {
-      "id": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole",
-      "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole",
-      "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
-    },
-    {
-      "id": "https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte",
-      "url": "https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte",
-      "title": "Curiosity’s Panorama of ‘Mishe Mokwa’ Butte",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
-    },
-    {
-      "id": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region",
-      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region",
-      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
-    },
-    {
-      "id": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon",
-      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon",
-      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-08",
-      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
     }
   ]
 }
