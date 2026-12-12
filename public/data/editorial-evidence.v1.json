@@ -1,238 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-12T21:18:00.693Z",
-  "newsCheckedAtUtc": "2026-12-12T21:18:00.693Z",
+  "generatedAtUtc": "2026-12-12T22:17:51.012Z",
+  "newsCheckedAtUtc": "2026-12-12T22:17:51.012Z",
   "cards": [
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery",
-      "title": "Historical Wind Tunnel Gallery",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T20:17:51.047Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "These are historical photographs of wind tunnels currently used by NASA.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg?w=1440",
-          "label": "E-7 Stoval Wind Tunnel Test",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/mach620inch-5.jpeg?w=640",
-          "label": "NASA X-43A scramjet research vehicle mounted on a Pegasus booster rocket inside a wind tunnel.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2025/03/grc-2006-c-01466.jpg?w=2048",
-          "label": "This is an aerial view of the 10x10 Supersonic Wind Tunnel test facility",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/windtunnelpic2-5.jpg?w=382",
-          "label": "This historical aerial photograph appears to show the 8x6-Foot Supersonic Wind Tunnel complex at NASA's Glenn Research Center.",
-          "kind": "photo",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law",
-      "title": "Aircraft Motion – Newton’s first law",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T17:17:51.301Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg?w=600",
-          "label": "Aircraft Motion - Newton's first law graphic showing thrust, airspeed and drag.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations",
-      "title": "Aircraft Translations",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T17:17:51.301Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Objects can move within this domain in two ways.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-translations.jpg?w=600",
-          "label": "Aircraft Translations graphic showing two airplanes, one at the initial position and the other at its final position. It also has math equations on the image.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function",
-      "title": "Airplane Parts and Function",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T17:17:51.301Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Airplanes are transportation devices which are designed to move people and cargo from one place to another.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg?w=2048",
-          "label": "Airplane parts and function graphic showing parts of an airplane.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion",
-      "title": "Basic Object Motion",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T17:17:51.301Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Objects move within this domain in two ways.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg?w=701",
-          "label": "Basic Object Motion graphic showing an aircraft in initial position to later position, as well as another later position with translation plus rotation.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance",
-      "title": "Falling Object with Air Resistance",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T17:17:51.301Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg?w=600",
-          "label": "Falling Object with Air Resistance graphic showing a ball Drag and Weight and math formulas.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance",
-      "title": "Free Fall without Air Resistance",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T17:17:51.301Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg?w=600",
-          "label": "Weight equation diagram for the Free fall without air resistance page.",
-          "kind": "illustration",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object",
-      "title": "Motion of Free Falling Object",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-11T17:17:51.301Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg?w=600",
-          "label": "Graphic showing motion of free falling object, a ball and airplane falling at the same rate in a vacuum.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
-    },
     {
       "sourceId": "esa",
       "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
@@ -252,7 +22,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
+      "sourceCheckedAtUtc": "2026-12-12T22:17:51.012Z"
     },
     {
       "sourceId": "esa",
@@ -273,7 +43,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
+      "sourceCheckedAtUtc": "2026-12-12T22:17:51.012Z"
     },
     {
       "sourceId": "esa",
@@ -290,7 +60,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
+      "sourceCheckedAtUtc": "2026-12-12T22:17:51.012Z"
     },
     {
       "sourceId": "esa",
@@ -307,7 +77,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
+      "sourceCheckedAtUtc": "2026-12-12T22:17:51.012Z"
     },
     {
       "sourceId": "esa",
@@ -328,7 +98,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
+      "sourceCheckedAtUtc": "2026-12-12T22:17:51.012Z"
     },
     {
       "sourceId": "esa",
@@ -349,7 +119,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
+      "sourceCheckedAtUtc": "2026-12-12T22:17:51.012Z"
     },
     {
       "sourceId": "esa",
@@ -366,7 +136,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
+      "sourceCheckedAtUtc": "2026-12-12T22:17:51.012Z"
     },
     {
       "sourceId": "esa",
@@ -383,7 +153,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
+      "sourceCheckedAtUtc": "2026-12-12T22:17:51.012Z"
     },
     {
       "sourceId": "esa",
@@ -404,7 +174,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
+      "sourceCheckedAtUtc": "2026-12-12T22:17:51.012Z"
     },
     {
       "sourceId": "esa",
@@ -421,7 +191,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
+      "sourceCheckedAtUtc": "2026-12-12T22:17:51.012Z"
     },
     {
       "sourceId": "esa",
@@ -438,7 +208,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
+      "sourceCheckedAtUtc": "2026-12-12T22:17:51.012Z"
     },
     {
       "sourceId": "esa",
@@ -455,7 +225,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
+      "sourceCheckedAtUtc": "2026-12-12T22:17:51.012Z"
     },
     {
       "sourceId": "esa",
@@ -476,7 +246,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
+      "sourceCheckedAtUtc": "2026-12-12T22:17:51.012Z"
     },
     {
       "sourceId": "esa",
@@ -497,7 +267,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
+      "sourceCheckedAtUtc": "2026-12-12T22:17:51.012Z"
     },
     {
       "sourceId": "esa",
@@ -518,7 +288,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-12T21:18:00.693Z"
+      "sourceCheckedAtUtc": "2026-12-12T22:17:51.012Z"
     }
   ],
   "diagnostics": [
@@ -528,12 +298,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-12T21:18:00.693Z",
+      "lastAttemptAtUtc": "2026-12-12T22:17:51.012Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 69
+      "consecutiveFailures": 70
     },
     {
       "sourceId": "spacex-investor",
@@ -541,12 +311,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-12T21:18:00.693Z",
+      "lastAttemptAtUtc": "2026-12-12T22:17:51.012Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 69
+      "consecutiveFailures": 70
     },
     {
       "sourceId": "spacex-sec",
@@ -554,12 +324,12 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-12T21:18:00.693Z",
+      "lastAttemptAtUtc": "2026-12-12T22:17:51.012Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 69
+      "consecutiveFailures": 70
     },
     {
       "sourceId": "china-rocket",
@@ -567,8 +337,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-12T21:18:00.693Z",
-      "lastSuccessAtUtc": "2026-12-12T21:18:00.693Z",
+      "lastAttemptAtUtc": "2026-12-12T22:17:51.012Z",
+      "lastSuccessAtUtc": "2026-12-12T22:17:51.012Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -580,12 +350,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-12T21:18:00.693Z",
+      "lastAttemptAtUtc": "2026-12-12T22:17:51.012Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 69
+      "consecutiveFailures": 70
     },
     {
       "sourceId": "roscosmos",
@@ -593,12 +363,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-12T21:18:00.693Z",
+      "lastAttemptAtUtc": "2026-12-12T22:17:51.012Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 69
+      "consecutiveFailures": 70
     },
     {
       "sourceId": "expace",
