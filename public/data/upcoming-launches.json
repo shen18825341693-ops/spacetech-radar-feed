@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-12T12:43:48.546Z",
-  "checkedAtUtc": "2026-12-12T12:43:48.546Z",
+  "generatedAtUtc": "2026-12-12T14:43:41.363Z",
+  "checkedAtUtc": "2026-12-12T14:43:41.363Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -536,29 +536,6 @@
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-tracking-layer-c"
     },
     {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "quarter",
-      "status": "tbd",
-      "vehicle": "Electron",
-      "mission": "BlackSky Gen-3 7",
-      "missionType": "Earth Science",
-      "orbit": "LEO",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.260881,
-        "lon": 177.865826
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/electron-blacksky-gen-3-7"
-    },
-    {
       "id": "e61d353c-db55-4a57-8184-0fab187231e6",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -605,6 +582,29 @@
       "url": "https://spacelaunchnow.me/launch/long-march-12a-flight-2"
     },
     {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "quarter",
+      "status": "tbd",
+      "vehicle": "Electron",
+      "mission": "BlackSky Gen-3 7",
+      "missionType": "Earth Science",
+      "orbit": "LEO",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "name": "Unknown Pad",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.260881,
+        "lon": 177.865826
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/electron-blacksky-gen-3-7"
+    },
+    {
       "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -628,29 +628,6 @@
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-transport-layer-d"
     },
     {
-      "id": "71489c66-8ecd-4610-9847-3620a543fd75",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "year",
-      "status": "tbd",
-      "vehicle": "Electron",
-      "mission": "Leidos-5",
-      "missionType": null,
-      "orbit": null,
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-        "location": "Wallops Flight Facility, Virginia, USA",
-        "countryCode": "US",
-        "lat": 37.833262,
-        "lon": -75.488235
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/haste-leidos-5"
-    },
-    {
       "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -672,6 +649,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/gravity-2-demo-flight"
+    },
+    {
+      "id": "71489c66-8ecd-4610-9847-3620a543fd75",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "year",
+      "status": "tbd",
+      "vehicle": "Electron",
+      "mission": "Leidos-5",
+      "missionType": null,
+      "orbit": null,
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+        "location": "Wallops Flight Facility, Virginia, USA",
+        "countryCode": "US",
+        "lat": 37.833262,
+        "lon": -75.488235
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/haste-leidos-5"
     },
     {
       "id": "4c78e865-8f03-4f47-a081-b507da270d19",
@@ -904,27 +904,27 @@
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-2-transport-layer-f"
     },
     {
-      "id": "de3d5d91-f115-4a86-b923-203a91a08735",
+      "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
       "netUtc": "2027-01-31T00:00:00.000Z",
       "windowStartUtc": "2027-01-31T00:00:00.000Z",
       "windowEndUtc": "2027-01-31T00:00:00.000Z",
       "precision": "month",
       "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "Axiom Space Mission 5",
-      "missionType": "Tourism",
-      "orbit": "LEO",
-      "provider": "SpaceX",
+      "vehicle": "New Glenn",
+      "mission": "Blue Ring-1",
+      "missionType": "Space Situational Awareness",
+      "orbit": "GTO",
+      "provider": "Blue Origin",
       "track": "commercial",
       "pad": {
-        "name": "Space Launch Complex 40",
+        "name": "Launch Complex 36A",
         "location": "Cape Canaveral SFS, FL, USA",
         "countryCode": "US",
-        "lat": 28.56194122,
-        "lon": -80.57735736
+        "lat": 28.4705556,
+        "lon": -80.542194
       },
       "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-axiom-space-mission-5"
+      "url": "https://spacelaunchnow.me/launch/new-glenn-blue-ring-1"
     }
   ]
 }
