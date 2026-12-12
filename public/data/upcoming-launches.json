@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-12T16:43:48.523Z",
-  "checkedAtUtc": "2026-12-12T16:43:48.523Z",
+  "generatedAtUtc": "2026-12-12T18:44:16.695Z",
+  "checkedAtUtc": "2026-12-12T18:44:16.695Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -697,29 +697,6 @@
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-31"
     },
     {
-      "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "quarter",
-      "status": "tbd",
-      "vehicle": "Themis Demonstrator",
-      "mission": "T1H-1",
-      "missionType": "Test Flight",
-      "orbit": "Sub",
-      "provider": "European Space Agency",
-      "track": "national",
-      "pad": {
-        "name": "Launch Complex 3B",
-        "location": "Esrange Space Center",
-        "countryCode": "SE",
-        "lat": 67.877368,
-        "lon": 21.165001
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/themis-demonstrator-t1h-1"
-    },
-    {
       "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -925,6 +902,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/new-glenn-blue-ring-1"
+    },
+    {
+      "id": "de3d5d91-f115-4a86-b923-203a91a08735",
+      "netUtc": "2027-01-31T00:00:00.000Z",
+      "windowStartUtc": "2027-01-31T00:00:00.000Z",
+      "windowEndUtc": "2027-01-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "Axiom Space Mission 5",
+      "missionType": "Tourism",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 40",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "countryCode": "US",
+        "lat": 28.56194122,
+        "lon": -80.57735736
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-axiom-space-mission-5"
     }
   ]
 }
