@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": false,
-  "updatedAtUtc": "2026-12-12T04:43:56.268Z",
+  "updatedAtUtc": "2026-12-12T06:43:44.288Z",
   "launches": [
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -97,6 +97,20 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.spacex.com/launches/ussf491",
+      "url": "https://www.spacex.com/launches/ussf491",
+      "title": "USSF-491 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-16",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-12T05:17:52.682Z"
+    },
     {
       "id": "https://www.spacex.com/launches/ussf321",
       "url": "https://www.spacex.com/launches/ussf321",
@@ -559,18 +573,6 @@
       "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity",
       "title": "Hot-Wire Velocity Probe",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/internal-force-balan",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/internal-force-balan",
-      "title": "Internal Force Balance",
       "sourceId": "nasa",
       "track": "national",
       "entityIds": [
