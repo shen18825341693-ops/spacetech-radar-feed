@@ -1,8 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-13T17:17:50.447Z",
-  "newsCheckedAtUtc": "2026-12-13T17:17:50.447Z",
+  "generatedAtUtc": "2026-12-13T18:17:52.408Z",
+  "newsCheckedAtUtc": "2026-12-13T18:17:52.408Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "publishedDate": "2026-12-13",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-13T18:17:52.408Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery",
@@ -47,7 +68,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "nasa",
@@ -71,7 +92,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "nasa",
@@ -99,35 +120,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function",
-      "title": "Airplane Parts and Function",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-12T23:17:50.762Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Airplanes are transportation devices which are designed to move people and cargo from one place to another.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg?w=2048",
-          "label": "Airplane parts and function graphic showing parts of an airplane.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "nasa",
@@ -155,7 +148,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "nasa",
@@ -183,7 +176,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "nasa",
@@ -207,7 +200,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "nasa",
@@ -231,7 +224,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "esa",
@@ -252,7 +245,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "esa",
@@ -273,7 +266,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "esa",
@@ -290,7 +283,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "esa",
@@ -307,7 +300,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "esa",
@@ -328,7 +321,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "esa",
@@ -349,7 +342,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "esa",
@@ -366,7 +359,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "esa",
@@ -383,7 +376,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "esa",
@@ -404,7 +397,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "esa",
@@ -421,7 +414,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "esa",
@@ -438,7 +431,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "esa",
@@ -455,7 +448,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "esa",
@@ -476,7 +469,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "esa",
@@ -497,7 +490,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     },
     {
       "sourceId": "esa",
@@ -518,7 +511,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-13T17:17:50.447Z"
+      "sourceCheckedAtUtc": "2026-12-13T18:17:52.408Z"
     }
   ],
   "diagnostics": [
@@ -528,25 +521,25 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-13T17:17:50.447Z",
+      "lastAttemptAtUtc": "2026-12-13T18:17:52.408Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 91
+      "consecutiveFailures": 92
     },
     {
       "sourceId": "spacex-investor",
       "url": "https://www.sec.gov/edgar/search/",
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
-      "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-13T17:17:50.447Z",
+      "reason": "HTTP 403",
+      "lastAttemptAtUtc": "2026-12-13T18:17:52.408Z",
       "lastSuccessAtUtc": null,
-      "errorType": "parse",
+      "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 91
+      "consecutiveFailures": 92
     },
     {
       "sourceId": "spacex-sec",
@@ -554,12 +547,12 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-13T17:17:50.447Z",
+      "lastAttemptAtUtc": "2026-12-13T18:17:52.408Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 91
+      "consecutiveFailures": 92
     },
     {
       "sourceId": "china-rocket",
@@ -567,8 +560,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-13T17:17:50.447Z",
-      "lastSuccessAtUtc": "2026-12-13T17:17:50.447Z",
+      "lastAttemptAtUtc": "2026-12-13T18:17:52.408Z",
+      "lastSuccessAtUtc": "2026-12-13T18:17:52.408Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -580,12 +573,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-13T17:17:50.447Z",
+      "lastAttemptAtUtc": "2026-12-13T18:17:52.408Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 91
+      "consecutiveFailures": 92
     },
     {
       "sourceId": "roscosmos",
@@ -593,12 +586,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-13T17:17:50.447Z",
+      "lastAttemptAtUtc": "2026-12-13T18:17:52.408Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 91
+      "consecutiveFailures": 92
     },
     {
       "sourceId": "expace",
