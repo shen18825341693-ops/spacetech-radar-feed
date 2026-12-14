@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-14T18:43:50.328Z",
-  "checkedAtUtc": "2026-12-14T18:43:50.328Z",
+  "generatedAtUtc": "2026-12-14T20:45:58.619Z",
+  "checkedAtUtc": "2026-12-14T20:45:58.619Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-      "netUtc": "2026-12-15T17:30:00.000Z",
-      "windowStartUtc": "2026-12-15T17:30:00.000Z",
-      "windowEndUtc": "2026-12-15T23:15:00.000Z",
-      "precision": "hour",
-      "status": "go",
-      "vehicle": "Electron",
-      "mission": "Blizzard",
-      "missionType": "Government/Top Secret",
-      "orbit": "Sub",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-        "location": "Wallops Flight Facility, Virginia, USA",
-        "countryCode": "US",
-        "lat": 37.833262,
-        "lon": -75.488235
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/haste-blizzard"
-    },
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
       "netUtc": "2026-12-16T03:15:00.000Z",
@@ -51,6 +28,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/kinetica-1-unknown-payload"
+    },
+    {
+      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+      "netUtc": "2026-12-16T17:30:00.000Z",
+      "windowStartUtc": "2026-12-16T17:30:00.000Z",
+      "windowEndUtc": "2026-12-16T23:15:00.000Z",
+      "precision": "hour",
+      "status": "go",
+      "vehicle": "Electron",
+      "mission": "Blizzard",
+      "missionType": "Government/Top Secret",
+      "orbit": "Sub",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+        "location": "Wallops Flight Facility, Virginia, USA",
+        "countryCode": "US",
+        "lat": 37.833262,
+        "lon": -75.488235
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/haste-blizzard"
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -168,6 +168,29 @@
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
     },
     {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "netUtc": "2026-12-20T21:00:00.000Z",
+      "windowStartUtc": "2026-12-20T21:00:00.000Z",
+      "windowEndUtc": "2026-12-20T22:15:00.000Z",
+      "precision": "minute",
+      "status": "tbc",
+      "vehicle": "Starship V3",
+      "mission": "Starlink Group 31-3 (Starship Flight 16)",
+      "missionType": "Communications",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Orbital Launch Pad 2",
+        "location": "SpaceX Starbase, TX, USA",
+        "countryCode": "US",
+        "lat": 25.99677,
+        "lon": -97.15799
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/starship-starlink-group-31-3-starship-flight-16"
+    },
+    {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
       "netUtc": "2026-12-20T23:00:00.000Z",
       "windowStartUtc": "2026-12-20T23:00:00.000Z",
@@ -235,29 +258,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/vega-c-iride-1"
-    },
-    {
-      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Starship V3",
-      "mission": "Starlink Group 31-3 (Starship Flight 16)",
-      "missionType": "Communications",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Orbital Launch Pad 2",
-        "location": "SpaceX Starbase, TX, USA",
-        "countryCode": "US",
-        "lat": 25.99677,
-        "lon": -97.15799
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/starship-starlink-group-31-3-starship-flight-16"
     },
     {
       "id": "c5783e2b-d458-4b99-9936-4043c236190b",
