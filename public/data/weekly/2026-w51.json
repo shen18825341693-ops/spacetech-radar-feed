@@ -3,8 +3,26 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-14T12:43:50.294Z",
+  "updatedAtUtc": "2026-12-14T14:43:44.833Z",
   "launches": [
+    {
+      "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+      "utc": "2026-12-14T12:34:00.000Z",
+      "outcome": "success",
+      "vehicle": "Electron",
+      "mission": "Insight In Shining Armor (BlackSky Gen-3 6)",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "id": 65,
+        "name": "Rocket Lab Launch Complex 1A",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.262833,
+        "lon": 177.864469
+      },
+      "url": "https://spacelaunchnow.me/launch/electron-insight-in-shining-armor-blacksky-gen-3-6"
+    },
     {
       "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
       "utc": "2026-12-14T07:25:00.000Z",
@@ -43,6 +61,30 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-14",
+      "firstSeenAtUtc": "2026-12-14T14:17:54.929Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent",
+      "title": "Dimorphos asteroid casts shade on its Didymos parent",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-14",
+      "firstSeenAtUtc": "2026-12-14T14:17:54.929Z"
+    },
     {
       "id": "https://global.jaxa.jp/press/2026/12/20261214-1_e.html",
       "url": "https://global.jaxa.jp/press/2026/12/20261214-1_e.html",

@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-14T12:43:46.236Z",
-  "checkedAtUtc": "2026-12-14T12:43:46.236Z",
+  "generatedAtUtc": "2026-12-14T14:43:42.243Z",
+  "checkedAtUtc": "2026-12-14T14:43:42.243Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -491,6 +491,24 @@
         "lon": 110.936481
       },
       "url": "https://spacelaunchnow.me/launch/long-march-12-satnet-leo-group-31"
+    },
+    {
+      "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+      "utc": "2026-12-14T12:34:00.000Z",
+      "outcome": "success",
+      "vehicle": "Electron",
+      "mission": "Insight In Shining Armor (BlackSky Gen-3 6)",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "id": 65,
+        "name": "Rocket Lab Launch Complex 1A",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.262833,
+        "lon": 177.864469
+      },
+      "url": "https://spacelaunchnow.me/launch/electron-insight-in-shining-armor-blacksky-gen-3-6"
     }
   ]
 }
