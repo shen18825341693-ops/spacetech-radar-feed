@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-13T22:43:45.809Z",
-  "checkedAtUtc": "2026-12-13T22:43:45.809Z",
+  "generatedAtUtc": "2026-12-14T00:43:49.281Z",
+  "checkedAtUtc": "2026-12-14T00:43:49.281Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "0f867f0c-5422-4d44-93b8-d7faaae7019b",
-      "utc": "2026-11-13T22:47:36.000Z",
-      "outcome": "success",
-      "vehicle": "Starship V3",
-      "mission": "Starlink Group 31-2 (Starship Flight 15)",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "id": 235,
-        "name": "Orbital Launch Pad 2",
-        "location": "SpaceX Starbase, TX, USA",
-        "countryCode": "US",
-        "lat": 25.99677,
-        "lon": -97.15799
-      },
-      "url": "https://spacelaunchnow.me/launch/starship-starlink-group-31-2-starship-flight-15"
-    },
     {
       "id": "bff2fc91-eddd-4dfc-af26-ac0674cfab4d",
       "utc": "2026-11-14T01:16:00.000Z",
