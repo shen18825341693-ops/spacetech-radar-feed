@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-14T14:43:44.833Z",
+  "updatedAtUtc": "2026-12-14T16:43:50.464Z",
   "launches": [
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -61,6 +61,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge",
+      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge",
+      "title": "NASA Data to Discovery Challenge",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-14",
+      "firstSeenAtUtc": "2026-12-14T15:17:51.486Z"
+    },
     {
       "id": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
       "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
