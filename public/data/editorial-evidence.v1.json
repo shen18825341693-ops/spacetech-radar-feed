@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-14T19:17:55.184Z",
-  "newsCheckedAtUtc": "2026-12-14T19:17:55.184Z",
+  "generatedAtUtc": "2026-12-14T20:17:51.112Z",
+  "newsCheckedAtUtc": "2026-12-14T20:17:51.112Z",
   "cards": [
     {
       "sourceId": "nasa",
@@ -25,7 +25,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "esa",
@@ -42,7 +42,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "esa",
@@ -59,7 +59,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "nasa",
@@ -76,7 +76,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "nasa",
@@ -97,7 +97,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "nasa",
@@ -143,7 +143,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "nasa",
@@ -171,31 +171,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance",
-      "title": "Free Fall without Air Resistance",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-12T23:17:50.762Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg?w=600",
-          "label": "Weight equation diagram for the Free fall without air resistance page.",
-          "kind": "illustration",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "nasa",
@@ -219,7 +195,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "esa",
@@ -240,7 +216,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "esa",
@@ -261,7 +237,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "esa",
@@ -278,7 +254,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "esa",
@@ -295,7 +271,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "esa",
@@ -316,7 +292,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "esa",
@@ -337,7 +313,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "esa",
@@ -354,7 +330,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "esa",
@@ -371,7 +347,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "esa",
@@ -392,7 +368,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "esa",
@@ -409,7 +385,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "esa",
@@ -426,7 +402,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "esa",
@@ -443,7 +419,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     },
     {
       "sourceId": "esa",
@@ -464,7 +440,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T19:17:55.184Z"
+      "sourceCheckedAtUtc": "2026-12-14T20:17:51.112Z"
     }
   ],
   "diagnostics": [
@@ -474,25 +450,25 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-14T19:17:55.184Z",
+      "lastAttemptAtUtc": "2026-12-14T20:17:51.112Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 119
+      "consecutiveFailures": 120
     },
     {
       "sourceId": "spacex-investor",
       "url": "https://www.sec.gov/edgar/search/",
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
-      "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-14T19:17:55.184Z",
+      "reason": "HTTP 403",
+      "lastAttemptAtUtc": "2026-12-14T20:17:51.112Z",
       "lastSuccessAtUtc": null,
-      "errorType": "parse",
+      "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 119
+      "consecutiveFailures": 120
     },
     {
       "sourceId": "spacex-sec",
@@ -500,8 +476,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-14T19:17:55.184Z",
-      "lastSuccessAtUtc": "2026-12-14T19:17:55.184Z",
+      "lastAttemptAtUtc": "2026-12-14T20:17:51.112Z",
+      "lastSuccessAtUtc": "2026-12-14T20:17:51.112Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -513,8 +489,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-14T19:17:55.184Z",
-      "lastSuccessAtUtc": "2026-12-14T19:17:55.184Z",
+      "lastAttemptAtUtc": "2026-12-14T20:17:51.112Z",
+      "lastSuccessAtUtc": "2026-12-14T20:17:51.112Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -526,12 +502,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-14T19:17:55.184Z",
+      "lastAttemptAtUtc": "2026-12-14T20:17:51.112Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 119
+      "consecutiveFailures": 120
     },
     {
       "sourceId": "roscosmos",
@@ -539,12 +515,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-14T19:17:55.184Z",
+      "lastAttemptAtUtc": "2026-12-14T20:17:51.112Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 119
+      "consecutiveFailures": 120
     },
     {
       "sourceId": "expace",
