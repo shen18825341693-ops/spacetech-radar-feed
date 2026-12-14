@@ -52,6 +52,8 @@ jobs:
           node --test scripts/news/*.test.mjs
       - name: Collect official headlines
         id: collect
+        env:
+          SEC_EDGAR_CONTACT: ${{ secrets.SEC_EDGAR_CONTACT }}
         continue-on-error: true
         run: node scripts/sync-news.mjs
       - name: Publish validated data

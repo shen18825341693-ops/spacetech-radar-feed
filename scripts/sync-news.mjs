@@ -18,6 +18,10 @@ if (previous && (previous.schemaVersion !== 1 || !Array.isArray(previous.items))
   throw Error("Refusing to overwrite an invalid existing dataset");
 const now = new Date().toISOString();
 const agent = "SpaceTechRadar/1.0 (+https://github.com/shen18825341693-ops/spacetech-radar)";
+const secContact = process.env.SEC_EDGAR_CONTACT?.trim();
+const secAgent = secContact && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(secContact)
+  ? `SpaceTech Radar ${secContact}`
+  : null;
 const robots = new Map();
 async function request(url, headers = {}, maxBytes = 3000000, redirect = "follow") {
   for (let attempt = 0; attempt < 2; attempt++) {
@@ -46,14 +50,14 @@ async function request(url, headers = {}, maxBytes = 3000000, redirect = "follow
     }
   }
 }
-async function allowed(url) {
+async function allowed(url, requestAgent = agent) {
   const origin = new URL(url).origin;
   if (!robots.has(origin))
     robots.set(
       origin,
       (async () => {
         try {
-          return (await request(origin + "/robots.txt")).text;
+          return (await request(origin + "/robots.txt", { "User-Agent": requestAgent })).text;
         } catch (e) {
           if (/HTTP 404/.test(e.message)) return "";
           throw Error("robots.txt unavailable: " + e.message);
@@ -68,7 +72,7 @@ async function allowed(url) {
         "-c",
         'import json,sys,urllib.robotparser;p=json.load(sys.stdin);r=urllib.robotparser.RobotFileParser();r.parse(p["text"].splitlines());print(json.dumps(r.can_fetch(p["agent"],p["url"])))',
       ],
-      { input: JSON.stringify({ text, agent, url }), encoding: "utf8" },
+      { input: JSON.stringify({ text, agent: requestAgent, url }), encoding: "utf8" },
     ),
   );
 }
@@ -120,8 +124,10 @@ async function check(source) {
       lastAttemptAtUtc: old?.lastAttemptAtUtc ?? null,
     };
   try {
-    if (!(await allowed(source.url))) throw Error("robots.txt disallows this path");
-    const headers = {};
+    const requestAgent = source.id === "spacex-sec" ? secAgent : agent;
+    if (!requestAgent) throw Error("SEC_EDGAR_CONTACT must be a monitored email address");
+    if (!(await allowed(source.url, requestAgent))) throw Error("robots.txt disallows this path");
+    const headers = { "User-Agent": requestAgent };
     const canReuse = old?.status === "ok" && old.adapterRevision === adapterRevision &&
       (!evidenceSources.has(source.id) || priorCards.some(card => card?.sourceId === source.id));
     if (canReuse && old?.etag) headers["If-None-Match"] = old.etag;
