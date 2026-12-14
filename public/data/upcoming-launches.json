@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-14T10:43:46.140Z",
-  "checkedAtUtc": "2026-12-14T10:43:46.140Z",
+  "generatedAtUtc": "2026-12-14T12:43:48.612Z",
+  "checkedAtUtc": "2026-12-14T12:43:48.612Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-      "netUtc": "2026-12-14T07:25:00.000Z",
-      "windowStartUtc": "2026-12-14T07:18:00.000Z",
-      "windowEndUtc": "2026-12-14T07:48:00.000Z",
-      "precision": "minute",
-      "status": "in-flight",
-      "vehicle": "Long March 12",
-      "mission": "SatNet LEO Group TBD?",
-      "missionType": "Communications",
-      "orbit": "LEO",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "track": "national",
-      "pad": {
-        "name": "Commercial LC-2",
-        "location": "Wenchang Space Launch Site, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 19.59755,
-        "lon": 110.936481
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/long-march-12-satnet-leo-group-tbd"
-    },
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
       "netUtc": "2026-12-14T12:15:00.000Z",
@@ -925,6 +902,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-axiom-space-mission-5"
+    },
+    {
+      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+      "netUtc": "2027-01-31T00:00:00.000Z",
+      "windowStartUtc": "2027-01-31T00:00:00.000Z",
+      "windowEndUtc": "2027-01-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "Falcon Heavy",
+      "mission": "Griffin Mission One",
+      "missionType": "Lunar Exploration",
+      "orbit": "LO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Launch Complex 39A",
+        "location": "Kennedy Space Center, FL, USA",
+        "countryCode": "US",
+        "lat": 28.60822681,
+        "lon": -80.60428186
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-heavy-griffin-mission-one"
     }
   ]
 }
