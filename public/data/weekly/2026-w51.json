@@ -3,7 +3,26 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-14T02:43:50.066Z",
-  "launches": [],
+  "updatedAtUtc": "2026-12-14T04:43:52.873Z",
+  "launches": [
+    {
+      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+      "utc": "2026-12-14T02:10:58.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "USSF-321",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-321"
+    }
+  ],
   "news": []
 }

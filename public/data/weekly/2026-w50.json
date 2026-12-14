@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": true,
-  "updatedAtUtc": "2026-12-14T02:43:50.066Z",
+  "updatedAtUtc": "2026-12-14T04:43:52.873Z",
   "launches": [
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -120,7 +120,7 @@
       ],
       "publishedDate": "2026-12-13",
       "dateKind": "mission",
-      "missionPhase": "planned",
+      "missionPhase": "listed",
       "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
     },
     {
