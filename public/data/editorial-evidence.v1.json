@@ -1,8 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-14T22:17:50.017Z",
-  "newsCheckedAtUtc": "2026-12-14T22:17:50.017Z",
+  "generatedAtUtc": "2026-12-14T22:35:26.831Z",
+  "newsCheckedAtUtc": "2026-12-14T22:35:26.831Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch",
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "publishedDate": "2026-12-14",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-14T22:35:26.831Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge",
@@ -25,7 +46,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "esa",
@@ -42,7 +63,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "esa",
@@ -59,7 +80,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "nasa",
@@ -76,7 +97,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "nasa",
@@ -97,7 +118,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "nasa",
@@ -143,7 +164,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "nasa",
@@ -171,31 +192,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object",
-      "title": "Motion of Free Falling Object",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-12T23:17:50.762Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg?w=600",
-          "label": "Graphic showing motion of free falling object, a ball and airplane falling at the same rate in a vacuum.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "esa",
@@ -216,7 +213,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "esa",
@@ -237,7 +234,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "esa",
@@ -254,7 +251,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "esa",
@@ -271,7 +268,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "esa",
@@ -292,7 +289,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "esa",
@@ -313,7 +310,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "esa",
@@ -330,7 +327,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "esa",
@@ -347,7 +344,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "esa",
@@ -368,7 +365,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "esa",
@@ -385,7 +382,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "esa",
@@ -402,7 +399,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "esa",
@@ -419,7 +416,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     },
     {
       "sourceId": "esa",
@@ -440,7 +437,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-14T22:17:50.017Z"
+      "sourceCheckedAtUtc": "2026-12-14T22:35:26.831Z"
     }
   ],
   "diagnostics": [
@@ -450,12 +447,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-14T22:17:50.017Z",
+      "lastAttemptAtUtc": "2026-12-14T22:35:26.831Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 122
+      "consecutiveFailures": 123
     },
     {
       "sourceId": "spacex-investor",
@@ -463,12 +460,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-14T22:17:50.017Z",
+      "lastAttemptAtUtc": "2026-12-14T22:35:26.831Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 122
+      "consecutiveFailures": 123
     },
     {
       "sourceId": "spacex-sec",
@@ -476,8 +473,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-14T22:17:50.017Z",
-      "lastSuccessAtUtc": "2026-12-14T22:17:50.017Z",
+      "lastAttemptAtUtc": "2026-12-14T22:35:26.831Z",
+      "lastSuccessAtUtc": "2026-12-14T22:35:26.831Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -489,8 +486,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-14T22:17:50.017Z",
-      "lastSuccessAtUtc": "2026-12-14T22:17:50.017Z",
+      "lastAttemptAtUtc": "2026-12-14T22:35:26.831Z",
+      "lastSuccessAtUtc": "2026-12-14T22:35:26.831Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -502,12 +499,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-14T22:17:50.017Z",
+      "lastAttemptAtUtc": "2026-12-14T22:35:26.831Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 122
+      "consecutiveFailures": 123
     },
     {
       "sourceId": "roscosmos",
@@ -515,12 +512,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-14T22:17:50.017Z",
+      "lastAttemptAtUtc": "2026-12-14T22:35:26.831Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 122
+      "consecutiveFailures": 123
     },
     {
       "sourceId": "expace",
