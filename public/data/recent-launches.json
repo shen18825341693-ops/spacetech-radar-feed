@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-14T00:43:49.281Z",
-  "checkedAtUtc": "2026-12-14T00:43:49.281Z",
+  "generatedAtUtc": "2026-12-14T02:43:47.463Z",
+  "checkedAtUtc": "2026-12-14T02:43:47.463Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "bff2fc91-eddd-4dfc-af26-ac0674cfab4d",
-      "utc": "2026-11-14T01:16:00.000Z",
-      "outcome": "success",
-      "vehicle": "Soyuz 2.1b Fregat-M",
-      "mission": "MKA Kinosputnik, KOEN and others",
-      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-      "track": "national",
-      "pad": {
-        "id": 83,
-        "name": "Cosmodrome Site 1S",
-        "location": "Vostochny Cosmodrome, Siberia, Russian Federation",
-        "countryCode": "RU",
-        "lat": 51.884395,
-        "lon": 128.333932
-      },
-      "url": "https://spacelaunchnow.me/launch/soyuz-21bfregat-m-mka-kinosputnik-koen-and-others"
-    },
     {
       "id": "db3500ac-965b-4ad8-b417-cb8d8d005586",
       "utc": "2026-11-14T05:30:00.000Z",
