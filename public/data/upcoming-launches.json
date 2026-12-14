@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-14T04:43:51.516Z",
-  "checkedAtUtc": "2026-12-14T04:43:51.516Z",
+  "generatedAtUtc": "2026-12-14T06:43:46.588Z",
+  "checkedAtUtc": "2026-12-14T06:43:46.588Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -26,7 +26,7 @@
         "lat": 19.59755,
         "lon": 110.936481
       },
-      "webcastLive": false,
+      "webcastLive": true,
       "url": "https://spacelaunchnow.me/launch/long-march-12-satnet-leo-group-tbd"
     },
     {

@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-14T04:43:52.873Z",
+  "updatedAtUtc": "2026-12-14T06:43:48.712Z",
   "launches": [
     {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
@@ -24,5 +24,18 @@
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-321"
     }
   ],
-  "news": []
+  "news": [
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters",
+      "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters",
+      "title": "Record Heat in California’s Coastal Waters",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-14",
+      "firstSeenAtUtc": "2026-12-14T06:17:51.369Z"
+    }
+  ]
 }

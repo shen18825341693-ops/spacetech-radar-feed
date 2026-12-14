@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-14T04:43:50.590Z",
-  "checkedAtUtc": "2026-12-14T04:43:50.590Z",
+  "generatedAtUtc": "2026-12-14T06:43:45.247Z",
+  "checkedAtUtc": "2026-12-14T06:43:45.247Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "db3500ac-965b-4ad8-b417-cb8d8d005586",
-      "utc": "2026-11-14T05:30:00.000Z",
-      "outcome": "success",
-      "vehicle": "Electron",
-      "mission": "The Mountain God Rises (iQPS Launch 10)",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "id": 65,
-        "name": "Rocket Lab Launch Complex 1A",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.262833,
-        "lon": 177.864469
-      },
-      "url": "https://spacelaunchnow.me/launch/electron-the-mountain-god-rises-iqps-launch-10"
-    },
     {
       "id": "ef9850ad-1096-425b-9d27-f7bbd186e61a",
       "utc": "2026-11-15T17:40:30.000Z",
