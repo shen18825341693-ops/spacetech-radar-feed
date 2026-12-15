@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-15T18:43:48.735Z",
+  "updatedAtUtc": "2026-12-15T20:43:51.363Z",
   "launches": [
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -61,6 +61,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-15",
+      "firstSeenAtUtc": "2026-12-15T19:17:52.622Z"
+    },
     {
       "id": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
       "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
