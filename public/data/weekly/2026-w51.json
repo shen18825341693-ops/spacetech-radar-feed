@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-15T12:43:47.151Z",
+  "updatedAtUtc": "2026-12-15T14:43:53.436Z",
   "launches": [
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -61,6 +61,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-15",
+      "firstSeenAtUtc": "2026-12-15T14:17:51.917Z"
+    },
     {
       "id": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
       "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
