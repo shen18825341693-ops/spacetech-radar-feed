@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-15T14:43:53.436Z",
+  "updatedAtUtc": "2026-12-15T16:43:52.291Z",
   "launches": [
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -61,6 +61,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
+      "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-15",
+      "firstSeenAtUtc": "2026-12-15T16:17:51.296Z"
+    },
     {
       "id": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
       "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
