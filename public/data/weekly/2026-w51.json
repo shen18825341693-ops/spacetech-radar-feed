@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-15T04:43:50.953Z",
+  "updatedAtUtc": "2026-12-15T06:43:43.787Z",
   "launches": [
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -61,6 +61,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
+      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
+      "title": "Many Shades of Lake Magadi",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-15",
+      "firstSeenAtUtc": "2026-12-15T06:17:53.493Z"
+    },
     {
       "id": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch",
       "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch",
