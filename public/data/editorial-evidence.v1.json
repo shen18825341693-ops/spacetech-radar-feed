@@ -1,8 +1,44 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-15T05:17:58.149Z",
-  "newsCheckedAtUtc": "2026-12-15T05:17:58.149Z",
+  "generatedAtUtc": "2026-12-15T06:17:53.493Z",
+  "newsCheckedAtUtc": "2026-12-15T06:17:53.493Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
+      "title": "Many Shades of Lake Magadi",
+      "publishedDate": "2026-12-15",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-15T06:17:53.493Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119.jpg?w=768&h=1500&fit=clip",
+          "label": "Much of the water in a V-shaped lake appears bright red. Linear structures divide the northern parts of the lake into segments that appear dark blue, pink, or bright green.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli2_20261213.jpg?w=768&h=1500&fit=clip",
+          "label": "Portions of the lakebed of a V-shaped lake appear light pink to white, while segments along the edges are shades of green.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119.jpg?w=768&h=1500&fit=clip",
+          "label": "Much of the water in a V-shaped lake appears bright red. Linear structures divide the northern parts of the lake into segments that appear dark blue, pink, or bright green.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch",
@@ -22,7 +58,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "nasa",
@@ -46,7 +82,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "esa",
@@ -63,7 +99,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "esa",
@@ -80,7 +116,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "nasa",
@@ -97,7 +133,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "nasa",
@@ -118,81 +154,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery",
-      "title": "Historical Wind Tunnel Gallery",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-12T23:17:50.762Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "These are historical photographs of wind tunnels currently used by NASA.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg?w=1440",
-          "label": "E-7 Stoval Wind Tunnel Test",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/mach620inch-5.jpeg?w=640",
-          "label": "NASA X-43A scramjet research vehicle mounted on a Pegasus booster rocket inside a wind tunnel.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2025/03/grc-2006-c-01466.jpg?w=2048",
-          "label": "This is an aerial view of the 10x10 Supersonic Wind Tunnel test facility",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/windtunnelpic2-5.jpg?w=382",
-          "label": "This historical aerial photograph appears to show the 8x6-Foot Supersonic Wind Tunnel complex at NASA's Glenn Research Center.",
-          "kind": "photo",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion",
-      "title": "Basic Object Motion",
-      "publishedDate": "2026-12-11",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-12T23:17:50.762Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Objects move within this domain in two ways.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg?w=701",
-          "label": "Basic Object Motion graphic showing an aircraft in initial position to later position, as well as another later position with translation plus rotation.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "esa",
@@ -213,7 +175,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "esa",
@@ -234,7 +196,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "esa",
@@ -251,7 +213,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "esa",
@@ -268,7 +230,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "esa",
@@ -289,7 +251,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "esa",
@@ -310,7 +272,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "esa",
@@ -327,7 +289,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "esa",
@@ -344,7 +306,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "esa",
@@ -365,7 +327,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "esa",
@@ -382,7 +344,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "esa",
@@ -399,7 +361,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "esa",
@@ -416,7 +378,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     },
     {
       "sourceId": "esa",
@@ -437,7 +399,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-15T05:17:58.149Z"
+      "sourceCheckedAtUtc": "2026-12-15T06:17:53.493Z"
     }
   ],
   "diagnostics": [
@@ -447,12 +409,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-15T05:17:58.149Z",
+      "lastAttemptAtUtc": "2026-12-15T06:17:53.493Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 130
+      "consecutiveFailures": 131
     },
     {
       "sourceId": "spacex-investor",
@@ -460,12 +422,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-15T05:17:58.149Z",
+      "lastAttemptAtUtc": "2026-12-15T06:17:53.493Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 130
+      "consecutiveFailures": 131
     },
     {
       "sourceId": "spacex-sec",
@@ -473,8 +435,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-15T05:17:58.149Z",
-      "lastSuccessAtUtc": "2026-12-15T05:17:58.149Z",
+      "lastAttemptAtUtc": "2026-12-15T06:17:53.493Z",
+      "lastSuccessAtUtc": "2026-12-15T06:17:53.493Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -486,8 +448,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-15T05:17:58.149Z",
-      "lastSuccessAtUtc": "2026-12-15T05:17:58.149Z",
+      "lastAttemptAtUtc": "2026-12-15T06:17:53.493Z",
+      "lastSuccessAtUtc": "2026-12-15T06:17:53.493Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -499,12 +461,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-15T05:17:58.149Z",
+      "lastAttemptAtUtc": "2026-12-15T06:17:53.493Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 130
+      "consecutiveFailures": 131
     },
     {
       "sourceId": "roscosmos",
@@ -512,12 +474,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-15T05:17:58.149Z",
+      "lastAttemptAtUtc": "2026-12-15T06:17:53.493Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 130
+      "consecutiveFailures": 131
     },
     {
       "sourceId": "expace",
