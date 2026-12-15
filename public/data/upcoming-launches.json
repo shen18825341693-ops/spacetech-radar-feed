@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-15T16:43:49.048Z",
-  "checkedAtUtc": "2026-12-15T16:43:49.048Z",
+  "generatedAtUtc": "2026-12-15T18:43:46.966Z",
+  "checkedAtUtc": "2026-12-15T18:43:46.966Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -819,7 +819,7 @@
       "precision": "month",
       "status": "tbd",
       "vehicle": "New Glenn",
-      "mission": "Blue Ring-1",
+      "mission": "Raven-1",
       "missionType": "Space Situational Awareness",
       "orbit": "GTO",
       "provider": "Blue Origin",
@@ -832,7 +832,7 @@
         "lon": -80.542194
       },
       "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/new-glenn-blue-ring-1"
+      "url": "https://spacelaunchnow.me/launch/new-glenn-raven-1"
     },
     {
       "id": "de3d5d91-f115-4a86-b923-203a91a08735",

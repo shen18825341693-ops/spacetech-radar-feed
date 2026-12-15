@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-15T16:43:47.928Z",
-  "checkedAtUtc": "2026-12-15T16:43:47.928Z",
+  "generatedAtUtc": "2026-12-15T18:43:45.496Z",
+  "checkedAtUtc": "2026-12-15T18:43:45.496Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "ef9850ad-1096-425b-9d27-f7bbd186e61a",
-      "utc": "2026-11-15T17:40:30.000Z",
-      "outcome": "failure",
-      "vehicle": "Vulcan VC6L",
-      "mission": "Amazon Leo (LV-01)",
-      "provider": "United Launch Alliance",
-      "track": "commercial",
-      "pad": {
-        "id": 29,
-        "name": "Space Launch Complex 41",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "countryCode": "US",
-        "lat": 28.58341025,
-        "lon": -80.58303644
-      },
-      "url": "https://spacelaunchnow.me/launch/vulcan-vc6l-amazon-leo-lv-01"
-    },
     {
       "id": "e0a11eb1-0bda-4872-b36b-140247fd5c60",
       "utc": "2026-11-18T22:51:00.000Z",
