@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-16T12:43:52.696Z",
+  "updatedAtUtc": "2026-12-16T14:43:58.682Z",
   "launches": [
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
@@ -79,6 +79,30 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star",
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-16",
+      "firstSeenAtUtc": "2026-12-16T14:17:51.949Z"
+    },
+    {
+      "id": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones",
+      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones",
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-16",
+      "firstSeenAtUtc": "2026-12-16T14:17:51.949Z"
+    },
     {
       "id": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires",
       "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires",

@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-16T12:43:50.177Z",
-  "checkedAtUtc": "2026-12-16T12:43:50.177Z",
+  "generatedAtUtc": "2026-12-16T14:43:56.736Z",
+  "checkedAtUtc": "2026-12-16T14:43:56.736Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -536,29 +536,6 @@
       "url": "https://spacelaunchnow.me/launch/gravity-2-demo-flight"
     },
     {
-      "id": "71489c66-8ecd-4610-9847-3620a543fd75",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "year",
-      "status": "tbd",
-      "vehicle": "Electron",
-      "mission": "Leidos-5",
-      "missionType": null,
-      "orbit": null,
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-        "location": "Wallops Flight Facility, Virginia, USA",
-        "countryCode": "US",
-        "lat": 37.833262,
-        "lon": -75.488235
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/haste-leidos-5"
-    },
-    {
       "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -580,6 +557,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-1-transport-layer-d"
+    },
+    {
+      "id": "71489c66-8ecd-4610-9847-3620a543fd75",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "year",
+      "status": "tbd",
+      "vehicle": "Electron",
+      "mission": "Leidos-5",
+      "missionType": null,
+      "orbit": null,
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+        "location": "Wallops Flight Facility, Virginia, USA",
+        "countryCode": "US",
+        "lat": 37.833262,
+        "lon": -75.488235
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/haste-leidos-5"
     },
     {
       "id": "4c78e865-8f03-4f47-a081-b507da270d19",
