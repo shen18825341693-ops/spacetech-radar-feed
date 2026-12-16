@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-16T04:43:47.115Z",
+  "updatedAtUtc": "2026-12-16T06:43:48.788Z",
   "launches": [
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
@@ -79,6 +79,66 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires",
+      "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires",
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-16",
+      "firstSeenAtUtc": "2026-12-16T06:17:52.387Z"
+    },
+    {
+      "id": "https://www.cmse.gov.cn/xwzx/202612/t20261216_58003.html",
+      "url": "https://www.cmse.gov.cn/xwzx/202612/t20261216_58003.html",
+      "title": "今日太空实验室 | 新型离子液体推进技术完成首次在轨试验",
+      "sourceId": "cmsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": "2026-12-16",
+      "firstSeenAtUtc": "2026-12-16T06:17:52.387Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
+      "title": "我国成功发射卫星互联网低轨31组卫星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-16T06:17:52.387Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html",
+      "title": "我国成功发射中国移动03星、泰景六号卫星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-16T06:17:52.387Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
+      "title": "国家航天局迅速启动航天应急响应机制 全力保障甘肃会宁抗震救灾工作",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-16T06:17:52.387Z"
+    },
     {
       "id": "https://global.jaxa.jp/press/2026/12/20261216-1_e.html",
       "url": "https://global.jaxa.jp/press/2026/12/20261216-1_e.html",
