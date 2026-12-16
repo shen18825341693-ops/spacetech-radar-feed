@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-16T16:43:50.444Z",
-  "checkedAtUtc": "2026-12-16T16:43:50.444Z",
+  "generatedAtUtc": "2026-12-16T18:43:51.168Z",
+  "checkedAtUtc": "2026-12-16T18:43:51.168Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -12,7 +12,7 @@
       "windowStartUtc": "2026-12-16T17:30:00.000Z",
       "windowEndUtc": "2026-12-16T23:15:00.000Z",
       "precision": "hour",
-      "status": "go",
+      "status": "hold",
       "vehicle": "Electron",
       "mission": "Blizzard",
       "missionType": "Government/Top Secret",

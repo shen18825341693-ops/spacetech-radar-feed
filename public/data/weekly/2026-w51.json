@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-16T16:43:52.125Z",
+  "updatedAtUtc": "2026-12-16T18:43:52.671Z",
   "launches": [
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
@@ -79,6 +79,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-16",
+      "firstSeenAtUtc": "2026-12-16T17:17:51.943Z"
+    },
     {
       "id": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star",
       "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star",
