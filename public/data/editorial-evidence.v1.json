@@ -1,8 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-16T05:17:53.652Z",
-  "newsCheckedAtUtc": "2026-12-16T05:17:53.652Z",
+  "generatedAtUtc": "2026-12-16T06:17:52.387Z",
+  "newsCheckedAtUtc": "2026-12-16T06:17:52.387Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires",
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "publishedDate": "2026-12-16",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-16T06:17:52.387Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg?w=2048&h=1600&fit=clip",
+          "label": "Dozens of small, thick smoke plumes appear as white dots speckling a background of gray smoke over brown farmland in Punjab.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
@@ -31,7 +55,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "esa",
@@ -48,7 +72,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "nasa",
@@ -69,7 +93,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "nasa",
@@ -86,7 +110,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "nasa",
@@ -122,7 +146,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "nasa",
@@ -143,31 +167,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge",
-      "title": "NASA Data to Discovery Challenge",
-      "publishedDate": "2026-12-14",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-14T15:17:51.486Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg?w=2048",
-          "label": "NASA astronaut and Crew-3 member Tom Marshburn looks at chiles growing inside of the Advanced Plant Habitat.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "esa",
@@ -184,7 +184,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "esa",
@@ -201,7 +201,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "esa",
@@ -222,7 +222,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "esa",
@@ -243,7 +243,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "esa",
@@ -260,7 +260,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "esa",
@@ -277,7 +277,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "esa",
@@ -298,7 +298,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "esa",
@@ -319,7 +319,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "esa",
@@ -336,7 +336,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "esa",
@@ -353,7 +353,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "esa",
@@ -374,7 +374,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "esa",
@@ -391,7 +391,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "esa",
@@ -408,7 +408,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     },
     {
       "sourceId": "esa",
@@ -425,7 +425,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T05:17:53.652Z"
+      "sourceCheckedAtUtc": "2026-12-16T06:17:52.387Z"
     }
   ],
   "diagnostics": [
@@ -435,12 +435,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-16T05:17:53.652Z",
+      "lastAttemptAtUtc": "2026-12-16T06:17:52.387Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 155
+      "consecutiveFailures": 156
     },
     {
       "sourceId": "spacex-investor",
@@ -448,12 +448,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-16T05:17:53.652Z",
+      "lastAttemptAtUtc": "2026-12-16T06:17:52.387Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 155
+      "consecutiveFailures": 156
     },
     {
       "sourceId": "spacex-sec",
@@ -461,8 +461,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-16T05:17:53.652Z",
-      "lastSuccessAtUtc": "2026-12-16T05:17:53.652Z",
+      "lastAttemptAtUtc": "2026-12-16T06:17:52.387Z",
+      "lastSuccessAtUtc": "2026-12-16T06:17:52.387Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -474,8 +474,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-16T05:17:53.652Z",
-      "lastSuccessAtUtc": "2026-12-16T05:17:53.652Z",
+      "lastAttemptAtUtc": "2026-12-16T06:17:52.387Z",
+      "lastSuccessAtUtc": "2026-12-16T06:17:52.387Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -487,12 +487,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-16T05:17:53.652Z",
+      "lastAttemptAtUtc": "2026-12-16T06:17:52.387Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 155
+      "consecutiveFailures": 156
     },
     {
       "sourceId": "roscosmos",
@@ -500,12 +500,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-16T05:17:53.652Z",
+      "lastAttemptAtUtc": "2026-12-16T06:17:52.387Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 155
+      "consecutiveFailures": 156
     },
     {
       "sourceId": "expace",
