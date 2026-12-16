@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-16T00:43:55.447Z",
+  "updatedAtUtc": "2026-12-16T02:43:45.996Z",
   "launches": [
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -61,6 +61,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-16",
+      "firstSeenAtUtc": "2026-12-16T01:17:51.069Z"
+    },
     {
       "id": "https://www.spacex.com/launches/ussf491",
       "url": "https://www.spacex.com/launches/ussf491",

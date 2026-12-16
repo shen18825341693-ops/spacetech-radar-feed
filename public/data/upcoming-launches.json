@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-16T00:43:53.975Z",
-  "checkedAtUtc": "2026-12-16T00:43:53.975Z",
+  "generatedAtUtc": "2026-12-16T02:43:44.703Z",
+  "checkedAtUtc": "2026-12-16T02:43:44.703Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -214,6 +214,29 @@
       "url": "https://spacelaunchnow.me/launch/long-march-8a-satnet-leo-group-tbd"
     },
     {
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "netUtc": "2026-12-21T01:45:00.000Z",
+      "windowStartUtc": "2026-12-21T01:45:00.000Z",
+      "windowEndUtc": "2026-12-21T01:45:00.000Z",
+      "precision": "minute",
+      "status": "tbc",
+      "vehicle": "Electron",
+      "mission": "LOXSAT 1",
+      "missionType": "Technology",
+      "orbit": "LEO",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "name": "Unknown Pad",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.260881,
+        "lon": 177.865826
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/electron-loxsat-1"
+    },
+    {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
       "netUtc": "2026-12-22T20:16:00.000Z",
       "windowStartUtc": "2026-12-22T20:16:00.000Z",
@@ -327,29 +350,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/vikram-i-nila-iii-scope"
-    },
-    {
-      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "year",
-      "status": "tbd",
-      "vehicle": "Electron",
-      "mission": "LOXSAT 1",
-      "missionType": "Technology",
-      "orbit": "LEO",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.260881,
-        "lon": 177.865826
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/electron-loxsat-1"
     },
     {
       "id": "8d2a11e2-51e3-4841-a616-d41589373025",
