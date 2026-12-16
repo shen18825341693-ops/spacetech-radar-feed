@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-16T02:43:45.996Z",
+  "updatedAtUtc": "2026-12-16T03:57:35.429Z",
   "launches": [
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -61,6 +61,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://global.jaxa.jp/press/2026/12/20261216-1_e.html",
+      "url": "https://global.jaxa.jp/press/2026/12/20261216-1_e.html",
+      "title": "[release] Images captured by the Super Hi-Vision Camera onboard the Martian Moons eXploration (MMX) spacecraft",
+      "sourceId": "jaxa",
+      "track": "national",
+      "entityIds": [
+        "japan"
+      ],
+      "publishedDate": "2026-12-16",
+      "firstSeenAtUtc": "2026-12-16T03:18:00.730Z"
+    },
     {
       "id": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
       "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",

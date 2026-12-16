@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-16T02:43:44.703Z",
-  "checkedAtUtc": "2026-12-16T02:43:44.703Z",
+  "generatedAtUtc": "2026-12-16T03:57:34.172Z",
+  "checkedAtUtc": "2026-12-16T03:57:34.172Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -14,9 +14,9 @@
       "precision": "hour",
       "status": "go",
       "vehicle": "Kinetica 1",
-      "mission": "Unknown Payload",
-      "missionType": "Unknown",
-      "orbit": "N/A",
+      "mission": "2 satellites",
+      "missionType": "Earth Science",
+      "orbit": "LEO",
       "provider": "CAS Space",
       "track": "commercial",
       "pad": {
