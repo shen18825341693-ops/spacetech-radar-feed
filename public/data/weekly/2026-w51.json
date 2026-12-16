@@ -3,8 +3,26 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-16T03:57:35.429Z",
+  "updatedAtUtc": "2026-12-16T04:43:47.115Z",
   "launches": [
+    {
+      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+      "utc": "2026-12-16T03:21:00.000Z",
+      "outcome": "success",
+      "vehicle": "Kinetica 1",
+      "mission": "2 satellites",
+      "provider": "CAS Space",
+      "track": "commercial",
+      "pad": {
+        "id": 261,
+        "name": "Yellow Sea (launch location 6)",
+        "location": "Haiyang Oriental Spaceport",
+        "countryCode": "CN",
+        "lat": 35.15,
+        "lon": 120.766667
+      },
+      "url": "https://spacelaunchnow.me/launch/kinetica-1-2-satellites"
+    },
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
       "utc": "2026-12-14T12:34:00.000Z",
