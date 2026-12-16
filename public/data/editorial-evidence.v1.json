@@ -1,8 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-16T00:17:50.749Z",
-  "newsCheckedAtUtc": "2026-12-16T00:17:50.749Z",
+  "generatedAtUtc": "2026-12-16T01:17:51.069Z",
+  "newsCheckedAtUtc": "2026-12-16T01:17:51.069Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "publishedDate": "2026-12-16",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-16T01:17:51.069Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/image1.jpeg?w=1242",
+          "label": "Intern poses in front of a Saturn V rocket engine at NASA’s Rocket Park.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/anna-self-for-magazine.jpg?w=1920",
+          "label": "NASA representative stands in front of a stage and large NASA sign at an Artemis event.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
+    },
     {
       "sourceId": "esa",
       "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
@@ -18,7 +48,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "nasa",
@@ -39,7 +69,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "nasa",
@@ -56,7 +86,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "nasa",
@@ -92,7 +122,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "nasa",
@@ -113,7 +143,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "nasa",
@@ -137,7 +167,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "esa",
@@ -154,7 +184,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "esa",
@@ -171,7 +201,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "esa",
@@ -192,7 +222,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "esa",
@@ -213,7 +243,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "esa",
@@ -230,7 +260,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "esa",
@@ -247,7 +277,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "esa",
@@ -268,7 +298,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "esa",
@@ -289,7 +319,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "esa",
@@ -306,7 +336,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "esa",
@@ -323,7 +353,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "esa",
@@ -344,7 +374,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "esa",
@@ -361,7 +391,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "esa",
@@ -378,7 +408,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     },
     {
       "sourceId": "esa",
@@ -395,7 +425,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-16T00:17:50.749Z"
+      "sourceCheckedAtUtc": "2026-12-16T01:17:51.069Z"
     }
   ],
   "diagnostics": [
@@ -405,12 +435,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-16T00:17:50.749Z",
+      "lastAttemptAtUtc": "2026-12-16T01:17:51.069Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 150
+      "consecutiveFailures": 151
     },
     {
       "sourceId": "spacex-investor",
@@ -418,12 +448,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-16T00:17:50.749Z",
+      "lastAttemptAtUtc": "2026-12-16T01:17:51.069Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 150
+      "consecutiveFailures": 151
     },
     {
       "sourceId": "spacex-sec",
@@ -431,8 +461,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-16T00:17:50.749Z",
-      "lastSuccessAtUtc": "2026-12-16T00:17:50.749Z",
+      "lastAttemptAtUtc": "2026-12-16T01:17:51.069Z",
+      "lastSuccessAtUtc": "2026-12-16T01:17:51.069Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -444,8 +474,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-16T00:17:50.749Z",
-      "lastSuccessAtUtc": "2026-12-16T00:17:50.749Z",
+      "lastAttemptAtUtc": "2026-12-16T01:17:51.069Z",
+      "lastSuccessAtUtc": "2026-12-16T01:17:51.069Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -457,12 +487,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-16T00:17:50.749Z",
+      "lastAttemptAtUtc": "2026-12-16T01:17:51.069Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 150
+      "consecutiveFailures": 151
     },
     {
       "sourceId": "roscosmos",
@@ -470,12 +500,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-16T00:17:50.749Z",
+      "lastAttemptAtUtc": "2026-12-16T01:17:51.069Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 150
+      "consecutiveFailures": 151
     },
     {
       "sourceId": "expace",
