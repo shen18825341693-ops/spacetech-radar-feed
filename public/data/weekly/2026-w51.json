@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-16T18:43:52.671Z",
+  "updatedAtUtc": "2026-12-16T20:43:49.048Z",
   "launches": [
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
@@ -79,6 +79,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
+      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-16",
+      "firstSeenAtUtc": "2026-12-16T20:17:56.932Z"
+    },
     {
       "id": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt",
       "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt",
