@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-16T15:39:36.819Z",
-  "checkedAtUtc": "2026-12-16T15:39:36.819Z",
+  "generatedAtUtc": "2026-12-16T16:43:50.444Z",
+  "checkedAtUtc": "2026-12-16T16:43:50.444Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -31,10 +31,10 @@
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "netUtc": "2026-12-17T02:21:00.000Z",
+      "netUtc": "2026-12-17T02:25:37.000Z",
       "windowStartUtc": "2026-12-17T02:21:00.000Z",
       "windowEndUtc": "2026-12-17T06:21:00.000Z",
-      "precision": "minute",
+      "precision": "second",
       "status": "go",
       "vehicle": "Falcon 9 Block 5",
       "mission": "USSF-491",
