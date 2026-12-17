@@ -1,8 +1,44 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-17T05:17:51.796Z",
-  "newsCheckedAtUtc": "2026-12-17T05:17:51.796Z",
+  "generatedAtUtc": "2026-12-17T06:17:53.091Z",
+  "newsCheckedAtUtc": "2026-12-17T06:17:53.091Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot",
+      "title": "Terra’s Parting Shot",
+      "publishedDate": "2026-12-17",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-17T06:17:53.091Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg?w=768&h=1400&fit=clip",
+          "label": "A natural-color satellite image of the Gulf Coast in 2000 from southern Texas to eastern Louisiana. Clouds cover most of the land, while the water offshore is mostly clear.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20261130.jpg?w=768&h=1400&fit=clip",
+          "label": "The same view of the Gulf Coast almost 27 years later. The scene is mostly cloud-free except over eastern Louisiana and areas just offshore.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg?w=768&h=1400&fit=clip",
+          "label": "A natural-color satellite image of the Gulf Coast in 2000 from southern Texas to eastern Louisiana. Clouds cover most of the land, while the water offshore is mostly clear.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
@@ -22,7 +58,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "nasa",
@@ -43,7 +79,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "nasa",
@@ -71,7 +107,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "nasa",
@@ -92,7 +128,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "nasa",
@@ -109,7 +145,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "nasa",
@@ -126,61 +162,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires",
-      "title": "Aqua Satellite Eyes Punjab Fires",
-      "publishedDate": "2026-12-16",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-16T06:17:52.387Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg?w=2048&h=1600&fit=clip",
-          "label": "Dozens of small, thick smoke plumes appear as white dots speckling a background of gray smoke over brown farmland in Punjab.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
-      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-      "publishedDate": "2026-12-16",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-16T01:17:51.069Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/image1.jpeg?w=1242",
-          "label": "Intern poses in front of a Saturn V rocket engine at NASA’s Rocket Park.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/anna-self-for-magazine.jpg?w=1920",
-          "label": "NASA representative stands in front of a stage and large NASA sign at an Artemis event.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "esa",
@@ -197,7 +179,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "esa",
@@ -214,7 +196,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "esa",
@@ -231,7 +213,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "esa",
@@ -252,7 +234,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "esa",
@@ -273,7 +255,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "esa",
@@ -290,7 +272,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "esa",
@@ -307,7 +289,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "esa",
@@ -328,7 +310,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "esa",
@@ -349,7 +331,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "esa",
@@ -366,7 +348,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "esa",
@@ -383,7 +365,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "esa",
@@ -404,7 +386,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "esa",
@@ -421,7 +403,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "esa",
@@ -438,7 +420,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     },
     {
       "sourceId": "esa",
@@ -455,7 +437,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T05:17:51.796Z"
+      "sourceCheckedAtUtc": "2026-12-17T06:17:53.091Z"
     }
   ],
   "diagnostics": [
@@ -465,12 +447,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-17T05:17:51.796Z",
+      "lastAttemptAtUtc": "2026-12-17T06:17:53.091Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 182
+      "consecutiveFailures": 183
     },
     {
       "sourceId": "spacex-investor",
@@ -478,12 +460,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-17T05:17:51.796Z",
+      "lastAttemptAtUtc": "2026-12-17T06:17:53.091Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 182
+      "consecutiveFailures": 183
     },
     {
       "sourceId": "spacex-sec",
@@ -491,8 +473,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-17T05:17:51.796Z",
-      "lastSuccessAtUtc": "2026-12-17T05:17:51.796Z",
+      "lastAttemptAtUtc": "2026-12-17T06:17:53.091Z",
+      "lastSuccessAtUtc": "2026-12-17T06:17:53.091Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -504,8 +486,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-17T05:17:51.796Z",
-      "lastSuccessAtUtc": "2026-12-17T05:17:51.796Z",
+      "lastAttemptAtUtc": "2026-12-17T06:17:53.091Z",
+      "lastSuccessAtUtc": "2026-12-17T06:17:53.091Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -517,12 +499,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-17T05:17:51.796Z",
+      "lastAttemptAtUtc": "2026-12-17T06:17:53.091Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 182
+      "consecutiveFailures": 183
     },
     {
       "sourceId": "roscosmos",
@@ -530,12 +512,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-17T05:17:51.796Z",
+      "lastAttemptAtUtc": "2026-12-17T06:17:53.091Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 182
+      "consecutiveFailures": 183
     },
     {
       "sourceId": "expace",
