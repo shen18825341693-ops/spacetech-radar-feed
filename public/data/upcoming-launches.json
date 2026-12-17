@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-17T02:43:46.945Z",
-  "checkedAtUtc": "2026-12-17T02:43:46.945Z",
+  "generatedAtUtc": "2026-12-17T04:43:56.644Z",
+  "checkedAtUtc": "2026-12-17T04:43:56.644Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -8,7 +8,7 @@
   "launches": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "netUtc": "2026-12-17T04:16:56.000Z",
+      "netUtc": "2026-12-17T06:19:16.000Z",
       "windowStartUtc": "2026-12-17T02:21:00.000Z",
       "windowEndUtc": "2026-12-17T06:21:00.000Z",
       "precision": "second",
