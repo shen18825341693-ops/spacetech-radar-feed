@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-17T04:43:59.368Z",
+  "updatedAtUtc": "2026-12-17T06:39:23.256Z",
   "launches": [
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
@@ -79,6 +79,30 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot",
+      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot",
+      "title": "Terra’s Parting Shot",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-17",
+      "firstSeenAtUtc": "2026-12-17T06:17:53.091Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827960/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827960/content.html",
+      "title": "国家太空领域“两个中心”挂牌运行",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-17T06:17:53.091Z"
+    },
     {
       "id": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
       "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
