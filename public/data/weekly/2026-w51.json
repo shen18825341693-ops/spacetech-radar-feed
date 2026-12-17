@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-17T22:43:53.624Z",
+  "updatedAtUtc": "2026-12-17T23:54:49.697Z",
   "launches": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -97,6 +97,30 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
+      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-17",
+      "firstSeenAtUtc": "2026-12-17T23:37:30.193Z"
+    },
+    {
+      "id": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles",
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-17",
+      "firstSeenAtUtc": "2026-12-17T23:17:57.061Z"
+    },
     {
       "id": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
       "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
