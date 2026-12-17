@@ -1,8 +1,186 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-17T10:17:51.863Z",
-  "newsCheckedAtUtc": "2026-12-17T10:17:51.863Z",
+  "generatedAtUtc": "2026-12-17T11:17:50.297Z",
+  "newsCheckedAtUtc": "2026-12-17T11:17:50.297Z",
   "cards": [
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
+      "title": "Hera closes in on worldlet in motion",
+      "publishedDate": "2026-12-17",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-17T11:17:50.297Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "The European Space Agency’s Hera mission for planetary defence has moved closer to its target asteroids, providing the most detailed view yet of Didymos and Dimorphos.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot",
+      "title": "Terra’s Parting Shot",
+      "publishedDate": "2026-12-17",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-17T11:17:50.297Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg?w=768&h=1400&fit=clip",
+          "label": "A natural-color satellite image of the Gulf Coast in 2000 from southern Texas to eastern Louisiana. Clouds cover most of the land, while the water offshore is mostly clear.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20261130.jpg?w=768&h=1400&fit=clip",
+          "label": "The same view of the Gulf Coast almost 27 years later. The scene is mostly cloud-free except over eastern Louisiana and areas just offshore.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg?w=768&h=1400&fit=clip",
+          "label": "A natural-color satellite image of the Gulf Coast in 2000 from southern Texas to eastern Louisiana. Clouds cover most of the land, while the water offshore is mostly clear.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
+      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "publishedDate": "2026-12-16",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-17T11:17:50.297Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
+      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "publishedDate": "2026-12-16",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-17T11:17:50.297Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Quick Summary: Click here for Roman’s FIRST IMAGES!!",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "publishedDate": "2026-12-16",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-17T11:17:50.297Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150&h=150&fit=clip",
+          "label": "Full 8K resolution. Optimized for Earth Information Center display. Music credit:",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "publishedDate": "2026-12-16",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-17T11:17:50.297Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star",
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "publishedDate": "2026-12-16",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-17T11:17:50.297Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones",
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "publishedDate": "2026-12-16",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-17T11:17:50.297Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "What does a highly specialized plumber for rockets look like?",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
+    },
     {
       "sourceId": "esa",
       "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
@@ -18,7 +196,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T10:17:51.863Z"
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
     },
     {
       "sourceId": "esa",
@@ -35,7 +213,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T10:17:51.863Z"
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
     },
     {
       "sourceId": "esa",
@@ -52,7 +230,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T10:17:51.863Z"
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
     },
     {
       "sourceId": "esa",
@@ -73,7 +251,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T10:17:51.863Z"
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
     },
     {
       "sourceId": "esa",
@@ -94,7 +272,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T10:17:51.863Z"
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
     },
     {
       "sourceId": "esa",
@@ -111,7 +289,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T10:17:51.863Z"
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
     },
     {
       "sourceId": "esa",
@@ -128,7 +306,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T10:17:51.863Z"
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
     },
     {
       "sourceId": "esa",
@@ -149,7 +327,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T10:17:51.863Z"
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
     },
     {
       "sourceId": "esa",
@@ -170,7 +348,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T10:17:51.863Z"
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
     },
     {
       "sourceId": "esa",
@@ -187,7 +365,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T10:17:51.863Z"
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
     },
     {
       "sourceId": "esa",
@@ -204,7 +382,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T10:17:51.863Z"
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
     },
     {
       "sourceId": "esa",
@@ -225,7 +403,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T10:17:51.863Z"
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
     },
     {
       "sourceId": "esa",
@@ -242,7 +420,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T10:17:51.863Z"
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
     },
     {
       "sourceId": "esa",
@@ -259,24 +437,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T10:17:51.863Z"
-    },
-    {
-      "sourceId": "esa",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
-      "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
-      "publishedDate": "2026-11-25",
-      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
-      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Arriving at the site of humankind's first planetary defence experiment, the European Space Agency's Hera mission has found a miniature world of surprises.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T10:17:51.863Z"
+      "sourceCheckedAtUtc": "2026-12-17T11:17:50.297Z"
     }
   ],
   "diagnostics": [
@@ -286,25 +447,25 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-17T10:17:51.863Z",
+      "lastAttemptAtUtc": "2026-12-17T11:17:50.297Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 188
+      "consecutiveFailures": 189
     },
     {
       "sourceId": "spacex-investor",
       "url": "https://www.sec.gov/edgar/search/",
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
-      "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-17T10:17:51.863Z",
+      "reason": "HTTP 403",
+      "lastAttemptAtUtc": "2026-12-17T11:17:50.297Z",
       "lastSuccessAtUtc": null,
-      "errorType": "parse",
+      "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 188
+      "consecutiveFailures": 189
     },
     {
       "sourceId": "spacex-sec",
@@ -312,8 +473,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-17T10:17:51.863Z",
-      "lastSuccessAtUtc": "2026-12-17T10:17:51.863Z",
+      "lastAttemptAtUtc": "2026-12-17T11:17:50.297Z",
+      "lastSuccessAtUtc": "2026-12-17T11:17:50.297Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -325,8 +486,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-17T10:17:51.863Z",
-      "lastSuccessAtUtc": "2026-12-17T10:17:51.863Z",
+      "lastAttemptAtUtc": "2026-12-17T11:17:50.297Z",
+      "lastSuccessAtUtc": "2026-12-17T11:17:50.297Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -338,25 +499,25 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-17T10:17:51.863Z",
+      "lastAttemptAtUtc": "2026-12-17T11:17:50.297Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 188
+      "consecutiveFailures": 189
     },
     {
       "sourceId": "roscosmos",
       "url": "https://www.nasa.gov/blogs/spacestation/",
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
-      "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-17T10:17:51.863Z",
+      "reason": "robots.txt unavailable: fetch failed",
+      "lastAttemptAtUtc": "2026-12-17T11:17:50.297Z",
       "lastSuccessAtUtc": null,
-      "errorType": "access",
+      "errorType": "fetch",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 188
+      "consecutiveFailures": 189
     },
     {
       "sourceId": "expace",
