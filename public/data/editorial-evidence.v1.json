@@ -1,8 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-17T13:18:00.641Z",
-  "newsCheckedAtUtc": "2026-12-17T13:18:00.641Z",
+  "generatedAtUtc": "2026-12-17T14:17:50.821Z",
+  "newsCheckedAtUtc": "2026-12-17T14:17:50.821Z",
   "cards": [
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
+      "title": "Key outcomes of the 353rd ESA Council meeting",
+      "publishedDate": "2026-12-17",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-17T14:17:50.821Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "ESA Member States reviewed the successful outcome of the Intermediate Ministerial Meeting (IMM26) on space exploration, adopted the agency’s €7.9 billion budgets for 2027 and advanced international cooperation through a series of agreements.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
+    },
     {
       "sourceId": "esa",
       "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
@@ -18,7 +35,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "nasa",
@@ -54,7 +71,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "nasa",
@@ -75,7 +92,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "nasa",
@@ -96,7 +113,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "nasa",
@@ -124,7 +141,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "nasa",
@@ -145,7 +162,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "nasa",
@@ -162,7 +179,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "nasa",
@@ -179,7 +196,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "esa",
@@ -196,7 +213,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "esa",
@@ -213,7 +230,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "esa",
@@ -230,7 +247,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "esa",
@@ -251,7 +268,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "esa",
@@ -272,7 +289,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "esa",
@@ -289,7 +306,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "esa",
@@ -306,7 +323,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "esa",
@@ -327,7 +344,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "esa",
@@ -348,7 +365,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "esa",
@@ -365,7 +382,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "esa",
@@ -382,7 +399,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "esa",
@@ -403,7 +420,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     },
     {
       "sourceId": "esa",
@@ -420,24 +437,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
-    },
-    {
-      "sourceId": "esa",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
-      "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
-      "publishedDate": "2026-11-26",
-      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
-      "extractedAtUtc": "2026-12-10T05:27:42.573Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Join the European Space Agency and Gaia mission representatives on Wednesday 2 December for the unveiling of Gaia Data Release 4, the mission’s first principal data release.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-17T13:18:00.641Z"
+      "sourceCheckedAtUtc": "2026-12-17T14:17:50.821Z"
     }
   ],
   "diagnostics": [
@@ -447,12 +447,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-17T13:18:00.641Z",
+      "lastAttemptAtUtc": "2026-12-17T14:17:50.821Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 191
+      "consecutiveFailures": 192
     },
     {
       "sourceId": "spacex-investor",
@@ -460,12 +460,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-17T13:18:00.641Z",
+      "lastAttemptAtUtc": "2026-12-17T14:17:50.821Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 191
+      "consecutiveFailures": 192
     },
     {
       "sourceId": "spacex-sec",
@@ -473,8 +473,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-17T13:18:00.641Z",
-      "lastSuccessAtUtc": "2026-12-17T13:18:00.641Z",
+      "lastAttemptAtUtc": "2026-12-17T14:17:50.821Z",
+      "lastSuccessAtUtc": "2026-12-17T14:17:50.821Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -486,8 +486,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-17T13:18:00.641Z",
-      "lastSuccessAtUtc": "2026-12-17T13:18:00.641Z",
+      "lastAttemptAtUtc": "2026-12-17T14:17:50.821Z",
+      "lastSuccessAtUtc": "2026-12-17T14:17:50.821Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -499,12 +499,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-17T13:18:00.641Z",
+      "lastAttemptAtUtc": "2026-12-17T14:17:50.821Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 191
+      "consecutiveFailures": 192
     },
     {
       "sourceId": "roscosmos",
@@ -512,12 +512,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-17T13:18:00.641Z",
+      "lastAttemptAtUtc": "2026-12-17T14:17:50.821Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 191
+      "consecutiveFailures": 192
     },
     {
       "sourceId": "expace",
