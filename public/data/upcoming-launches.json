@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-17T06:44:04.660Z",
-  "checkedAtUtc": "2026-12-17T06:44:04.660Z",
+  "generatedAtUtc": "2026-12-17T08:43:56.810Z",
+  "checkedAtUtc": "2026-12-17T08:43:56.810Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "netUtc": "2026-12-17T06:19:16.000Z",
-      "windowStartUtc": "2026-12-17T02:21:00.000Z",
-      "windowEndUtc": "2026-12-17T06:21:00.000Z",
-      "precision": "second",
-      "status": "in-flight",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "USSF-491",
-      "missionType": "Government/Top Secret",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": true,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-491"
-    },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
       "netUtc": "2026-12-18T00:36:00.000Z",
@@ -925,6 +902,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/astra-rocket-4-maiden-flight"
+    },
+    {
+      "id": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
+      "netUtc": "2027-02-01T03:30:00.000Z",
+      "windowStartUtc": "2027-02-01T03:30:00.000Z",
+      "windowEndUtc": "2027-02-01T08:00:00.000Z",
+      "precision": "minute",
+      "status": "go",
+      "vehicle": "Epsilon S",
+      "mission": "Demo Flight",
+      "missionType": "Test Flight",
+      "orbit": "SSO",
+      "provider": "Japan Aerospace Exploration Agency",
+      "track": "national",
+      "pad": {
+        "name": "Mu Center",
+        "location": "Uchinoura Space Center, Japan",
+        "countryCode": "JP",
+        "lat": 31.2509794,
+        "lon": 131.0821319
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/epsilon-s-demo-flight"
     }
   ]
 }
