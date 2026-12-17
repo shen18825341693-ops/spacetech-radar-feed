@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-17T10:44:03.033Z",
+  "updatedAtUtc": "2026-12-17T12:43:48.658Z",
   "launches": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -97,6 +97,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
+      "title": "Hera closes in on worldlet in motion",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-17",
+      "firstSeenAtUtc": "2026-12-17T11:17:50.297Z"
+    },
     {
       "id": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot",
       "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot",
