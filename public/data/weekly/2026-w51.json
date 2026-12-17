@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-17T16:44:01.508Z",
+  "updatedAtUtc": "2026-12-17T18:43:49.376Z",
   "launches": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -97,6 +97,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
+      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-17",
+      "firstSeenAtUtc": "2026-12-17T17:17:55.956Z"
+    },
     {
       "id": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
       "url": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
