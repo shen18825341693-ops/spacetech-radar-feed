@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-18T00:44:09.158Z",
-  "checkedAtUtc": "2026-12-18T00:44:09.158Z",
+  "generatedAtUtc": "2026-12-18T02:43:44.690Z",
+  "checkedAtUtc": "2026-12-18T02:43:44.690Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -49,7 +49,7 @@
         "lat": 5.256319,
         "lon": -52.786838
       },
-      "webcastLive": true,
+      "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/ariane-62-metop-sg-b1"
     },
     {
@@ -77,9 +77,9 @@
     },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "netUtc": "2026-12-19T16:35:00.000Z",
-      "windowStartUtc": "2026-12-19T16:35:00.000Z",
-      "windowEndUtc": "2026-12-19T20:35:00.000Z",
+      "netUtc": "2026-12-20T20:45:00.000Z",
+      "windowStartUtc": "2026-12-20T20:45:00.000Z",
+      "windowEndUtc": "2026-12-21T00:45:00.000Z",
       "precision": "minute",
       "status": "go",
       "vehicle": "Falcon 9 Block 5",
@@ -145,29 +145,6 @@
       "url": "https://spacelaunchnow.me/launch/long-march-8a-satnet-leo-group-tbd"
     },
     {
-      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "netUtc": "2026-12-21T01:45:00.000Z",
-      "windowStartUtc": "2026-12-21T01:45:00.000Z",
-      "windowEndUtc": "2026-12-21T01:45:00.000Z",
-      "precision": "minute",
-      "status": "tbc",
-      "vehicle": "Electron",
-      "mission": "LOXSAT 1",
-      "missionType": "Technology",
-      "orbit": "LEO",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.260881,
-        "lon": 177.865826
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/electron-loxsat-1"
-    },
-    {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
       "netUtc": "2026-12-21T18:35:00.000Z",
       "windowStartUtc": "2026-12-21T18:28:00.000Z",
@@ -189,6 +166,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/kuaizhou-11-unknown-payload"
+    },
+    {
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "netUtc": "2026-12-22T01:45:00.000Z",
+      "windowStartUtc": "2026-12-22T01:45:00.000Z",
+      "windowEndUtc": "2026-12-22T01:45:00.000Z",
+      "precision": "minute",
+      "status": "go",
+      "vehicle": "Electron",
+      "mission": "LOXSAT 1",
+      "missionType": "Technology",
+      "orbit": "LEO",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "name": "Unknown Pad",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.260881,
+        "lon": 177.865826
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/electron-loxsat-1"
     },
     {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
