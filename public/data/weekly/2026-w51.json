@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-18T05:55:59.912Z",
+  "updatedAtUtc": "2026-12-18T06:44:18.218Z",
   "launches": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -97,6 +97,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
+      "title": "A Gold View of the Blue Planet",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-18T06:17:51.850Z"
+    },
     {
       "id": "https://www.spacex.com/launches/sl-15-21",
       "url": "https://www.spacex.com/launches/sl-15-21",
