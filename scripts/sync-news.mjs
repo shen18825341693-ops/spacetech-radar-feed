@@ -124,7 +124,7 @@ async function check(source) {
       lastAttemptAtUtc: old?.lastAttemptAtUtc ?? null,
     };
   try {
-    const requestAgent = source.id === "spacex-sec" ? secAgent : agent;
+    const requestAgent = ["spacex-sec", "rocket-lab-sec"].includes(source.id) ? secAgent : agent;
     if (!requestAgent) throw Error("SEC_EDGAR_CONTACT must be a monitored email address");
     if (!(await allowed(source.url, requestAgent))) throw Error("robots.txt disallows this path");
     const headers = { "User-Agent": requestAgent };
@@ -134,7 +134,7 @@ async function check(source) {
     if (canReuse && old?.lastModified)
       headers["If-Modified-Since"] = old.lastModified;
     const r = await request(source.url, headers, Math.min(source.maxBytes || 3000000, 8000000),
-      ["china-rocket", "spacex-sec", "rocket-lab-newsroom"].includes(source.id) ? "error" : "follow");
+      ["china-rocket", "spacex-sec", "rocket-lab-sec", "rocket-lab-newsroom"].includes(source.id) ? "error" : "follow");
     if (r.notModified && (!canReuse || !old?.lastSuccessAtUtc))
       throw Error("304 without a saved successful result");
     if (r.notModified && evidenceSources.has(source.id)) unchangedEvidenceSources.add(source.id);

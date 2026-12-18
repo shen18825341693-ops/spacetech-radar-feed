@@ -66,9 +66,10 @@ def iso_date(s, day_first=False):
     return None
 
 def extract(text, kind):
-    if kind == 'spacex-sec':
+    if kind in ('spacex-sec', 'rocket-lab-sec'):
+        issuer, cik = ('SpaceX', '1181412') if kind == 'spacex-sec' else ('Rocket Lab', '1819994')
         data = json.loads(text)
-        if str(data.get('cik', '')).lstrip('0') != '1181412':
+        if str(data.get('cik', '')).lstrip('0') != cik:
             raise ValueError('Unexpected SEC issuer')
         recent = data['filings']['recent']
         result = []
@@ -79,8 +80,8 @@ def extract(text, kind):
                 continue
             if not re.fullmatch(r'[0-9-]{20}', accession) or not re.fullmatch(r'[a-zA-Z0-9_.-]+[.]htm[l]?', document):
                 continue
-            result.append({'title': 'SpaceX SEC filing ' + form + ' · ' + date,
-                           'url': 'https://www.sec.gov/Archives/edgar/data/1181412/' + accession.replace('-', '') + '/' + document,
+            result.append({'title': issuer + ' SEC filing ' + form + ' · ' + date,
+                           'url': 'https://www.sec.gov/Archives/edgar/data/' + cik + '/' + accession.replace('-', '') + '/' + document,
                            'publishedDate': date})
         return result
     if kind == 'northrop':

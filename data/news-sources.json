@@ -64,6 +64,20 @@
     "hosts": ["data.sec.gov", "sec.gov"]
   },
   {
+    "id": "rocket-lab-sec",
+    "name": { "en": "Rocket Lab · SEC filings", "zh": "Rocket Lab · SEC 披露" },
+    "url": "https://data.sec.gov/submissions/CIK0001819994.json",
+    "kind": "rocket-lab-sec",
+    "articlePattern": "^https://www[.]sec[.]gov/Archives/edgar/data/1819994/",
+    "track": "commercial",
+    "entityIds": ["rocket-lab"],
+    "hosts": ["data.sec.gov", "sec.gov"],
+    "coverage": {
+      "en": "Official regulatory filings via SEC EDGAR. Partial coverage while the company newsroom is unavailable.",
+      "zh": "SEC EDGAR 官方监管披露；公司新闻室不可用期间补充部分覆盖。"
+    }
+  },
+  {
     "id": "rocket-lab",
     "name": { "en": "Rocket Lab · legacy investor feed", "zh": "Rocket Lab · 旧投资者来源" },
     "url": "https://investors.rocketlabcorp.com/news",
