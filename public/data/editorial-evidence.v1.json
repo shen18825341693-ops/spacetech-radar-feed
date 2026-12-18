@@ -1,8 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-18T17:17:54.347Z",
-  "newsCheckedAtUtc": "2026-12-18T17:17:54.347Z",
+  "generatedAtUtc": "2026-12-18T18:06:22.707Z",
+  "newsCheckedAtUtc": "2026-12-18T18:06:22.707Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "publishedDate": "2026-12-18",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-18T18:06:22.707Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&h=2048&fit=clip",
+          "label": "Two engineers in cleanroom suits work on a gold-colored instrument surrounded by spacecraft hardware.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Adjust.jpg?w=2048&h=2048&fit=clip",
+          "label": "Three engineers in cleanroom suits attach wires to a gold-colored instrument surrounded by spacecraft hardware.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/content/dam/science/missions/dragonfly/DraGNS_Rotate_7MB.gif",
+          "label": "Transparent rendering of the Dragonfly rotorcraft with components of its gamma-ray and neutron spectrometer highlighted.",
+          "kind": "render",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office",
@@ -22,7 +62,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "nasa",
@@ -39,7 +79,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "nasa",
@@ -56,31 +96,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee",
-      "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
-      "publishedDate": "2026-12-18",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-18T16:18:07.767Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "John MatherNASA Goddard Space Flight Center The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE).",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-mather.jpg?w=1014",
-          "label": "Diagram of large ground based telescopes with AO/extreme AO laser guide star on Earth.",
-          "kind": "illustration",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "nasa",
@@ -97,7 +113,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "nasa",
@@ -121,7 +137,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "nasa",
@@ -146,7 +162,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "nasa",
@@ -163,7 +179,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "nasa",
@@ -187,35 +203,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints",
-      "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
-      "publishedDate": "2026-12-18",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-18T16:18:07.767Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle constraints.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-phase-2-labine.png?w=1114",
-          "label": "Artist rendidion of ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond Launch Vehicle Constraints",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "esa",
@@ -232,7 +220,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "esa",
@@ -249,7 +237,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "esa",
@@ -266,7 +254,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "esa",
@@ -283,7 +271,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "esa",
@@ -304,7 +292,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "esa",
@@ -325,7 +313,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "esa",
@@ -342,7 +330,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "esa",
@@ -359,7 +347,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "esa",
@@ -380,7 +368,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "esa",
@@ -401,7 +389,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "esa",
@@ -418,7 +406,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "esa",
@@ -435,7 +423,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "esa",
@@ -456,7 +444,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "esa",
@@ -473,7 +461,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
       "sourceId": "esa",
@@ -490,7 +478,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T17:17:54.347Z"
+      "sourceCheckedAtUtc": "2026-12-18T18:06:22.707Z"
     }
   ],
   "diagnostics": [
@@ -500,12 +488,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-18T17:17:54.347Z",
+      "lastAttemptAtUtc": "2026-12-18T18:06:22.707Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 225
+      "consecutiveFailures": 226
     },
     {
       "sourceId": "spacex-investor",
@@ -513,12 +501,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-18T17:17:54.347Z",
+      "lastAttemptAtUtc": "2026-12-18T18:06:22.707Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 225
+      "consecutiveFailures": 226
     },
     {
       "sourceId": "spacex-sec",
@@ -526,8 +514,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-18T17:17:54.347Z",
-      "lastSuccessAtUtc": "2026-12-18T17:17:54.347Z",
+      "lastAttemptAtUtc": "2026-12-18T18:06:22.707Z",
+      "lastSuccessAtUtc": "2026-12-18T18:06:22.707Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -539,8 +527,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-18T17:17:54.347Z",
-      "lastSuccessAtUtc": "2026-12-18T17:17:54.347Z",
+      "lastAttemptAtUtc": "2026-12-18T18:06:22.707Z",
+      "lastSuccessAtUtc": "2026-12-18T18:06:22.707Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -552,12 +540,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-18T17:17:54.347Z",
+      "lastAttemptAtUtc": "2026-12-18T18:06:22.707Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 225
+      "consecutiveFailures": 226
     },
     {
       "sourceId": "roscosmos",
@@ -565,12 +553,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-18T17:17:54.347Z",
+      "lastAttemptAtUtc": "2026-12-18T18:06:22.707Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 225
+      "consecutiveFailures": 226
     },
     {
       "sourceId": "expace",
