@@ -1,8 +1,44 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-18T19:17:56.212Z",
-  "newsCheckedAtUtc": "2026-12-18T19:17:56.212Z",
+  "generatedAtUtc": "2026-12-18T20:17:54.605Z",
+  "newsCheckedAtUtc": "2026-12-18T20:17:54.605Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "publishedDate": "2026-12-18",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-18T20:17:54.605Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048",
+          "label": "Small blue and white airplane with front propellers on the ground at the airport in Cleveland with clear blue skies and an orange cone in the background",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06766.jpg?w=2048",
+          "label": "Big, white, and metallic telescope pointing up at clear blue skies sitting next to smaller testing equipment lifted up by a blue forklift on the roof of a building",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06775.jpg?w=2048",
+          "label": "One person is sitting at a computer desk while another person stands and points at a television screen with testing information on it.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
@@ -41,7 +77,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "nasa",
@@ -62,7 +98,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "nasa",
@@ -79,24 +115,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice",
-      "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
-      "publishedDate": "2026-12-18",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-18T16:18:07.767Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "nasa",
@@ -113,7 +132,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "nasa",
@@ -137,7 +156,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "nasa",
@@ -162,7 +181,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "nasa",
@@ -179,7 +198,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "nasa",
@@ -203,7 +222,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "esa",
@@ -220,7 +239,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "esa",
@@ -237,7 +256,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "esa",
@@ -254,7 +273,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "esa",
@@ -271,7 +290,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "esa",
@@ -292,7 +311,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "esa",
@@ -313,7 +332,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "esa",
@@ -330,7 +349,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "esa",
@@ -347,7 +366,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "esa",
@@ -368,7 +387,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "esa",
@@ -389,7 +408,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "esa",
@@ -406,7 +425,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "esa",
@@ -423,7 +442,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "esa",
@@ -444,7 +463,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "esa",
@@ -461,7 +480,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     },
     {
       "sourceId": "esa",
@@ -478,7 +497,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T19:17:56.212Z"
+      "sourceCheckedAtUtc": "2026-12-18T20:17:54.605Z"
     }
   ],
   "diagnostics": [
@@ -488,12 +507,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-18T19:17:56.212Z",
+      "lastAttemptAtUtc": "2026-12-18T20:17:54.605Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 228
+      "consecutiveFailures": 229
     },
     {
       "sourceId": "spacex-investor",
@@ -501,12 +520,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-18T19:17:56.212Z",
+      "lastAttemptAtUtc": "2026-12-18T20:17:54.605Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 228
+      "consecutiveFailures": 229
     },
     {
       "sourceId": "spacex-sec",
@@ -514,8 +533,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-18T19:17:56.212Z",
-      "lastSuccessAtUtc": "2026-12-18T19:17:56.212Z",
+      "lastAttemptAtUtc": "2026-12-18T20:17:54.605Z",
+      "lastSuccessAtUtc": "2026-12-18T20:17:54.605Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -527,8 +546,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-18T19:17:56.212Z",
-      "lastSuccessAtUtc": "2026-12-18T19:17:56.212Z",
+      "lastAttemptAtUtc": "2026-12-18T20:17:54.605Z",
+      "lastSuccessAtUtc": "2026-12-18T20:17:54.605Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -540,12 +559,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-18T19:17:56.212Z",
+      "lastAttemptAtUtc": "2026-12-18T20:17:54.605Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 228
+      "consecutiveFailures": 229
     },
     {
       "sourceId": "roscosmos",
@@ -553,12 +572,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-18T19:17:56.212Z",
+      "lastAttemptAtUtc": "2026-12-18T20:17:54.605Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 228
+      "consecutiveFailures": 229
     },
     {
       "sourceId": "expace",
