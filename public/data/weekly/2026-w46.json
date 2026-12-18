@@ -3,7 +3,7 @@
   "fromDate": "2026-11-09",
   "toDate": "2026-11-15",
   "final": true,
-  "updatedAtUtc": "2026-12-18T02:43:48.421Z",
+  "updatedAtUtc": "2026-12-18T04:43:50.827Z",
   "launches": [
     {
       "id": "ef9850ad-1096-425b-9d27-f7bbd186e61a",
@@ -250,6 +250,30 @@
       ],
       "publishedDate": "2026-11-10",
       "firstSeenAtUtc": "2026-11-28T04:36:25.889Z"
+    },
+    {
+      "id": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-20261109.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-20261109.htm",
+      "title": "Rocket Lab SEC filing 8-K · 2026-11-09",
+      "sourceId": "rocket-lab-sec",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-11-09",
+      "firstSeenAtUtc": "2026-12-18T04:26:16.591Z"
+    },
+    {
+      "id": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm",
+      "title": "Rocket Lab SEC filing 10-Q · 2026-11-09",
+      "sourceId": "rocket-lab-sec",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-11-09",
+      "firstSeenAtUtc": "2026-12-18T04:26:16.591Z"
     },
     {
       "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts",

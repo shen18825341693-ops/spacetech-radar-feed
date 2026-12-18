@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-18T02:43:44.690Z",
-  "checkedAtUtc": "2026-12-18T02:43:44.690Z",
+  "generatedAtUtc": "2026-12-18T04:43:49.123Z",
+  "checkedAtUtc": "2026-12-18T04:43:49.123Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -281,6 +281,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/long-march-4b-unknown-payload"
+    },
+    {
+      "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+      "netUtc": "2026-12-27T00:00:00.000Z",
+      "windowStartUtc": "2026-12-27T00:00:00.000Z",
+      "windowEndUtc": "2026-12-27T04:00:00.000Z",
+      "precision": "hour",
+      "status": "tbc",
+      "vehicle": "Smart Dragon 3",
+      "mission": "Unknown Payload",
+      "missionType": "Unknown",
+      "orbit": "N/A",
+      "provider": "China Rocket Co. Ltd.",
+      "track": "national",
+      "pad": {
+        "name": "Rizhao offshore launch location",
+        "location": "Haiyang Oriental Spaceport",
+        "countryCode": "CN",
+        "lat": 35.391667,
+        "lon": 119.598667
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/smart-dragon-3-unknown-payload"
     },
     {
       "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
@@ -902,29 +925,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/epsilon-s-demo-flight"
-    },
-    {
-      "id": "d1a3807e-f304-467c-a095-e08b86924347",
-      "netUtc": "2027-02-15T00:00:00.000Z",
-      "windowStartUtc": "2027-02-15T00:00:00.000Z",
-      "windowEndUtc": "2027-02-15T00:00:00.000Z",
-      "precision": "day",
-      "status": "tbd",
-      "vehicle": "Firefly Alpha Block 2",
-      "mission": "QuickSounder",
-      "missionType": "Earth Science",
-      "orbit": "SSO",
-      "provider": "Firefly Aerospace",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 2W",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.7556,
-        "lon": -120.6224
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/firefly-alpha-block-2-quicksounder"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-18T02:43:48.421Z",
+  "updatedAtUtc": "2026-12-18T04:43:50.827Z",
   "launches": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -110,6 +110,18 @@
       "dateKind": "mission",
       "missionPhase": "planned",
       "firstSeenAtUtc": "2026-12-07T20:17:49.609Z"
+    },
+    {
+      "id": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm",
+      "title": "Rocket Lab SEC filing 8-K · 2026-12-17",
+      "sourceId": "rocket-lab-sec",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-12-17",
+      "firstSeenAtUtc": "2026-12-18T04:26:16.591Z"
     },
     {
       "id": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
@@ -364,6 +376,18 @@
       "dateKind": "mission",
       "missionPhase": "listed",
       "firstSeenAtUtc": "2026-12-12T05:17:52.682Z"
+    },
+    {
+      "id": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm",
+      "title": "Rocket Lab SEC filing 8-K · 2026-12-15",
+      "sourceId": "rocket-lab-sec",
+      "track": "commercial",
+      "entityIds": [
+        "rocket-lab"
+      ],
+      "publishedDate": "2026-12-15",
+      "firstSeenAtUtc": "2026-12-18T04:26:16.591Z"
     },
     {
       "id": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
