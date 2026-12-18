@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-18T06:44:18.218Z",
+  "updatedAtUtc": "2026-12-18T08:43:50.605Z",
   "launches": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -97,6 +97,30 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.cmse.gov.cn/xwzx/202612/t20261218_58008.html",
+      "url": "https://www.cmse.gov.cn/xwzx/202612/t20261218_58008.html",
+      "title": "行家小课堂丨在太空怎么“放卫星”？",
+      "sourceId": "cmsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-18T08:17:55.846Z"
+    },
+    {
+      "id": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
+      "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
+      "title": "Perseverance Update: The Martian Graffiti Artist",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-18T07:17:53.974Z"
+    },
     {
       "id": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
       "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
