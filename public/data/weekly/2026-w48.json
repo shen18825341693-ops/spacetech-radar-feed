@@ -3,7 +3,7 @@
   "fromDate": "2026-11-23",
   "toDate": "2026-11-29",
   "final": true,
-  "updatedAtUtc": "2026-12-18T22:43:51.949Z",
+  "updatedAtUtc": "2026-12-18T23:55:32.165Z",
   "launches": [
     {
       "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
@@ -632,7 +632,7 @@
     {
       "id": "https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026",
       "url": "https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026",
-      "title": "Arianespace to launch Europe’s Metop-SGB1 weather satellite aboard Ariane 6 on 17 December 2026",
+      "title": "Arianespace to launch Europe's Metop-SGB1 weather ...",
       "sourceId": "arianespace",
       "track": "national",
       "entityIds": [

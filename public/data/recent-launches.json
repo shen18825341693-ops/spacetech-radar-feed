@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-18T22:43:49.608Z",
-  "checkedAtUtc": "2026-12-18T22:43:49.608Z",
+  "generatedAtUtc": "2026-12-18T23:55:27.519Z",
+  "checkedAtUtc": "2026-12-18T23:55:27.519Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "e0a11eb1-0bda-4872-b36b-140247fd5c60",
-      "utc": "2026-11-18T22:51:00.000Z",
-      "outcome": "success",
-      "vehicle": "Long March 2D",
-      "mission": "Shijian 24",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "track": "national",
-      "pad": {
-        "id": 25,
-        "name": "Launch Complex 9",
-        "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 38.863128,
-        "lon": 111.589567
-      },
-      "url": "https://spacelaunchnow.me/launch/long-march-2d-shijian-24"
-    },
     {
       "id": "a2975167-7c6f-4403-99e1-b40df17c8140",
       "utc": "2026-11-20T11:59:00.000Z",

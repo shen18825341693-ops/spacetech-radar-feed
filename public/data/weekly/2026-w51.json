@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-18T22:43:51.949Z",
+  "updatedAtUtc": "2026-12-18T23:55:32.165Z",
   "launches": [
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
@@ -133,6 +133,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026",
+      "url": "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026",
+      "title": "Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026",
+      "sourceId": "arianespace",
+      "track": "national",
+      "entityIds": [
+        "arianespace"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-18T23:17:54.218Z"
+    },
     {
       "id": "https://www.spacex.com/launches/ussf494",
       "url": "https://www.spacex.com/launches/ussf494",
@@ -604,18 +616,6 @@
       ],
       "publishedDate": "2026-12-16",
       "firstSeenAtUtc": "2026-12-16T20:17:56.932Z"
-    },
-    {
-      "id": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt",
-      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt",
-      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-16",
-      "firstSeenAtUtc": "2026-12-16T17:17:51.943Z"
     }
   ]
 }
