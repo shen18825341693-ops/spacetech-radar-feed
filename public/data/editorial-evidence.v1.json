@@ -1,141 +1,224 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-18T15:17:55.993Z",
-  "newsCheckedAtUtc": "2026-12-18T15:17:55.993Z",
+  "generatedAtUtc": "2026-12-18T16:18:07.767Z",
+  "newsCheckedAtUtc": "2026-12-18T16:18:07.767Z",
   "cards": [
     {
       "sourceId": "nasa",
-      "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form",
-      "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash",
+      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
       "publishedDate": "2026-12-18",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-18T14:17:58.755Z",
+      "extractedAtUtc": "2026-12-18T16:18:07.767Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium.",
+          "text": "The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
-      "title": "Perseverance Update: The Martian Graffiti Artist",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice",
+      "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
       "publishedDate": "2026-12-18",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-18T07:17:53.974Z",
+      "extractedAtUtc": "2026-12-18T16:18:07.767Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "Written by Alex Jones, Ph.D. student at Imperial College London Dec.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth.",
+          "text": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
-      "title": "A Gold View of the Blue Planet",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee",
+      "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
       "publishedDate": "2026-12-18",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-18T06:17:51.850Z",
+      "extractedAtUtc": "2026-12-18T16:18:07.767Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+          "text": "John MatherNASA Goddard Space Flight Center The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE).",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&h=1998&fit=clip",
-          "label": "About half of Earth appears blue and decorated with clouds amid a black background in the natural-color photograph. A blurry section of a solar array cuts through the foreground.",
-          "kind": "photo",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_ir_20261109.jpg?w=2048&h=1898&fit=clip",
-          "label": "Earth appears as an orange circle decorated with wispy purple clouds in this infrared image. The solar array in the foreground appears yellow.",
-          "kind": "unclassified",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-mather.jpg?w=1014",
+          "label": "Diagram of large ground based telescopes with AO/extreme AO laser guide star on Earth.",
+          "kind": "illustration",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
-      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-      "publishedDate": "2026-12-17",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2",
+      "title": "LEAP: Legged Exploration Across the Plume",
+      "publishedDate": "2026-12-18",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-17T23:37:30.193Z",
+      "extractedAtUtc": "2026-12-18T16:18:07.767Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "21, live from the agency’s Johnson Space Center in Houston.",
+          "text": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "nasa",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles",
-      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-      "publishedDate": "2026-12-17",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie",
+      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+      "publishedDate": "2026-12-18",
       "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-17T23:17:57.061Z",
+      "extractedAtUtc": "2026-12-18T16:18:07.767Z",
       "verification": "publisher_extract_unverified",
       "facts": [
         {
-          "text": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "publishedDate": "2026-12-17",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-17T17:17:55.956Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities.",
+          "text": "Ge-Cheng ZhaCoflow Jet Aerospace Inc.",
           "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
         }
       ],
       "assets": [
         {
-          "url": "https://www.nasa.gov/wp-content/uploads/2024/01/nujoud-merancy-high-resolution.jpg?w=150&h=150&crop=1",
-          "label": "Nujoud Merancy",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png?w=1898",
+          "label": "Artist illustration depicting a futuristic concepts of Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+          "kind": "illustration",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts",
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "publishedDate": "2026-12-18",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-18T16:18:07.767Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048",
+          "label": "A collage of artist concepts highlighting the novel approaches proposed by the 2026 NIAC Phase 2 awardees for possible future missions.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2023/01/john-cavolowsky.jpg?w=150&h=150&crop=1",
+          "label": "Dr. John Cavolowsky",
           "kind": "unclassified",
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2",
+      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+      "publishedDate": "2026-12-18",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-18T16:18:07.767Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2",
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "publishedDate": "2026-12-18",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-18T16:18:07.767Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370",
+          "label": "Artist illustration depicting a futuristic concept of Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+          "kind": "illustration",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints",
+      "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+      "publishedDate": "2026-12-18",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-18T16:18:07.767Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle constraints.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-phase-2-labine.png?w=1114",
+          "label": "Artist rendidion of ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond Launch Vehicle Constraints",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance",
+      "title": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
+      "publishedDate": "2026-12-18",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-18T16:18:07.767Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Robert Hinshaw NASA Ames Research Center MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a reactive countermeasure to space radiation exposure enabling sustained human space exploration.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-hinshaw.png?w=1229",
+          "label": "Artist rendition of MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "esa",
@@ -152,7 +235,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "esa",
@@ -169,43 +252,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot",
-      "title": "Terra’s Parting Shot",
-      "publishedDate": "2026-12-17",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-17T17:17:55.956Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg?w=768&h=1400&fit=clip",
-          "label": "A natural-color satellite image of the Gulf Coast in 2000 from southern Texas to eastern Louisiana. Clouds cover most of the land, while the water offshore is mostly clear.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20261130.jpg?w=768&h=1400&fit=clip",
-          "label": "The same view of the Gulf Coast almost 27 years later. The scene is mostly cloud-free except over eastern Louisiana and areas just offshore.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg?w=768&h=1400&fit=clip",
-          "label": "A natural-color satellite image of the Gulf Coast in 2000 from southern Texas to eastern Louisiana. Clouds cover most of the land, while the water offshore is mostly clear.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "esa",
@@ -222,7 +269,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "esa",
@@ -239,7 +286,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "esa",
@@ -260,7 +307,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "esa",
@@ -281,7 +328,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "esa",
@@ -298,7 +345,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "esa",
@@ -315,7 +362,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "esa",
@@ -336,7 +383,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "esa",
@@ -357,7 +404,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "esa",
@@ -374,7 +421,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "esa",
@@ -391,7 +438,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "esa",
@@ -412,7 +459,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "esa",
@@ -429,7 +476,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     },
     {
       "sourceId": "esa",
@@ -446,7 +493,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T15:17:55.993Z"
+      "sourceCheckedAtUtc": "2026-12-18T16:18:07.767Z"
     }
   ],
   "diagnostics": [
@@ -456,12 +503,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-18T15:17:55.993Z",
+      "lastAttemptAtUtc": "2026-12-18T16:18:07.767Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 223
+      "consecutiveFailures": 224
     },
     {
       "sourceId": "spacex-investor",
@@ -469,12 +516,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-18T15:17:55.993Z",
+      "lastAttemptAtUtc": "2026-12-18T16:18:07.767Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 223
+      "consecutiveFailures": 224
     },
     {
       "sourceId": "spacex-sec",
@@ -482,8 +529,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-18T15:17:55.993Z",
-      "lastSuccessAtUtc": "2026-12-18T15:17:55.993Z",
+      "lastAttemptAtUtc": "2026-12-18T16:18:07.767Z",
+      "lastSuccessAtUtc": "2026-12-18T16:18:07.767Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -495,8 +542,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-18T15:17:55.993Z",
-      "lastSuccessAtUtc": "2026-12-18T15:17:55.993Z",
+      "lastAttemptAtUtc": "2026-12-18T16:18:07.767Z",
+      "lastSuccessAtUtc": "2026-12-18T16:18:07.767Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -508,12 +555,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-18T15:17:55.993Z",
+      "lastAttemptAtUtc": "2026-12-18T16:18:07.767Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 223
+      "consecutiveFailures": 224
     },
     {
       "sourceId": "roscosmos",
@@ -521,12 +568,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-18T15:17:55.993Z",
+      "lastAttemptAtUtc": "2026-12-18T16:18:07.767Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 223
+      "consecutiveFailures": 224
     },
     {
       "sourceId": "expace",
