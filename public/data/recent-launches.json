@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-18T16:43:46.794Z",
-  "checkedAtUtc": "2026-12-18T16:43:46.794Z",
+  "generatedAtUtc": "2026-12-18T18:43:50.286Z",
+  "checkedAtUtc": "2026-12-18T18:43:50.286Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -511,6 +511,24 @@
       "url": "https://spacelaunchnow.me/launch/kinetica-1-2-satellites"
     },
     {
+      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+      "utc": "2026-12-16T20:39:00.000Z",
+      "outcome": "success",
+      "vehicle": "Electron",
+      "mission": "Blizzard",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "id": 79,
+        "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+        "location": "Wallops Flight Facility, Virginia, USA",
+        "countryCode": "US",
+        "lat": 37.833262,
+        "lon": -75.488235
+      },
+      "url": "https://spacelaunchnow.me/launch/haste-blizzard"
+    },
+    {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "utc": "2026-12-17T06:19:16.000Z",
       "outcome": "success",
@@ -527,6 +545,24 @@
         "lon": -120.611
       },
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-491"
+    },
+    {
+      "id": "71b49ac5-941f-4804-9943-e9346877914a",
+      "utc": "2026-12-18T17:12:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 6A",
+      "mission": "Yaogan 50-05",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 200,
+        "name": "Launch Complex 9A",
+        "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 38.8583,
+        "lon": 111.5802
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-6a-yaogan-50-05"
     }
   ]
 }

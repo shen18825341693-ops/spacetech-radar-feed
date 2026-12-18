@@ -3,8 +3,26 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-18T16:43:49.591Z",
+  "updatedAtUtc": "2026-12-18T18:43:52.712Z",
   "launches": [
+    {
+      "id": "71b49ac5-941f-4804-9943-e9346877914a",
+      "utc": "2026-12-18T17:12:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 6A",
+      "mission": "Yaogan 50-05",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 200,
+        "name": "Launch Complex 9A",
+        "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 38.8583,
+        "lon": 111.5802
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-6a-yaogan-50-05"
+    },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "utc": "2026-12-17T06:19:16.000Z",
@@ -22,6 +40,24 @@
         "lon": -120.611
       },
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-491"
+    },
+    {
+      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+      "utc": "2026-12-16T20:39:00.000Z",
+      "outcome": "success",
+      "vehicle": "Electron",
+      "mission": "Blizzard",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "id": 79,
+        "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+        "location": "Wallops Flight Facility, Virginia, USA",
+        "countryCode": "US",
+        "lat": 37.833262,
+        "lon": -75.488235
+      },
+      "url": "https://spacelaunchnow.me/launch/haste-blizzard"
     },
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
@@ -97,6 +133,102 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-18T18:06:22.707Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
+      "title": "星河动力航天完成24亿元D轮融资",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-18T17:17:54.347Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
+      "title": "星河动力智神星一号可重复使用运载火箭一子级动力系统海上试车圆满成功",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-18T17:17:54.347Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
+      "title": "“希望”升空，喜迎商业航天开门红！谷神星一号海上发射圆满成功！",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-18T17:17:54.347Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
+      "title": "工艺革新，星河动力 CQ-50 发动机交付速度再提升",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-18T17:17:54.347Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
+      "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-18T17:17:54.347Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
+      "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-18T17:17:54.347Z"
+    },
+    {
+      "id": "https://science.nasa.gov/svs/eic-earth-science-technology-office",
+      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office",
+      "title": "EIC: Earth Science Technology Office",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-18T17:17:54.347Z"
+    },
     {
       "id": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash",
       "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash",
@@ -482,104 +614,6 @@
       ],
       "publishedDate": "2026-12-16",
       "firstSeenAtUtc": "2026-12-16T06:17:52.387Z"
-    },
-    {
-      "id": "https://www.cmse.gov.cn/xwzx/202612/t20261216_58003.html",
-      "url": "https://www.cmse.gov.cn/xwzx/202612/t20261216_58003.html",
-      "title": "今日太空实验室 | 新型离子液体推进技术完成首次在轨试验",
-      "sourceId": "cmsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": "2026-12-16",
-      "firstSeenAtUtc": "2026-12-16T06:17:52.387Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
-      "title": "我国成功发射卫星互联网低轨31组卫星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-16T06:17:52.387Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html",
-      "title": "我国成功发射中国移动03星、泰景六号卫星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-16T06:17:52.387Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
-      "title": "国家航天局迅速启动航天应急响应机制 全力保障甘肃会宁抗震救灾工作",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-16T06:17:52.387Z"
-    },
-    {
-      "id": "https://global.jaxa.jp/press/2026/12/20261216-1_e.html",
-      "url": "https://global.jaxa.jp/press/2026/12/20261216-1_e.html",
-      "title": "[release] Images captured by the Super Hi-Vision Camera onboard the Martian Moons eXploration (MMX) spacecraft",
-      "sourceId": "jaxa",
-      "track": "national",
-      "entityIds": [
-        "japan"
-      ],
-      "publishedDate": "2026-12-16",
-      "firstSeenAtUtc": "2026-12-16T03:18:00.730Z"
-    },
-    {
-      "id": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
-      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-16",
-      "firstSeenAtUtc": "2026-12-16T01:17:51.069Z"
-    },
-    {
-      "id": "https://www.spacex.com/launches/ussf491",
-      "url": "https://www.spacex.com/launches/ussf491",
-      "title": "USSF-491 Mission",
-      "sourceId": "spacex-missions",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-16",
-      "dateKind": "mission",
-      "missionPhase": "listed",
-      "firstSeenAtUtc": "2026-12-12T05:17:52.682Z"
-    },
-    {
-      "id": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm",
-      "title": "Rocket Lab SEC filing 8-K · 2026-12-15",
-      "sourceId": "rocket-lab-sec",
-      "track": "commercial",
-      "entityIds": [
-        "rocket-lab"
-      ],
-      "publishedDate": "2026-12-15",
-      "firstSeenAtUtc": "2026-12-18T04:26:16.591Z"
     }
   ]
 }
