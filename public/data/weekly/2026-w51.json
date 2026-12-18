@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-18T20:44:03.284Z",
+  "updatedAtUtc": "2026-12-18T22:43:51.949Z",
   "launches": [
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
@@ -133,6 +133,32 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.spacex.com/launches/ussf494",
+      "url": "https://www.spacex.com/launches/ussf494",
+      "title": "USSF-494 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-27",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-18T21:57:24.672Z"
+    },
+    {
+      "id": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-18T21:18:14.030Z"
+    },
     {
       "id": "https://www.nasa.gov/aeronautics/quantum-communications-first",
       "url": "https://www.nasa.gov/aeronautics/quantum-communications-first",
@@ -590,30 +616,6 @@
       ],
       "publishedDate": "2026-12-16",
       "firstSeenAtUtc": "2026-12-16T17:17:51.943Z"
-    },
-    {
-      "id": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star",
-      "title": "NASA’s Hubble Catches an Exploding Star",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-16",
-      "firstSeenAtUtc": "2026-12-16T14:17:51.949Z"
-    },
-    {
-      "id": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones",
-      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones",
-      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-16",
-      "firstSeenAtUtc": "2026-12-16T14:17:51.949Z"
     }
   ]
 }

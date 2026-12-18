@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-18T20:44:01.400Z",
-  "checkedAtUtc": "2026-12-18T20:44:01.400Z",
+  "generatedAtUtc": "2026-12-18T22:43:51.048Z",
+  "checkedAtUtc": "2026-12-18T22:43:51.048Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -28,6 +28,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-04"
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "netUtc": "2026-12-20T00:36:00.000Z",
+      "windowStartUtc": "2026-12-20T00:36:00.000Z",
+      "windowEndUtc": "2026-12-20T00:36:00.000Z",
+      "precision": "minute",
+      "status": "go",
+      "vehicle": "Ariane 62",
+      "mission": "Metop-SG B1",
+      "missionType": "Earth Science",
+      "orbit": "SSO",
+      "provider": "Arianespace",
+      "track": "national",
+      "pad": {
+        "name": "Ariane Launch Area 4",
+        "location": "Guiana Space Centre, French Guiana",
+        "countryCode": "GF",
+        "lat": 5.256319,
+        "lon": -52.786838
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/ariane-62-metop-sg-b1"
     },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -120,29 +143,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/kuaizhou-11-unknown-payload"
-    },
-    {
-      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "netUtc": "2026-12-22T01:45:00.000Z",
-      "windowStartUtc": "2026-12-22T01:45:00.000Z",
-      "windowEndUtc": "2026-12-22T01:45:00.000Z",
-      "precision": "minute",
-      "status": "go",
-      "vehicle": "Electron",
-      "mission": "LOXSAT 1",
-      "missionType": "Technology",
-      "orbit": "LEO",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.260881,
-        "lon": 177.865826
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/electron-loxsat-1"
     },
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -265,9 +265,9 @@
       "windowStartUtc": "2026-12-28T01:48:00.000Z",
       "windowEndUtc": "2026-12-28T05:48:00.000Z",
       "precision": "minute",
-      "status": "tbc",
+      "status": "go",
       "vehicle": "Falcon 9 Block 5",
-      "mission": "USSF-xxx (\"R-9\")",
+      "mission": "USSF-494",
       "missionType": "Government/Top Secret",
       "orbit": "LEO",
       "provider": "SpaceX",
@@ -280,7 +280,7 @@
         "lon": -120.611
       },
       "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-xxx-r-9"
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-494"
     },
     {
       "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
@@ -304,6 +304,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/long-march-12-satnet-leo-group-tbd"
+    },
+    {
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "Electron",
+      "mission": "LOXSAT 1",
+      "missionType": "Technology",
+      "orbit": "LEO",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "name": "Unknown Pad",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.260881,
+        "lon": 177.865826
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/electron-loxsat-1"
     },
     {
       "id": "9e27a1ed-e81a-4918-b32b-0380cf3a9f8f",
@@ -373,29 +396,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/electron-blacksky-gen-3-7"
-    },
-    {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Ariane 62",
-      "mission": "Metop-SG B1",
-      "missionType": "Earth Science",
-      "orbit": "SSO",
-      "provider": "Arianespace",
-      "track": "national",
-      "pad": {
-        "name": "Ariane Launch Area 4",
-        "location": "Guiana Space Centre, French Guiana",
-        "countryCode": "GF",
-        "lat": 5.256319,
-        "lon": -52.786838
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/ariane-62-metop-sg-b1"
     },
     {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
