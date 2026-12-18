@@ -1,8 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-18T05:18:54.573Z",
-  "newsCheckedAtUtc": "2026-12-18T05:18:54.573Z",
+  "generatedAtUtc": "2026-12-18T06:17:51.850Z",
+  "newsCheckedAtUtc": "2026-12-18T06:17:51.850Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
+      "title": "A Gold View of the Blue Planet",
+      "publishedDate": "2026-12-18",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-18T06:17:51.850Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&h=1998&fit=clip",
+          "label": "About half of Earth appears blue and decorated with clouds amid a black background in the natural-color photograph. A blurry section of a solar array cuts through the foreground.",
+          "kind": "photo",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_ir_20261109.jpg?w=2048&h=1898&fit=clip",
+          "label": "Earth appears as an orange circle decorated with wispy purple clouds in this infrared image. The solar array in the foreground appears yellow.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
@@ -22,7 +52,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "nasa",
@@ -43,7 +73,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "nasa",
@@ -67,7 +97,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "esa",
@@ -84,7 +114,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "esa",
@@ -101,7 +131,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "nasa",
@@ -137,7 +167,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "nasa",
@@ -158,7 +188,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "nasa",
@@ -179,35 +209,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "publishedDate": "2026-12-16",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-17T17:17:55.956Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150&h=150&fit=clip",
-          "label": "Full 8K resolution. Optimized for Earth Information Center display. Music credit:",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "esa",
@@ -224,7 +226,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "esa",
@@ -241,7 +243,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "esa",
@@ -262,7 +264,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "esa",
@@ -283,7 +285,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "esa",
@@ -300,7 +302,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "esa",
@@ -317,7 +319,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "esa",
@@ -338,7 +340,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "esa",
@@ -359,7 +361,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "esa",
@@ -376,7 +378,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "esa",
@@ -393,7 +395,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "esa",
@@ -414,7 +416,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "esa",
@@ -431,7 +433,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
       "sourceId": "esa",
@@ -448,7 +450,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T05:18:54.573Z"
+      "sourceCheckedAtUtc": "2026-12-18T06:17:51.850Z"
     }
   ],
   "diagnostics": [
@@ -458,12 +460,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-18T05:18:54.573Z",
+      "lastAttemptAtUtc": "2026-12-18T06:17:51.850Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 212
+      "consecutiveFailures": 213
     },
     {
       "sourceId": "spacex-investor",
@@ -471,12 +473,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-18T05:18:54.573Z",
+      "lastAttemptAtUtc": "2026-12-18T06:17:51.850Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 212
+      "consecutiveFailures": 213
     },
     {
       "sourceId": "spacex-sec",
@@ -484,8 +486,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-18T05:18:54.573Z",
-      "lastSuccessAtUtc": "2026-12-18T05:18:54.573Z",
+      "lastAttemptAtUtc": "2026-12-18T06:17:51.850Z",
+      "lastSuccessAtUtc": "2026-12-18T06:17:51.850Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -497,8 +499,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-18T05:18:54.573Z",
-      "lastSuccessAtUtc": "2026-12-18T05:18:54.573Z",
+      "lastAttemptAtUtc": "2026-12-18T06:17:51.850Z",
+      "lastSuccessAtUtc": "2026-12-18T06:17:51.850Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -510,12 +512,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-18T05:18:54.573Z",
+      "lastAttemptAtUtc": "2026-12-18T06:17:51.850Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 212
+      "consecutiveFailures": 213
     },
     {
       "sourceId": "roscosmos",
@@ -523,12 +525,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-18T05:18:54.573Z",
+      "lastAttemptAtUtc": "2026-12-18T06:17:51.850Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 212
+      "consecutiveFailures": 213
     },
     {
       "sourceId": "expace",
