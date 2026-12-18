@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-17T23:54:49.697Z",
+  "updatedAtUtc": "2026-12-18T00:44:10.859Z",
   "launches": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -97,6 +97,20 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.spacex.com/launches/sl-15-21",
+      "url": "https://www.spacex.com/launches/sl-15-21",
+      "title": "Starlink Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-18",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-07T20:17:49.609Z"
+    },
     {
       "id": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
       "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",

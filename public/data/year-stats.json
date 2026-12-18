@@ -1,13 +1,13 @@
 {
   "year": 2026,
-  "asOf": "2026-12-16",
-  "orbitalAttempts": 295,
-  "spacexAttempts": 135,
+  "asOf": "2026-12-17",
+  "orbitalAttempts": 296,
+  "spacexAttempts": 136,
   "chinaAttempts": 93,
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/",
-  "checkedAtUtc": "2026-12-17T23:54:32.653Z",
-  "status": "source_unchanged",
+  "checkedAtUtc": "2026-12-18T00:43:52.589Z",
+  "status": "updated",
   "sourceName": "Launch Library 2",
   "methodology": "Completed orbital attempts; SpaceX provider 121; China pad country CN; UTC cutoff, suborbital excluded.",
-  "recordsFetched": 302
+  "recordsFetched": 303
 }
