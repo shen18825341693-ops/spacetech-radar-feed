@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-18T13:24:36.710Z",
+  "updatedAtUtc": "2026-12-18T14:43:50.232Z",
   "launches": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -97,6 +97,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form",
+      "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form",
+      "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-18T14:17:58.755Z"
+    },
     {
       "id": "https://www.isro.gov.in/Final_Orbit_manoeuvring_of_NVS03_spacecraft.html",
       "url": "https://www.isro.gov.in/Final_Orbit_manoeuvring_of_NVS03_spacecraft.html",
@@ -568,18 +580,6 @@
       ],
       "publishedDate": "2026-12-14",
       "firstSeenAtUtc": "2026-12-14T11:17:49.181Z"
-    },
-    {
-      "id": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters",
-      "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters",
-      "title": "Record Heat in California’s Coastal Waters",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-14",
-      "firstSeenAtUtc": "2026-12-14T06:17:51.369Z"
     }
   ]
 }
