@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-19T20:43:47.910Z",
-  "checkedAtUtc": "2026-12-19T20:43:47.910Z",
+  "generatedAtUtc": "2026-12-19T22:43:53.305Z",
+  "checkedAtUtc": "2026-12-19T22:43:53.305Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -120,6 +120,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/kuaizhou-11-unknown-payload"
+    },
+    {
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "netUtc": "2026-12-22T01:45:00.000Z",
+      "windowStartUtc": "2026-12-22T01:45:00.000Z",
+      "windowEndUtc": "2026-12-22T01:45:00.000Z",
+      "precision": "minute",
+      "status": "go",
+      "vehicle": "Electron",
+      "mission": "LOX'd & Loaded (LOXSAT 1)",
+      "missionType": "Technology",
+      "orbit": "LEO",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "name": "Unknown Pad",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.260881,
+        "lon": 177.865826
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/electron-loxd-loaded-loxsat-1"
     },
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -281,52 +304,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/long-march-12-satnet-leo-group-tbd"
-    },
-    {
-      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Electron",
-      "mission": "LOXSAT 1",
-      "missionType": "Technology",
-      "orbit": "LEO",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.260881,
-        "lon": 177.865826
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/electron-loxsat-1"
-    },
-    {
-      "id": "9e27a1ed-e81a-4918-b32b-0380cf3a9f8f",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "year",
-      "status": "tbd",
-      "vehicle": "Mir",
-      "mission": "Demo Flight",
-      "missionType": "Test Flight",
-      "orbit": "LEO",
-      "provider": "Agency for Defense Development",
-      "track": "national",
-      "pad": {
-        "name": "ADD Offshore launch platform",
-        "location": "Sea Launch",
-        "countryCode": "KR",
-        "lat": 33.216667,
-        "lon": 126.366667
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/mir-demo-flight"
     },
     {
       "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",

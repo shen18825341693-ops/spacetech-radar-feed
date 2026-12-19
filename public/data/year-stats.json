@@ -5,7 +5,7 @@
   "spacexAttempts": 136,
   "chinaAttempts": 94,
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/",
-  "checkedAtUtc": "2026-12-19T20:43:39.342Z",
+  "checkedAtUtc": "2026-12-19T22:43:41.087Z",
   "status": "source_unchanged",
   "sourceName": "Launch Library 2",
   "methodology": "Completed orbital attempts; SpaceX provider 121; China pad country CN; UTC cutoff, suborbital excluded.",
