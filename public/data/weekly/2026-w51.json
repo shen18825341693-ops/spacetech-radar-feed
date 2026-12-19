@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-19T02:44:10.534Z",
+  "updatedAtUtc": "2026-12-19T04:43:55.312Z",
   "launches": [
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
@@ -133,6 +133,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
+      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-19",
+      "firstSeenAtUtc": "2026-12-19T04:17:57.456Z"
+    },
     {
       "id": "https://www.spacex.com/launches/lf-04",
       "url": "https://www.spacex.com/launches/lf-04",
@@ -606,18 +618,6 @@
       ],
       "publishedDate": "2026-12-17",
       "firstSeenAtUtc": "2026-12-17T11:17:50.297Z"
-    },
-    {
-      "id": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot",
-      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot",
-      "title": "Terra’s Parting Shot",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-17",
-      "firstSeenAtUtc": "2026-12-17T06:17:53.091Z"
     }
   ]
 }
