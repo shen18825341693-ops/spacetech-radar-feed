@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-18T23:55:32.165Z",
+  "updatedAtUtc": "2026-12-19T00:43:48.955Z",
   "launches": [
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
@@ -133,6 +133,44 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.spacex.com/launches/lf-04",
+      "url": "https://www.spacex.com/launches/lf-04",
+      "title": "LF-04 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-19",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-09T20:17:53.485Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-19T00:17:53.844Z"
+    },
+    {
+      "id": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-19T00:17:53.844Z"
+    },
     {
       "id": "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026",
       "url": "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026",
@@ -472,6 +510,18 @@
       "firstSeenAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
+      "id": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-14T14:17:54.929Z"
+    },
+    {
       "id": "https://www.spacex.com/launches/sl-15-21",
       "url": "https://www.spacex.com/launches/sl-15-21",
       "title": "Starlink Mission",
@@ -568,54 +618,6 @@
       ],
       "publishedDate": "2026-12-17",
       "firstSeenAtUtc": "2026-12-17T06:17:53.091Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827960/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827960/content.html",
-      "title": "国家太空领域“两个中心”挂牌运行",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-17T06:17:53.091Z"
-    },
-    {
-      "id": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
-      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-16",
-      "firstSeenAtUtc": "2026-12-17T00:17:54.222Z"
-    },
-    {
-      "id": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
-      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
-      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-16",
-      "firstSeenAtUtc": "2026-12-16T22:18:02.715Z"
-    },
-    {
-      "id": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
-      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-16",
-      "firstSeenAtUtc": "2026-12-16T20:17:56.932Z"
     }
   ]
 }
