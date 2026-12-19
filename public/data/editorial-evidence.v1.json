@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-19T05:18:06.999Z",
-  "newsCheckedAtUtc": "2026-12-19T05:18:06.999Z",
+  "generatedAtUtc": "2026-12-19T06:18:11.703Z",
+  "newsCheckedAtUtc": "2026-12-19T06:18:11.703Z",
   "cards": [
     {
       "sourceId": "nasa",
@@ -25,7 +25,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "esa",
@@ -46,7 +46,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "nasa",
@@ -65,7 +65,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "nasa",
@@ -86,7 +86,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "nasa",
@@ -122,7 +122,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "nasa",
@@ -162,7 +162,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "nasa",
@@ -183,7 +183,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "nasa",
@@ -208,24 +208,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2",
-      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "publishedDate": "2026-12-18",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-18T16:18:07.767Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "nasa",
@@ -249,7 +232,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "esa",
@@ -270,7 +253,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "esa",
@@ -287,7 +270,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "esa",
@@ -304,7 +287,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "esa",
@@ -321,7 +304,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "esa",
@@ -342,7 +325,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "esa",
@@ -363,7 +346,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "esa",
@@ -380,7 +363,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "esa",
@@ -397,7 +380,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "esa",
@@ -418,7 +401,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "esa",
@@ -439,7 +422,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "esa",
@@ -456,7 +439,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "esa",
@@ -473,7 +456,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "esa",
@@ -494,7 +477,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     },
     {
       "sourceId": "esa",
@@ -511,7 +494,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-19T05:18:06.999Z"
+      "sourceCheckedAtUtc": "2026-12-19T06:18:11.703Z"
     }
   ],
   "diagnostics": [
@@ -521,12 +504,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-19T05:18:06.999Z",
+      "lastAttemptAtUtc": "2026-12-19T06:18:11.703Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 240
+      "consecutiveFailures": 241
     },
     {
       "sourceId": "spacex-investor",
@@ -534,12 +517,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-19T05:18:06.999Z",
+      "lastAttemptAtUtc": "2026-12-19T06:18:11.703Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 240
+      "consecutiveFailures": 241
     },
     {
       "sourceId": "spacex-sec",
@@ -547,8 +530,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-19T05:18:06.999Z",
-      "lastSuccessAtUtc": "2026-12-19T05:18:06.999Z",
+      "lastAttemptAtUtc": "2026-12-19T06:18:11.703Z",
+      "lastSuccessAtUtc": "2026-12-19T06:18:11.703Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -560,8 +543,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-19T05:18:06.999Z",
-      "lastSuccessAtUtc": "2026-12-19T05:18:06.999Z",
+      "lastAttemptAtUtc": "2026-12-19T06:18:11.703Z",
+      "lastSuccessAtUtc": "2026-12-19T06:18:11.703Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -573,12 +556,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-19T05:18:06.999Z",
+      "lastAttemptAtUtc": "2026-12-19T06:18:11.703Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 240
+      "consecutiveFailures": 241
     },
     {
       "sourceId": "roscosmos",
@@ -586,12 +569,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-19T05:18:06.999Z",
+      "lastAttemptAtUtc": "2026-12-19T06:18:11.703Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 240
+      "consecutiveFailures": 241
     },
     {
       "sourceId": "expace",
