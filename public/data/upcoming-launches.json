@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-19T22:43:53.305Z",
-  "checkedAtUtc": "2026-12-19T22:43:53.305Z",
+  "generatedAtUtc": "2026-12-19T23:34:00.465Z",
+  "checkedAtUtc": "2026-12-19T23:34:00.465Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "netUtc": "2026-12-20T00:36:00.000Z",
-      "windowStartUtc": "2026-12-20T00:36:00.000Z",
-      "windowEndUtc": "2026-12-20T00:36:00.000Z",
-      "precision": "minute",
-      "status": "go",
-      "vehicle": "Ariane 62",
-      "mission": "Metop-SG B1",
-      "missionType": "Earth Science",
-      "orbit": "SSO",
-      "provider": "Arianespace",
-      "track": "national",
-      "pad": {
-        "name": "Ariane Launch Area 4",
-        "location": "Guiana Space Centre, French Guiana",
-        "countryCode": "GF",
-        "lat": 5.256319,
-        "lon": -52.786838
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/ariane-62-metop-sg-b1"
-    },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "netUtc": "2026-12-20T20:45:00.000Z",
@@ -120,6 +97,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/kuaizhou-11-unknown-payload"
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "netUtc": "2026-12-22T00:36:00.000Z",
+      "windowStartUtc": "2026-12-22T00:36:00.000Z",
+      "windowEndUtc": "2026-12-22T00:36:00.000Z",
+      "precision": "minute",
+      "status": "go",
+      "vehicle": "Ariane 62",
+      "mission": "Metop-SG B1",
+      "missionType": "Earth Science",
+      "orbit": "SSO",
+      "provider": "Arianespace",
+      "track": "national",
+      "pad": {
+        "name": "Ariane Launch Area 4",
+        "location": "Guiana Space Centre, French Guiana",
+        "countryCode": "GF",
+        "lat": 5.256319,
+        "lon": -52.786838
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/ariane-62-metop-sg-b1"
     },
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
