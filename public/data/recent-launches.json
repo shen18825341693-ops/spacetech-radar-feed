@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-19T16:43:52.421Z",
-  "checkedAtUtc": "2026-12-19T16:43:52.421Z",
+  "generatedAtUtc": "2026-12-19T18:43:52.809Z",
+  "checkedAtUtc": "2026-12-19T18:43:52.809Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -545,6 +545,24 @@
         "lon": 111.5802
       },
       "url": "https://spacelaunchnow.me/launch/long-march-6a-yaogan-50-05"
+    },
+    {
+      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+      "utc": "2026-12-19T11:18:00.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "Amazon Leo (LF-04)",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 80,
+        "name": "Space Launch Complex 40",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "countryCode": "US",
+        "lat": 28.56194122,
+        "lon": -80.57735736
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-04"
     }
   ]
 }

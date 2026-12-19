@@ -3,8 +3,26 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-19T16:43:55.190Z",
+  "updatedAtUtc": "2026-12-19T18:43:55.189Z",
   "launches": [
+    {
+      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+      "utc": "2026-12-19T11:18:00.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "Amazon Leo (LF-04)",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 80,
+        "name": "Space Launch Complex 40",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "countryCode": "US",
+        "lat": 28.56194122,
+        "lon": -80.57735736
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-04"
+    },
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
       "utc": "2026-12-18T17:12:00.000Z",

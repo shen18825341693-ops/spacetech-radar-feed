@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-19T16:43:53.409Z",
-  "checkedAtUtc": "2026-12-19T16:43:53.409Z",
+  "generatedAtUtc": "2026-12-19T18:43:53.622Z",
+  "checkedAtUtc": "2026-12-19T18:43:53.622Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-      "netUtc": "2026-12-19T11:18:00.000Z",
-      "windowStartUtc": "2026-12-19T08:54:00.000Z",
-      "windowEndUtc": "2026-12-19T11:18:00.000Z",
-      "precision": "minute",
-      "status": "in-flight",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "Amazon Leo (LF-04)",
-      "missionType": "Communications",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 40",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "countryCode": "US",
-        "lat": 28.56194122,
-        "lon": -80.57735736
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-04"
-    },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
       "netUtc": "2026-12-20T00:36:00.000Z",
@@ -559,6 +536,29 @@
       "url": "https://spacelaunchnow.me/launch/starship-starlink-group-30-1-starship-flight-17"
     },
     {
+      "id": "602dd99f-c8da-43cb-b984-424ce57a50de",
+      "netUtc": "2027-01-31T00:00:00.000Z",
+      "windowStartUtc": "2027-01-31T00:00:00.000Z",
+      "windowEndUtc": "2027-01-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "Amazon Leo (LF-06)",
+      "missionType": "Communications",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 40",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "countryCode": "US",
+        "lat": 28.56194122,
+        "lon": -80.57735736
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-06"
+    },
+    {
       "id": "de3d5d91-f115-4a86-b923-203a91a08735",
       "netUtc": "2027-01-31T00:00:00.000Z",
       "windowStartUtc": "2027-01-31T00:00:00.000Z",
@@ -641,11 +641,11 @@
       "provider": "SpaceX",
       "track": "commercial",
       "pad": {
-        "name": "Unknown Pad",
+        "name": "Space Launch Complex 40",
         "location": "Cape Canaveral SFS, FL, USA",
         "countryCode": "US",
-        "lat": 28.458,
-        "lon": -80.528
+        "lat": 28.56194122,
+        "lon": -80.57735736
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-05"
