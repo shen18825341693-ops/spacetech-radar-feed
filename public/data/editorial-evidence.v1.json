@@ -1,8 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-18T23:17:54.218Z",
-  "newsCheckedAtUtc": "2026-12-18T23:17:54.218Z",
+  "generatedAtUtc": "2026-12-19T00:17:53.844Z",
+  "newsCheckedAtUtc": "2026-12-19T00:17:53.844Z",
   "cards": [
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "publishedDate": "2026-12-18",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-19T00:17:53.844Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Only later did these clouds collapse to form their own stars.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "publishedDate": "2026-12-18",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-19T00:17:53.844Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg?w=2048",
+          "label": "Waxing gibbous moon.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
@@ -22,7 +62,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "nasa",
@@ -58,7 +98,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "nasa",
@@ -98,7 +138,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "nasa",
@@ -119,24 +159,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2",
-      "title": "LEAP: Legged Exploration Across the Plume",
-      "publishedDate": "2026-12-18",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-18T16:18:07.767Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "nasa",
@@ -160,7 +183,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "nasa",
@@ -185,7 +208,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "nasa",
@@ -202,7 +225,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "nasa",
@@ -226,7 +249,28 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+      "publishedDate": "2026-12-18",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-19T00:17:53.844Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "The launch of MetOp-SG-B1, scheduled on 18 December aboard Ariane 6 from Europe’s Spaceport in French Guiana, has been postponed.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The new launch date will be announced shortly.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "esa",
@@ -243,7 +287,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "esa",
@@ -260,7 +304,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "esa",
@@ -277,24 +321,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
-    },
-    {
-      "sourceId": "esa",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-      "publishedDate": "2026-12-14",
-      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
-      "extractedAtUtc": "2026-12-14T14:17:54.929Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Watch the MetOp-SG-B1 launch live on 18 December, with coverage beginning at 01:10 CET.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "esa",
@@ -315,7 +342,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "esa",
@@ -336,7 +363,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "esa",
@@ -353,7 +380,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "esa",
@@ -370,7 +397,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "esa",
@@ -391,7 +418,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "esa",
@@ -412,7 +439,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "esa",
@@ -429,7 +456,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "esa",
@@ -446,7 +473,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "esa",
@@ -467,7 +494,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     },
     {
       "sourceId": "esa",
@@ -484,24 +511,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
-    },
-    {
-      "sourceId": "esa",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
-      "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
-      "publishedDate": "2026-11-26",
-      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
-      "extractedAtUtc": "2026-12-18T00:17:56.925Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Join the European Space Agency and Gaia mission representatives on Wednesday 2 December for the unveiling of Gaia Data Release 4, the mission’s first principal data release.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-18T23:17:54.218Z"
+      "sourceCheckedAtUtc": "2026-12-19T00:17:53.844Z"
     }
   ],
   "diagnostics": [
@@ -511,12 +521,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-18T23:17:54.218Z",
+      "lastAttemptAtUtc": "2026-12-19T00:17:53.844Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 233
+      "consecutiveFailures": 234
     },
     {
       "sourceId": "spacex-investor",
@@ -524,12 +534,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-18T23:17:54.218Z",
+      "lastAttemptAtUtc": "2026-12-19T00:17:53.844Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 233
+      "consecutiveFailures": 234
     },
     {
       "sourceId": "spacex-sec",
@@ -537,8 +547,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-18T23:17:54.218Z",
-      "lastSuccessAtUtc": "2026-12-18T23:17:54.218Z",
+      "lastAttemptAtUtc": "2026-12-19T00:17:53.844Z",
+      "lastSuccessAtUtc": "2026-12-19T00:17:53.844Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -550,8 +560,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-18T23:17:54.218Z",
-      "lastSuccessAtUtc": "2026-12-18T23:17:54.218Z",
+      "lastAttemptAtUtc": "2026-12-19T00:17:53.844Z",
+      "lastSuccessAtUtc": "2026-12-19T00:17:53.844Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -563,12 +573,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-18T23:17:54.218Z",
+      "lastAttemptAtUtc": "2026-12-19T00:17:53.844Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 233
+      "consecutiveFailures": 234
     },
     {
       "sourceId": "roscosmos",
@@ -576,12 +586,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-18T23:17:54.218Z",
+      "lastAttemptAtUtc": "2026-12-19T00:17:53.844Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 233
+      "consecutiveFailures": 234
     },
     {
       "sourceId": "expace",
