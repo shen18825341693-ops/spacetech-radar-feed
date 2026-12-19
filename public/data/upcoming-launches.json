@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-19T12:47:37.089Z",
-  "checkedAtUtc": "2026-12-19T12:47:37.089Z",
+  "generatedAtUtc": "2026-12-19T14:43:56.580Z",
+  "checkedAtUtc": "2026-12-19T14:43:56.580Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -513,29 +513,6 @@
       "url": "https://spacelaunchnow.me/launch/electron-aspera"
     },
     {
-      "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
-      "netUtc": "2027-01-31T00:00:00.000Z",
-      "windowStartUtc": "2027-01-31T00:00:00.000Z",
-      "windowEndUtc": "2027-01-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Starship V3",
-      "mission": "Starlink Group 30-1 (Starship Flight 17)",
-      "missionType": "Communications",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Launch Complex 39A Starship Pad",
-        "location": "Kennedy Space Center, FL, USA",
-        "countryCode": "US",
-        "lat": 28.60822681,
-        "lon": -80.60428186
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/starship-starlink-group-30-1-starship-flight-17"
-    },
-    {
       "id": "5276b922-e440-466b-9b19-5851a2d67e75",
       "netUtc": "2027-01-31T00:00:00.000Z",
       "windowStartUtc": "2027-01-31T00:00:00.000Z",
@@ -557,6 +534,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-2-transport-layer-f"
+    },
+    {
+      "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+      "netUtc": "2027-01-31T00:00:00.000Z",
+      "windowStartUtc": "2027-01-31T00:00:00.000Z",
+      "windowEndUtc": "2027-01-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "Starship V3",
+      "mission": "Starlink Group 30-1 (Starship Flight 17)",
+      "missionType": "Communications",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Launch Complex 39A Starship Pad",
+        "location": "Kennedy Space Center, FL, USA",
+        "countryCode": "US",
+        "lat": 28.60822681,
+        "lon": -80.60428186
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/starship-starlink-group-30-1-starship-flight-17"
     },
     {
       "id": "de3d5d91-f115-4a86-b923-203a91a08735",
