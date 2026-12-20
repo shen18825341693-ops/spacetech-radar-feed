@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-19T23:34:01.510Z",
+  "updatedAtUtc": "2026-12-20T00:44:02.469Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -151,6 +151,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-20",
+      "firstSeenAtUtc": "2026-12-14T14:17:54.929Z"
+    },
     {
       "id": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
       "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
@@ -538,18 +550,6 @@
       ],
       "publishedDate": "2026-12-18",
       "firstSeenAtUtc": "2026-12-18T06:17:51.850Z"
-    },
-    {
-      "id": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-      "sourceId": "esa",
-      "track": "national",
-      "entityIds": [
-        "europe"
-      ],
-      "publishedDate": "2026-12-18",
-      "firstSeenAtUtc": "2026-12-14T14:17:54.929Z"
     },
     {
       "id": "https://www.spacex.com/launches/sl-15-21",
