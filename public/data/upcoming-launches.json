@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-20T12:53:21.808Z",
-  "checkedAtUtc": "2026-12-20T12:53:21.808Z",
+  "generatedAtUtc": "2026-12-20T14:43:47.436Z",
+  "checkedAtUtc": "2026-12-20T14:43:47.436Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -605,29 +605,6 @@
       "url": "https://spacelaunchnow.me/launch/sslv-aayulsat-1a-others"
     },
     {
-      "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
-      "netUtc": "2027-01-31T00:00:00.000Z",
-      "windowStartUtc": "2027-01-31T00:00:00.000Z",
-      "windowEndUtc": "2027-01-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "Amazon Leo (LF-05)",
-      "missionType": "Communications",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 40",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "countryCode": "US",
-        "lat": 28.56194122,
-        "lon": -80.57735736
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-05"
-    },
-    {
       "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
       "netUtc": "2027-01-31T00:00:00.000Z",
       "windowStartUtc": "2027-01-31T00:00:00.000Z",
@@ -649,6 +626,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-2-transport-layer-c"
+    },
+    {
+      "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+      "netUtc": "2027-01-31T00:00:00.000Z",
+      "windowStartUtc": "2027-01-31T00:00:00.000Z",
+      "windowEndUtc": "2027-01-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "Amazon Leo (LF-05)",
+      "missionType": "Communications",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 40",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "countryCode": "US",
+        "lat": 28.56194122,
+        "lon": -80.57735736
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-05"
     },
     {
       "id": "3ac1bd74-bf9a-4afe-ae00-3e1d180142dd",
