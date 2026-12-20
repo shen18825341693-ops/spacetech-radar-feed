@@ -3,7 +3,7 @@
   "fromDate": "2026-11-30",
   "toDate": "2026-12-06",
   "final": true,
-  "updatedAtUtc": "2026-12-20T16:43:46.575Z",
+  "updatedAtUtc": "2026-12-20T18:43:49.242Z",
   "launches": [
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -162,30 +162,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-06T11:17:49.670Z"
-    },
-    {
-      "id": "https://exolaunch.com/news_140",
-      "url": "https://exolaunch.com/news_140",
-      "title": "Skyroot and Exolaunch Announce Strategic Partnership Agreement",
-      "sourceId": "skyroot",
-      "track": "commercial",
-      "entityIds": [
-        "skyroot"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-06T04:01:03.959Z"
-    },
-    {
-      "id": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
-      "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
-      "title": "PM Modi Inaugurates Skyroot’s Infinity Campus",
-      "sourceId": "skyroot",
-      "track": "commercial",
-      "entityIds": [
-        "skyroot"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-06T04:01:03.959Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10820602/content.html",
@@ -598,6 +574,30 @@
       ],
       "publishedDate": "2026-12-01",
       "firstSeenAtUtc": "2026-12-01T10:32:24.518Z"
+    },
+    {
+      "id": "https://www.isaraerospace.com/press/isar-aerospace-inaugurates-series-production-and-unveils-reusable-super-heavy-launcher",
+      "url": "https://www.isaraerospace.com/press/isar-aerospace-inaugurates-series-production-and-unveils-reusable-super-heavy-launcher",
+      "title": "Isar Aerospace inaugurates series production and unveils reusable super heavy launcher",
+      "sourceId": "isar",
+      "track": "commercial",
+      "entityIds": [
+        "isar"
+      ],
+      "publishedDate": "2026-11-30",
+      "firstSeenAtUtc": "2026-12-01T02:20:34.675Z"
+    },
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold",
+      "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold",
+      "title": "Alpenglow Bathes Himalayas in Gold",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-11-30",
+      "firstSeenAtUtc": "2026-11-30T07:51:13.321Z"
     }
   ]
 }
