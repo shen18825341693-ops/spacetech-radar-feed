@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": false,
-  "updatedAtUtc": "2026-12-20T14:43:48.386Z",
+  "updatedAtUtc": "2026-12-20T16:43:46.575Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -151,6 +151,162 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.isro.gov.in/Aditya_L1_Mission_soliciting_proposals_for_the_fourth_AO_cycle_observations.html",
+      "url": "https://www.isro.gov.in/Aditya_L1_Mission_soliciting_proposals_for_the_fourth_AO_cycle_observations.html",
+      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the fourth AO cycle observations",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Atmospheric_Re_entry_of_LVM3_M5_Upper_Stage.html",
+      "url": "https://www.isro.gov.in/Atmospheric_Re_entry_of_LVM3_M5_Upper_Stage.html",
+      "title": "Atmospheric Re-entry of LVM3 M5 Upper Stage on 30 July 2026",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Crew_Module_Service_Module_Separation_Tests.html",
+      "url": "https://www.isro.gov.in/Crew_Module_Service_Module_Separation_Tests.html",
+      "title": "ISRO successfully completes Crew Module-Service Module Separation Tests for Gaganyaan Programme",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Cryogenic_engine_test_GSLV.html",
+      "url": "https://www.isro.gov.in/Cryogenic_engine_test_GSLV.html",
+      "title": "ISRO conducts flight acceptance test of Cryogenic engine for next GSLV mission",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Axiom04_mission_successfully_concluded_return_ISRO_Gaganyatri_ShubhanshuShukla.html",
+      "url": "https://www.isro.gov.in/Axiom04_mission_successfully_concluded_return_ISRO_Gaganyatri_ShubhanshuShukla.html",
+      "title": "Axiom-4 Mission: A saga of ~12 million kilometers and ~282 orbits aboard ISS",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Axiom4_Mission_Successful_completion_of_microgravity_experiments.html",
+      "url": "https://www.isro.gov.in/Axiom4_Mission_Successful_completion_of_microgravity_experiments.html",
+      "title": "Axiom-4 Mission: Successful completion of Microgravity experiments",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Axiom4_Successful_Undocking_of_Crew_Dragon_Spacecraft.html",
+      "url": "https://www.isro.gov.in/Axiom4_Successful_Undocking_of_Crew_Dragon_Spacecraft.html",
+      "title": "Axiom-4 Mission: Successful Undocking of Crew Dragon Spacecraft with Gaganyatri from ISS",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/brics_heads_of_Space_Agencies_2026.html",
+      "url": "https://www.isro.gov.in/brics_heads_of_Space_Agencies_2026.html",
+      "title": "BRICS Heads of Space Agencies 2026 Conclude Meeting in Bengaluru, Advancing Discussions on Remote Sensing Satellite Constellation and Space Sustainability",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/CabinetapprovesThirdLaunchPad.html",
+      "url": "https://www.isro.gov.in/CabinetapprovesThirdLaunchPad.html",
+      "title": "Cabinet approves the establishment of “Third Launch Pad”",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/CE20_Cryogenic_Engine_flight_acceptance_hot_test_successful_LVM3-M6_Mission.html",
+      "url": "https://www.isro.gov.in/CE20_Cryogenic_Engine_flight_acceptance_hot_test_successful_LVM3-M6_Mission.html",
+      "title": "ISRO successfully conducted the flight acceptance hot test of CE20 Cryogenic Engine for LVM3-M6 Mission",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/DrVNarayanan_Assumed_Charge_Secretary_DOS_Chairman_Space_Commission.html",
+      "url": "https://www.isro.gov.in/DrVNarayanan_Assumed_Charge_Secretary_DOS_Chairman_Space_Commission.html",
+      "title": "Dr. V. Narayanan Assumed Charge of Secretary, Department of Space and Chairman, Space Commission",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/First_private_orbital_launch_lifts_from_Sriharikota.html",
+      "url": "https://www.isro.gov.in/First_private_orbital_launch_lifts_from_Sriharikota.html",
+      "title": "First private orbital launch lifts off from Sriharikota",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Foundation_Stone_Laid_for_Launch_Pad_at_SSLV_Launch_Complex.html",
+      "url": "https://www.isro.gov.in/Foundation_Stone_Laid_for_Launch_Pad_at_SSLV_Launch_Complex.html",
+      "title": "Foundation Stone Laid for Launch Pad at SSLV Launch Complex (SLC), Kulasekarapattinam",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
+    },
     {
       "id": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
       "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
@@ -478,164 +634,6 @@
       ],
       "publishedDate": "2026-12-18",
       "firstSeenAtUtc": "2026-12-18T16:18:07.767Z"
-    },
-    {
-      "id": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form",
-      "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form",
-      "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-18",
-      "firstSeenAtUtc": "2026-12-18T14:17:58.755Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/Final_Orbit_manoeuvring_of_NVS03_spacecraft.html",
-      "url": "https://www.isro.gov.in/Final_Orbit_manoeuvring_of_NVS03_spacecraft.html",
-      "title": "Final Orbit manoeuvring of NVS-03 spacecraft",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-18T09:17:54.336Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/first_stage_of_Small_Satellite_Launch_vehicle.html",
-      "url": "https://www.isro.gov.in/first_stage_of_Small_Satellite_Launch_vehicle.html",
-      "title": "ISRO tests an improved version of the first stage of Small Satellite Launch vehicle (SSLV)",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-18T09:17:54.336Z"
-    },
-    {
-      "id": "https://www.cmse.gov.cn/xwzx/202612/t20261218_58008.html",
-      "url": "https://www.cmse.gov.cn/xwzx/202612/t20261218_58008.html",
-      "title": "行家小课堂丨在太空怎么“放卫星”？",
-      "sourceId": "cmsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": "2026-12-18",
-      "firstSeenAtUtc": "2026-12-18T08:17:55.846Z"
-    },
-    {
-      "id": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
-      "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
-      "title": "Perseverance Update: The Martian Graffiti Artist",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-18",
-      "firstSeenAtUtc": "2026-12-18T07:17:53.974Z"
-    },
-    {
-      "id": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
-      "title": "A Gold View of the Blue Planet",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-18",
-      "firstSeenAtUtc": "2026-12-18T06:17:51.850Z"
-    },
-    {
-      "id": "https://www.spacex.com/launches/sl-15-21",
-      "url": "https://www.spacex.com/launches/sl-15-21",
-      "title": "Starlink Mission",
-      "sourceId": "spacex-missions",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-18",
-      "dateKind": "mission",
-      "missionPhase": "planned",
-      "firstSeenAtUtc": "2026-12-07T20:17:49.609Z"
-    },
-    {
-      "id": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm",
-      "title": "Rocket Lab SEC filing 8-K · 2026-12-17",
-      "sourceId": "rocket-lab-sec",
-      "track": "commercial",
-      "entityIds": [
-        "rocket-lab"
-      ],
-      "publishedDate": "2026-12-17",
-      "firstSeenAtUtc": "2026-12-18T04:26:16.591Z"
-    },
-    {
-      "id": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
-      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
-      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-17",
-      "firstSeenAtUtc": "2026-12-17T23:37:30.193Z"
-    },
-    {
-      "id": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles",
-      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-17",
-      "firstSeenAtUtc": "2026-12-17T23:17:57.061Z"
-    },
-    {
-      "id": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
-      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-17",
-      "firstSeenAtUtc": "2026-12-17T17:17:55.956Z"
-    },
-    {
-      "id": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
-      "url": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
-      "title": "Key outcomes of the 353rd ESA Council meeting",
-      "sourceId": "esa",
-      "track": "national",
-      "entityIds": [
-        "europe"
-      ],
-      "publishedDate": "2026-12-17",
-      "firstSeenAtUtc": "2026-12-17T14:17:50.821Z"
-    },
-    {
-      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
-      "title": "Hera closes in on worldlet in motion",
-      "sourceId": "esa",
-      "track": "national",
-      "entityIds": [
-        "europe"
-      ],
-      "publishedDate": "2026-12-17",
-      "firstSeenAtUtc": "2026-12-17T11:17:50.297Z"
     }
   ]
 }
