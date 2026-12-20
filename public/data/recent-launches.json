@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-20T10:43:48.788Z",
-  "checkedAtUtc": "2026-12-20T10:43:48.788Z",
+  "generatedAtUtc": "2026-12-20T12:43:46.119Z",
+  "checkedAtUtc": "2026-12-20T12:43:46.119Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "a2975167-7c6f-4403-99e1-b40df17c8140",
-      "utc": "2026-11-20T11:59:00.000Z",
-      "outcome": "success",
-      "vehicle": "Long March 8A",
-      "mission": "SatNet LEO Group 30",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "track": "national",
-      "pad": {
-        "id": 218,
-        "name": "Commercial LC-1",
-        "location": "Wenchang Space Launch Site, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 19.597275,
-        "lon": 110.930753
-      },
-      "url": "https://spacelaunchnow.me/launch/long-march-8a-satnet-leo-group-30"
-    },
     {
       "id": "76617033-4dc0-4448-b50c-e5b0d5a18539",
       "utc": "2026-11-21T04:20:35.000Z",
