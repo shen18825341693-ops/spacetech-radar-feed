@@ -1,8 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-21T12:17:55.206Z",
-  "newsCheckedAtUtc": "2026-12-21T12:17:55.206Z",
+  "generatedAtUtc": "2026-12-21T13:17:54.014Z",
+  "newsCheckedAtUtc": "2026-12-21T13:17:54.014Z",
   "cards": [
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
+      "title": "New brain for Galileo",
+      "publishedDate": "2026-12-21",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-21T13:17:54.014Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Sixteen Galileo Second Generation satellites will join the current fleet in the coming years.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "They will deliver unprecedented positioning, navigation and timing capabilities thanks to an array of new features, including a new signal generator, the ‘brain' of the spacecraft.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
+    },
     {
       "sourceId": "esa",
       "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
@@ -22,7 +43,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "nasa",
@@ -46,7 +67,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "esa",
@@ -67,7 +88,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "nasa",
@@ -86,7 +107,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "nasa",
@@ -107,7 +128,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "nasa",
@@ -143,7 +164,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "nasa",
@@ -183,7 +204,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "nasa",
@@ -204,7 +225,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "esa",
@@ -221,7 +242,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "esa",
@@ -238,7 +259,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "esa",
@@ -255,7 +276,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "esa",
@@ -276,7 +297,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "esa",
@@ -297,7 +318,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "esa",
@@ -314,7 +335,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "esa",
@@ -331,7 +352,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "esa",
@@ -352,7 +373,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "esa",
@@ -373,7 +394,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "esa",
@@ -390,7 +411,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "esa",
@@ -407,7 +428,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
       "sourceId": "esa",
@@ -428,24 +449,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
-    },
-    {
-      "sourceId": "esa",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-5p/ozone-hole-one-of-the-largest-in-decades",
-      "title": "Ozone hole one of the largest in decades",
-      "publishedDate": "2026-11-26",
-      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
-      "extractedAtUtc": "2026-12-19T05:18:06.999Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "In contrast to the 2025 seasonal ozone hole above Antarctica, which was the fifth smallest since 1992, this year’s ozone hole ranks as one of the largest in 48 years.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T12:17:55.206Z"
+      "sourceCheckedAtUtc": "2026-12-21T13:17:54.014Z"
     }
   ],
   "diagnostics": [
@@ -455,12 +459,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-21T12:17:55.206Z",
+      "lastAttemptAtUtc": "2026-12-21T13:17:54.014Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 306
+      "consecutiveFailures": 307
     },
     {
       "sourceId": "spacex-investor",
@@ -468,12 +472,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-21T12:17:55.206Z",
+      "lastAttemptAtUtc": "2026-12-21T13:17:54.014Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 306
+      "consecutiveFailures": 307
     },
     {
       "sourceId": "spacex-sec",
@@ -481,8 +485,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-21T12:17:55.206Z",
-      "lastSuccessAtUtc": "2026-12-21T12:17:55.206Z",
+      "lastAttemptAtUtc": "2026-12-21T13:17:54.014Z",
+      "lastSuccessAtUtc": "2026-12-21T13:17:54.014Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -494,8 +498,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-21T12:17:55.206Z",
-      "lastSuccessAtUtc": "2026-12-21T12:17:55.206Z",
+      "lastAttemptAtUtc": "2026-12-21T13:17:54.014Z",
+      "lastSuccessAtUtc": "2026-12-21T13:17:54.014Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -507,12 +511,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-21T12:17:55.206Z",
+      "lastAttemptAtUtc": "2026-12-21T13:17:54.014Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 306
+      "consecutiveFailures": 307
     },
     {
       "sourceId": "roscosmos",
@@ -520,12 +524,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-21T12:17:55.206Z",
+      "lastAttemptAtUtc": "2026-12-21T13:17:54.014Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 306
+      "consecutiveFailures": 307
     },
     {
       "sourceId": "expace",
