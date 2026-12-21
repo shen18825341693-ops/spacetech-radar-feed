@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-21T12:43:49.903Z",
+  "updatedAtUtc": "2026-12-21T14:44:11.141Z",
   "launches": [
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -25,6 +25,30 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next",
+      "title": "Hera asteroid mission versus boulders: what next?",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-21",
+      "firstSeenAtUtc": "2026-12-21T14:17:55.782Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
+      "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
+      "title": "New brain for Galileo",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-21",
+      "firstSeenAtUtc": "2026-12-21T13:17:54.014Z"
+    },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
       "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
