@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-21T16:43:47.537Z",
-  "checkedAtUtc": "2026-12-21T16:43:47.537Z",
+  "generatedAtUtc": "2026-12-21T18:43:47.591Z",
+  "checkedAtUtc": "2026-12-21T18:43:47.591Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -31,7 +31,7 @@
     },
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "netUtc": "2026-12-21T21:01:35.000Z",
+      "netUtc": "2026-12-21T21:10:35.000Z",
       "windowStartUtc": "2026-12-21T21:00:00.000Z",
       "windowEndUtc": "2026-12-21T22:15:00.000Z",
       "precision": "second",
@@ -49,7 +49,7 @@
         "lat": 25.99677,
         "lon": -97.15799
       },
-      "webcastLive": false,
+      "webcastLive": true,
       "url": "https://spacelaunchnow.me/launch/starship-starlink-group-31-3-starship-flight-16"
     },
     {
