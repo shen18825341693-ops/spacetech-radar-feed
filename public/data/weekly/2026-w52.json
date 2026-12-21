@@ -1,0 +1,24 @@
+{
+  "week": "2026-w52",
+  "fromDate": "2026-12-21",
+  "toDate": "2026-12-27",
+  "final": false,
+  "updatedAtUtc": "2026-12-21T00:43:45.774Z",
+  "launches": [],
+  "news": [
+    {
+      "id": "https://www.spacex.com/launches/sl-15-19",
+      "url": "https://www.spacex.com/launches/sl-15-19",
+      "title": "Starlink Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-21",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-08T19:17:51.277Z"
+    }
+  ]
+}

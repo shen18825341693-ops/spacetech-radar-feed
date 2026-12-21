@@ -2,8 +2,8 @@
   "week": "2026-w51",
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
-  "final": false,
-  "updatedAtUtc": "2026-12-20T23:52:04.576Z",
+  "final": true,
+  "updatedAtUtc": "2026-12-21T00:43:45.774Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
