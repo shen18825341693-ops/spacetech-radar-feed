@@ -1,8 +1,53 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-21T20:17:55.960Z",
-  "newsCheckedAtUtc": "2026-12-21T20:17:55.960Z",
+  "generatedAtUtc": "2026-12-21T21:17:56.707Z",
+  "newsCheckedAtUtc": "2026-12-21T21:17:56.707Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science",
+      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+      "publishedDate": "2026-12-21",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-21T21:17:56.707Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel",
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "publishedDate": "2026-12-21",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-21T21:17:56.707Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/McGetchin_Discovery_Reenactment.png?w=150&h=150&fit=clip",
+          "label": "Black-and-white image of a textured, cratered surface. Two black arrows near the center point inward toward a small, dark, circular feature.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape",
@@ -22,7 +67,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "nasa",
@@ -39,7 +84,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "esa",
@@ -60,7 +105,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "esa",
@@ -81,7 +126,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "esa",
@@ -102,7 +147,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "nasa",
@@ -126,7 +171,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "esa",
@@ -147,7 +192,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "nasa",
@@ -166,64 +211,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "publishedDate": "2026-12-18",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-21T19:17:55.114Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first",
-      "title": "NASA Takes Quantum Communications to Skies",
-      "publishedDate": "2026-12-18",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-21T19:17:55.114Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048",
-          "label": "Small blue and white airplane with front propellers on the ground at the airport in Cleveland with clear blue skies and an orange cone in the background",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06766.jpg?w=2048",
-          "label": "Big, white, and metallic telescope pointing up at clear blue skies sitting next to smaller testing equipment lifted up by a blue forklift on the roof of a building",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06775.jpg?w=2048",
-          "label": "One person is sitting at a computer desk while another person stands and points at a television screen with testing information on it.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "esa",
@@ -240,7 +228,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "esa",
@@ -257,7 +245,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "esa",
@@ -274,7 +262,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "esa",
@@ -295,7 +283,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "esa",
@@ -316,7 +304,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "esa",
@@ -333,7 +321,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "esa",
@@ -350,7 +338,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "esa",
@@ -371,7 +359,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "esa",
@@ -392,7 +380,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "esa",
@@ -409,7 +397,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     },
     {
       "sourceId": "esa",
@@ -426,7 +414,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T20:17:55.960Z"
+      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
     }
   ],
   "diagnostics": [
@@ -436,12 +424,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-21T20:17:55.960Z",
+      "lastAttemptAtUtc": "2026-12-21T21:17:56.707Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 315
+      "consecutiveFailures": 316
     },
     {
       "sourceId": "spacex-investor",
@@ -449,12 +437,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-21T20:17:55.960Z",
+      "lastAttemptAtUtc": "2026-12-21T21:17:56.707Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 315
+      "consecutiveFailures": 316
     },
     {
       "sourceId": "spacex-sec",
@@ -462,8 +450,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-21T20:17:55.960Z",
-      "lastSuccessAtUtc": "2026-12-21T20:17:55.960Z",
+      "lastAttemptAtUtc": "2026-12-21T21:17:56.707Z",
+      "lastSuccessAtUtc": "2026-12-21T21:17:56.707Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -475,8 +463,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-21T20:17:55.960Z",
-      "lastSuccessAtUtc": "2026-12-21T20:17:55.960Z",
+      "lastAttemptAtUtc": "2026-12-21T21:17:56.707Z",
+      "lastSuccessAtUtc": "2026-12-21T21:17:56.707Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -488,12 +476,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-21T20:17:55.960Z",
+      "lastAttemptAtUtc": "2026-12-21T21:17:56.707Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 315
+      "consecutiveFailures": 316
     },
     {
       "sourceId": "roscosmos",
@@ -501,12 +489,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-21T20:17:55.960Z",
+      "lastAttemptAtUtc": "2026-12-21T21:17:56.707Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 315
+      "consecutiveFailures": 316
     },
     {
       "sourceId": "expace",
