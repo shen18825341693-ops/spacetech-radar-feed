@@ -3,8 +3,26 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-21T18:43:48.494Z",
+  "updatedAtUtc": "2026-12-21T20:44:08.924Z",
   "launches": [
+    {
+      "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+      "utc": "2026-12-21T18:37:00.000Z",
+      "outcome": "success",
+      "vehicle": "Kuaizhou 1A",
+      "mission": "CentiSpace-1 Group 07-01 & 02",
+      "provider": "ExPace",
+      "track": "national",
+      "pad": {
+        "id": 21,
+        "name": "Launch Area 95A",
+        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 40.969117,
+        "lon": 100.343333
+      },
+      "url": "https://spacelaunchnow.me/launch/kuaizhou-1a-centispace-1-group-07-01-02"
+    },
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
       "utc": "2026-12-21T00:46:00.000Z",

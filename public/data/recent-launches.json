@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-21T18:43:46.600Z",
-  "checkedAtUtc": "2026-12-21T18:43:46.600Z",
+  "generatedAtUtc": "2026-12-21T20:43:59.581Z",
+  "checkedAtUtc": "2026-12-21T20:43:59.581Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -545,6 +545,24 @@
         "lon": 110.930753
       },
       "url": "https://spacelaunchnow.me/launch/long-march-8a-satnet-leo-group-32"
+    },
+    {
+      "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+      "utc": "2026-12-21T18:37:00.000Z",
+      "outcome": "success",
+      "vehicle": "Kuaizhou 1A",
+      "mission": "CentiSpace-1 Group 07-01 & 02",
+      "provider": "ExPace",
+      "track": "national",
+      "pad": {
+        "id": 21,
+        "name": "Launch Area 95A",
+        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 40.969117,
+        "lon": 100.343333
+      },
+      "url": "https://spacelaunchnow.me/launch/kuaizhou-1a-centispace-1-group-07-01-02"
     }
   ]
 }
