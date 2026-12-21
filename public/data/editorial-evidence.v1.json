@@ -1,8 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-21T22:18:09.789Z",
-  "newsCheckedAtUtc": "2026-12-21T22:18:09.789Z",
+  "generatedAtUtc": "2026-12-21T22:38:15.792Z",
+  "newsCheckedAtUtc": "2026-12-21T22:38:15.792Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "publishedDate": "2026-12-21",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-21T22:38:15.792Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
+          "label": "NASA insignia.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers",
@@ -18,7 +42,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "nasa",
@@ -39,7 +63,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "nasa",
@@ -63,7 +87,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "nasa",
@@ -84,7 +108,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "nasa",
@@ -101,7 +125,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "esa",
@@ -122,7 +146,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "esa",
@@ -143,7 +167,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "esa",
@@ -164,7 +188,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "esa",
@@ -185,7 +209,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "esa",
@@ -202,7 +226,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "esa",
@@ -219,7 +243,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "esa",
@@ -236,7 +260,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "esa",
@@ -257,7 +281,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "esa",
@@ -278,7 +302,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "esa",
@@ -295,7 +319,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "esa",
@@ -312,7 +336,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "esa",
@@ -333,7 +357,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "esa",
@@ -354,7 +378,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "esa",
@@ -371,7 +395,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     },
     {
       "sourceId": "esa",
@@ -388,7 +412,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:38:15.792Z"
     }
   ],
   "diagnostics": [
@@ -398,12 +422,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-21T22:18:09.789Z",
+      "lastAttemptAtUtc": "2026-12-21T22:38:15.792Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 317
+      "consecutiveFailures": 318
     },
     {
       "sourceId": "spacex-investor",
@@ -411,12 +435,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-21T22:18:09.789Z",
+      "lastAttemptAtUtc": "2026-12-21T22:38:15.792Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 317
+      "consecutiveFailures": 318
     },
     {
       "sourceId": "spacex-sec",
@@ -424,8 +448,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-21T22:18:09.789Z",
-      "lastSuccessAtUtc": "2026-12-21T22:18:09.789Z",
+      "lastAttemptAtUtc": "2026-12-21T22:38:15.792Z",
+      "lastSuccessAtUtc": "2026-12-21T22:38:15.792Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -437,8 +461,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-21T22:18:09.789Z",
-      "lastSuccessAtUtc": "2026-12-21T22:18:09.789Z",
+      "lastAttemptAtUtc": "2026-12-21T22:38:15.792Z",
+      "lastSuccessAtUtc": "2026-12-21T22:38:15.792Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -450,12 +474,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-21T22:18:09.789Z",
+      "lastAttemptAtUtc": "2026-12-21T22:38:15.792Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 317
+      "consecutiveFailures": 318
     },
     {
       "sourceId": "roscosmos",
@@ -463,12 +487,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-21T22:18:09.789Z",
+      "lastAttemptAtUtc": "2026-12-21T22:38:15.792Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 317
+      "consecutiveFailures": 318
     },
     {
       "sourceId": "expace",
