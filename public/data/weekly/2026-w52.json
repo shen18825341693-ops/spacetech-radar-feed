@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-21T16:16:37.946Z",
+  "updatedAtUtc": "2026-12-21T16:43:48.479Z",
   "launches": [
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -25,6 +25,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior",
+      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-21",
+      "firstSeenAtUtc": "2026-12-21T16:17:53.256Z"
+    },
     {
       "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next",
       "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next",
