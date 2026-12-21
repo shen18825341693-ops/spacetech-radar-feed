@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-21T00:43:44.143Z",
-  "checkedAtUtc": "2026-12-21T00:43:44.143Z",
+  "generatedAtUtc": "2026-12-21T02:43:50.253Z",
+  "checkedAtUtc": "2026-12-21T02:43:50.253Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -545,6 +545,24 @@
         "lon": -80.57735736
       },
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-04"
+    },
+    {
+      "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+      "utc": "2026-12-21T00:46:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 8A",
+      "mission": "SatNet LEO Group 32",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 218,
+        "name": "Commercial LC-1",
+        "location": "Wenchang Space Launch Site, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 19.597275,
+        "lon": 110.930753
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-8a-satnet-leo-group-32"
     }
   ]
 }

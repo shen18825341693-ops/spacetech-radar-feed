@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-21T00:43:44.983Z",
-  "checkedAtUtc": "2026-12-21T00:43:44.983Z",
+  "generatedAtUtc": "2026-12-21T02:43:51.196Z",
+  "checkedAtUtc": "2026-12-21T02:43:51.196Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
-      "netUtc": "2026-12-21T00:40:00.000Z",
-      "windowStartUtc": "2026-12-21T00:35:00.000Z",
-      "windowEndUtc": "2026-12-21T01:00:00.000Z",
-      "precision": "hour",
-      "status": "go",
-      "vehicle": "Long March 8A",
-      "mission": "SatNet LEO Group TBD?",
-      "missionType": "Communications",
-      "orbit": "LEO",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "track": "national",
-      "pad": {
-        "name": "Commercial LC-1",
-        "location": "Wenchang Space Launch Site, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 19.597275,
-        "lon": 110.930753
-      },
-      "webcastLive": true,
-      "url": "https://spacelaunchnow.me/launch/long-march-8a-satnet-leo-group-tbd"
-    },
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
       "netUtc": "2026-12-21T18:35:00.000Z",
@@ -100,9 +77,9 @@
     },
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "netUtc": "2026-12-22T01:45:00.000Z",
-      "windowStartUtc": "2026-12-22T01:45:00.000Z",
-      "windowEndUtc": "2026-12-22T01:45:00.000Z",
+      "netUtc": "2026-12-23T01:45:00.000Z",
+      "windowStartUtc": "2026-12-23T01:45:00.000Z",
+      "windowEndUtc": "2026-12-23T01:45:00.000Z",
       "precision": "minute",
       "status": "go",
       "vehicle": "Electron",
