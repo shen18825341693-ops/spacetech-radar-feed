@@ -1,8 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-21T21:17:56.707Z",
-  "newsCheckedAtUtc": "2026-12-21T21:17:56.707Z",
+  "generatedAtUtc": "2026-12-21T22:18:09.789Z",
+  "newsCheckedAtUtc": "2026-12-21T22:18:09.789Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers",
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "publishedDate": "2026-12-21",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-21T22:18:09.789Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science",
@@ -22,7 +39,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "nasa",
@@ -46,7 +63,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "nasa",
@@ -67,7 +84,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "nasa",
@@ -84,7 +101,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "esa",
@@ -105,7 +122,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "esa",
@@ -126,7 +143,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "esa",
@@ -147,31 +164,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "publishedDate": "2026-12-19",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-21T19:17:55.114Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg?w=1365",
-          "label": "Tilt-Wing Test Rig (TWTR) in the 14- by 22-Foot Subsonic Tunnel.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "esa",
@@ -192,26 +185,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships",
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "publishedDate": "2026-12-18",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-21T19:17:55.114Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [],
-      "assets": [
-        {
-          "url": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg?w=2048",
-          "label": "Waxing gibbous moon.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "esa",
@@ -228,7 +202,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "esa",
@@ -245,7 +219,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "esa",
@@ -262,7 +236,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "esa",
@@ -283,7 +257,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "esa",
@@ -304,7 +278,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "esa",
@@ -321,7 +295,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "esa",
@@ -338,7 +312,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "esa",
@@ -359,7 +333,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "esa",
@@ -380,7 +354,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "esa",
@@ -397,7 +371,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     },
     {
       "sourceId": "esa",
@@ -414,7 +388,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-21T21:17:56.707Z"
+      "sourceCheckedAtUtc": "2026-12-21T22:18:09.789Z"
     }
   ],
   "diagnostics": [
@@ -424,12 +398,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-21T21:17:56.707Z",
+      "lastAttemptAtUtc": "2026-12-21T22:18:09.789Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 316
+      "consecutiveFailures": 317
     },
     {
       "sourceId": "spacex-investor",
@@ -437,12 +411,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-21T21:17:56.707Z",
+      "lastAttemptAtUtc": "2026-12-21T22:18:09.789Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 316
+      "consecutiveFailures": 317
     },
     {
       "sourceId": "spacex-sec",
@@ -450,8 +424,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-21T21:17:56.707Z",
-      "lastSuccessAtUtc": "2026-12-21T21:17:56.707Z",
+      "lastAttemptAtUtc": "2026-12-21T22:18:09.789Z",
+      "lastSuccessAtUtc": "2026-12-21T22:18:09.789Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -463,8 +437,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-21T21:17:56.707Z",
-      "lastSuccessAtUtc": "2026-12-21T21:17:56.707Z",
+      "lastAttemptAtUtc": "2026-12-21T22:18:09.789Z",
+      "lastSuccessAtUtc": "2026-12-21T22:18:09.789Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -476,12 +450,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-21T21:17:56.707Z",
+      "lastAttemptAtUtc": "2026-12-21T22:18:09.789Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 316
+      "consecutiveFailures": 317
     },
     {
       "sourceId": "roscosmos",
@@ -489,12 +463,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-21T21:17:56.707Z",
+      "lastAttemptAtUtc": "2026-12-21T22:18:09.789Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 316
+      "consecutiveFailures": 317
     },
     {
       "sourceId": "expace",
