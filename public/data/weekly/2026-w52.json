@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-21T04:43:49.283Z",
+  "updatedAtUtc": "2026-12-21T06:21:42.037Z",
   "launches": [
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -25,6 +25,138 @@
     }
   ],
   "news": [
+    {
+      "id": "https://global.jaxa.jp/press/2026/12/20261221-1_e.html",
+      "url": "https://global.jaxa.jp/press/2026/12/20261221-1_e.html",
+      "title": "[release] Scientific Findings from the Smart Lander for Investigating Moon (SLIM) Published in Science and Science Advances (Japanese Only)",
+      "sourceId": "jaxa",
+      "track": "national",
+      "entityIds": [
+        "japan"
+      ],
+      "publishedDate": "2026-12-21",
+      "firstSeenAtUtc": "2026-12-21T06:18:12.700Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10821300/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10821300/content.html",
+      "title": "国家航天局展台亮相第十六届中国航展",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-21T05:36:46.074Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822459/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822459/content.html",
+      "title": "第十六届中国航展在广东珠海开幕",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-21T05:36:46.074Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
+      "title": "我国成功发射遥感五十六号22-27星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-21T05:36:46.074Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
+      "title": "我国成功发射高分七号02卫星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-21T05:36:46.074Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
+      "title": "国家航天局迅速启动航天应急响应机制 全力保障甘肃会宁抗震救灾工作",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-21T05:36:46.074Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/AdityaL1_first_AO_cycle.html",
+      "url": "https://www.isro.gov.in/AdityaL1_first_AO_cycle.html",
+      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the first AO cycle observations",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-21T05:17:56.071Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/AdityaL1_Mission_Announcement_of_opportunity.html",
+      "url": "https://www.isro.gov.in/AdityaL1_Mission_Announcement_of_opportunity.html",
+      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the third AO cycle observations",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-21T05:17:56.071Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/AdityaL1_second_cycle_AO.html",
+      "url": "https://www.isro.gov.in/AdityaL1_second_cycle_AO.html",
+      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the second AO cycle observations",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-21T05:17:56.071Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Ax-04_MissionUpdates_13062025.html",
+      "url": "https://www.isro.gov.in/Ax-04_MissionUpdates_13062025.html",
+      "title": "Ax-04 Mission Updates",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-21T05:17:56.071Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Ax-04_MissionUpdates_14062025.html",
+      "url": "https://www.isro.gov.in/Ax-04_MissionUpdates_14062025.html",
+      "title": "Ax-04 Mission Press Update",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-21T05:17:56.071Z"
+    },
     {
       "id": "https://www.spacex.com/launches/sl-15-19",
       "url": "https://www.spacex.com/launches/sl-15-19",
