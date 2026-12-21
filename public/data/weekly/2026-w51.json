@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": true,
-  "updatedAtUtc": "2026-12-21T06:43:50.198Z",
+  "updatedAtUtc": "2026-12-21T08:43:47.890Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -456,78 +456,6 @@
       "firstSeenAtUtc": "2026-12-18T18:06:22.707Z"
     },
     {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
-      "title": "星河动力航天完成24亿元D轮融资",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-18T17:17:54.347Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
-      "title": "星河动力智神星一号可重复使用运载火箭一子级动力系统海上试车圆满成功",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-18T17:17:54.347Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
-      "title": "“希望”升空，喜迎商业航天开门红！谷神星一号海上发射圆满成功！",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-18T17:17:54.347Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
-      "title": "工艺革新，星河动力 CQ-50 发动机交付速度再提升",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-18T17:17:54.347Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-18T17:17:54.347Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
-      "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-18T17:17:54.347Z"
-    },
-    {
       "id": "https://science.nasa.gov/svs/eic-earth-science-technology-office",
       "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office",
       "title": "EIC: Earth Science Technology Office",
@@ -634,6 +562,78 @@
       ],
       "publishedDate": "2026-12-18",
       "firstSeenAtUtc": "2026-12-18T16:18:07.767Z"
+    },
+    {
+      "id": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints",
+      "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-18T16:18:07.767Z"
+    },
+    {
+      "id": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance",
+      "url": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance",
+      "title": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-18T16:18:07.767Z"
+    },
+    {
+      "id": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form",
+      "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form",
+      "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-18T14:17:58.755Z"
+    },
+    {
+      "id": "https://www.cmse.gov.cn/xwzx/202612/t20261218_58008.html",
+      "url": "https://www.cmse.gov.cn/xwzx/202612/t20261218_58008.html",
+      "title": "行家小课堂丨在太空怎么“放卫星”？",
+      "sourceId": "cmsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-18T08:17:55.846Z"
+    },
+    {
+      "id": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
+      "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
+      "title": "Perseverance Update: The Martian Graffiti Artist",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-18T07:17:53.974Z"
+    },
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
+      "title": "A Gold View of the Blue Planet",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-18",
+      "firstSeenAtUtc": "2026-12-18T06:17:51.850Z"
     }
   ]
 }
