@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-22T21:41:32.042Z",
+  "updatedAtUtc": "2026-12-22T22:43:45.417Z",
   "launches": [
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -61,6 +61,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-22",
+      "firstSeenAtUtc": "2026-12-22T22:18:06.976Z"
+    },
     {
       "id": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
       "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
@@ -470,6 +482,20 @@
       "firstSeenAtUtc": "2026-12-22T05:17:55.947Z"
     },
     {
+      "id": "https://www.spacex.com/launches/starship-flight-16",
+      "url": "https://www.spacex.com/launches/starship-flight-16",
+      "title": "Starship Flight 16",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-21",
+      "dateKind": "mission",
+      "missionPhase": "listed",
+      "firstSeenAtUtc": "2026-12-22T22:18:06.976Z"
+    },
+    {
       "id": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
       "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
       "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
@@ -516,30 +542,6 @@
       ],
       "publishedDate": "2026-12-21",
       "firstSeenAtUtc": "2026-12-21T21:17:56.707Z"
-    },
-    {
-      "id": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel",
-      "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel",
-      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-21",
-      "firstSeenAtUtc": "2026-12-21T21:17:56.707Z"
-    },
-    {
-      "id": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape",
-      "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape",
-      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-21",
-      "firstSeenAtUtc": "2026-12-21T17:17:55.915Z"
     }
   ]
 }
