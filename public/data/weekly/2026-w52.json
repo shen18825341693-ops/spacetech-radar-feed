@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-22T14:43:51.745Z",
+  "updatedAtUtc": "2026-12-22T16:11:31.548Z",
   "launches": [
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
@@ -43,6 +43,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
+      "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
+      "title": "PM Modi Inaugurates Skyroot’s Infinity Campus",
+      "sourceId": "skyroot",
+      "track": "commercial",
+      "entityIds": [
+        "skyroot"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T15:17:55.931Z"
+    },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
       "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
@@ -426,18 +438,6 @@
       ],
       "publishedDate": "2026-12-22",
       "firstSeenAtUtc": "2026-12-22T05:17:55.947Z"
-    },
-    {
-      "id": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
-      "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
-      "title": "PM Modi Inaugurates Skyroot’s Infinity Campus",
-      "sourceId": "skyroot",
-      "track": "commercial",
-      "entityIds": [
-        "skyroot"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T00:18:19.443Z"
     },
     {
       "id": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
