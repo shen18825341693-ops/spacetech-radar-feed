@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-22T02:43:48.064Z",
-  "checkedAtUtc": "2026-12-22T02:43:48.064Z",
+  "generatedAtUtc": "2026-12-22T04:43:47.276Z",
+  "checkedAtUtc": "2026-12-22T04:43:47.276Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -97,6 +97,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/long-march-2c-unknown-payload"
+    },
+    {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "netUtc": "2026-12-26T05:15:00.000Z",
+      "windowStartUtc": "2026-12-26T05:15:00.000Z",
+      "windowEndUtc": "2026-12-26T15:00:00.000Z",
+      "precision": "hour",
+      "status": "tbc",
+      "vehicle": "Electron",
+      "mission": "BlackSky Gen-3 7",
+      "missionType": "Earth Science",
+      "orbit": "LEO",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "name": "Unknown Pad",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.260881,
+        "lon": 177.865826
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/electron-blacksky-gen-3-7"
     },
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -258,29 +281,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/long-march-12a-flight-2"
-    },
-    {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "quarter",
-      "status": "tbd",
-      "vehicle": "Electron",
-      "mission": "BlackSky Gen-3 7",
-      "missionType": "Earth Science",
-      "orbit": "LEO",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.260881,
-        "lon": 177.865826
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/electron-blacksky-gen-3-7"
     },
     {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
