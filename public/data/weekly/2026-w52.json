@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-21T23:16:36.871Z",
+  "updatedAtUtc": "2026-12-22T00:43:51.023Z",
   "launches": [
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
@@ -43,6 +43,30 @@
     }
   ],
   "news": [
+    {
+      "id": "https://exolaunch.com/news_140",
+      "url": "https://exolaunch.com/news_140",
+      "title": "Skyroot and Exolaunch Announce Strategic Partnership Agreement",
+      "sourceId": "skyroot",
+      "track": "commercial",
+      "entityIds": [
+        "skyroot"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T00:18:19.443Z"
+    },
+    {
+      "id": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
+      "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
+      "title": "PM Modi Inaugurates Skyroot’s Infinity Campus",
+      "sourceId": "skyroot",
+      "track": "commercial",
+      "entityIds": [
+        "skyroot"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T00:18:19.443Z"
+    },
     {
       "id": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development",
       "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development",
@@ -414,6 +438,18 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-21T05:17:56.071Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-21",
+      "firstSeenAtUtc": "2026-12-14T14:17:54.929Z"
     },
     {
       "id": "https://www.spacex.com/launches/sl-15-19",
