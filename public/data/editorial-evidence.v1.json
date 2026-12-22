@@ -1,8 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-22T22:18:06.976Z",
-  "newsCheckedAtUtc": "2026-12-22T22:18:06.976Z",
+  "generatedAtUtc": "2026-12-22T23:17:53.619Z",
+  "newsCheckedAtUtc": "2026-12-22T23:17:53.619Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "publishedDate": "2026-12-22",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-22T23:17:53.619Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The agency is targeting no earlier than 6 a.m.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
@@ -22,7 +43,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "nasa",
@@ -39,7 +60,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "esa",
@@ -56,7 +77,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "esa",
@@ -77,7 +98,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "nasa",
@@ -98,7 +119,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "nasa",
@@ -122,7 +143,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "nasa",
@@ -139,7 +160,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "nasa",
@@ -163,7 +184,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "esa",
@@ -184,7 +205,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "esa",
@@ -205,7 +226,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "esa",
@@ -222,7 +243,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "esa",
@@ -243,7 +264,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "esa",
@@ -260,7 +281,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "esa",
@@ -277,7 +298,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "esa",
@@ -294,7 +315,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "esa",
@@ -315,7 +336,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "esa",
@@ -336,7 +357,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "esa",
@@ -353,7 +374,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "esa",
@@ -370,7 +391,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "esa",
@@ -391,7 +412,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     },
     {
       "sourceId": "esa",
@@ -412,7 +433,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
     }
   ],
   "diagnostics": [
@@ -422,25 +443,25 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-22T22:18:06.976Z",
+      "lastAttemptAtUtc": "2026-12-22T23:17:53.619Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 345
+      "consecutiveFailures": 346
     },
     {
       "sourceId": "spacex-investor",
       "url": "https://www.sec.gov/edgar/search/",
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
-      "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-22T22:18:06.976Z",
+      "reason": "No matching headlines; parser or access needs review",
+      "lastAttemptAtUtc": "2026-12-22T23:17:53.619Z",
       "lastSuccessAtUtc": null,
-      "errorType": "access",
+      "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 345
+      "consecutiveFailures": 346
     },
     {
       "sourceId": "spacex-sec",
@@ -448,8 +469,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-22T22:18:06.976Z",
-      "lastSuccessAtUtc": "2026-12-22T22:18:06.976Z",
+      "lastAttemptAtUtc": "2026-12-22T23:17:53.619Z",
+      "lastSuccessAtUtc": "2026-12-22T23:17:53.619Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -461,8 +482,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-22T22:18:06.976Z",
-      "lastSuccessAtUtc": "2026-12-22T22:18:06.976Z",
+      "lastAttemptAtUtc": "2026-12-22T23:17:53.619Z",
+      "lastSuccessAtUtc": "2026-12-22T23:17:53.619Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -474,12 +495,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-22T22:18:06.976Z",
+      "lastAttemptAtUtc": "2026-12-22T23:17:53.619Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 345
+      "consecutiveFailures": 346
     },
     {
       "sourceId": "roscosmos",
@@ -487,12 +508,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-22T22:18:06.976Z",
+      "lastAttemptAtUtc": "2026-12-22T23:17:53.619Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 345
+      "consecutiveFailures": 346
     },
     {
       "sourceId": "expace",
