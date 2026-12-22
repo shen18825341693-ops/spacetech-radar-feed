@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-22T16:43:49.291Z",
+  "updatedAtUtc": "2026-12-22T18:43:46.638Z",
   "launches": [
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
@@ -43,6 +43,30 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
+      "title": "单忠德出席金砖国家航天机构合作会议国家航天局将担任2027年金砖国家航天领域主席机构",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T18:17:55.648Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
+      "title": "我国又一型重复使用火箭完成垂直起降技术验证",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T18:17:55.648Z"
+    },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
@@ -188,18 +212,6 @@
       "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
     },
     {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
-      "title": "单忠德出席金砖国家航天机构合作会议国家航天局将担任2027年金砖国家航天领域主席机构",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
-    },
-    {
       "id": "https://exolaunch.com/news_140",
       "url": "https://exolaunch.com/news_140",
       "title": "Skyroot and Exolaunch Announce Strategic Partnership Agreement",
@@ -263,18 +275,6 @@
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
       "title": "我国成功发射遥感五十号05星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
-      "title": "我国又一型重复使用火箭完成垂直起降技术验证",
       "sourceId": "cnsa",
       "track": "national",
       "entityIds": [
