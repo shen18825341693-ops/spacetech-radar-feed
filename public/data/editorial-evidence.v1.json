@@ -1,8 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-22T21:17:54.645Z",
-  "newsCheckedAtUtc": "2026-12-22T21:17:54.645Z",
+  "generatedAtUtc": "2026-12-22T22:18:06.976Z",
+  "newsCheckedAtUtc": "2026-12-22T22:18:06.976Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "publishedDate": "2026-12-22",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-22T22:18:06.976Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The first spacewalk is scheduled to begin at 7 a.m.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
@@ -18,7 +39,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "esa",
@@ -35,7 +56,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "esa",
@@ -56,7 +77,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "nasa",
@@ -77,7 +98,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "nasa",
@@ -101,7 +122,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "nasa",
@@ -118,7 +139,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "nasa",
@@ -142,28 +163,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape",
-      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-      "publishedDate": "2026-12-21",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-21T19:17:55.114Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "Odyssey’s mission at Mars came to an end on Dec.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "esa",
@@ -184,7 +184,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "esa",
@@ -205,7 +205,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "esa",
@@ -222,7 +222,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "esa",
@@ -243,7 +243,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "esa",
@@ -260,7 +260,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "esa",
@@ -277,7 +277,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "esa",
@@ -294,7 +294,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "esa",
@@ -315,7 +315,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "esa",
@@ -336,7 +336,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "esa",
@@ -353,7 +353,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "esa",
@@ -370,7 +370,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "esa",
@@ -391,7 +391,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     },
     {
       "sourceId": "esa",
@@ -412,7 +412,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+      "sourceCheckedAtUtc": "2026-12-22T22:18:06.976Z"
     }
   ],
   "diagnostics": [
@@ -422,25 +422,25 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-22T21:17:54.645Z",
+      "lastAttemptAtUtc": "2026-12-22T22:18:06.976Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 344
+      "consecutiveFailures": 345
     },
     {
       "sourceId": "spacex-investor",
       "url": "https://www.sec.gov/edgar/search/",
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
-      "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-22T21:17:54.645Z",
+      "reason": "HTTP 403",
+      "lastAttemptAtUtc": "2026-12-22T22:18:06.976Z",
       "lastSuccessAtUtc": null,
-      "errorType": "parse",
+      "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 344
+      "consecutiveFailures": 345
     },
     {
       "sourceId": "spacex-sec",
@@ -448,8 +448,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-22T21:17:54.645Z",
-      "lastSuccessAtUtc": "2026-12-22T21:17:54.645Z",
+      "lastAttemptAtUtc": "2026-12-22T22:18:06.976Z",
+      "lastSuccessAtUtc": "2026-12-22T22:18:06.976Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -461,8 +461,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-22T21:17:54.645Z",
-      "lastSuccessAtUtc": "2026-12-22T21:17:54.645Z",
+      "lastAttemptAtUtc": "2026-12-22T22:18:06.976Z",
+      "lastSuccessAtUtc": "2026-12-22T22:18:06.976Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -474,12 +474,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-22T21:17:54.645Z",
+      "lastAttemptAtUtc": "2026-12-22T22:18:06.976Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 344
+      "consecutiveFailures": 345
     },
     {
       "sourceId": "roscosmos",
@@ -487,12 +487,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-22T21:17:54.645Z",
+      "lastAttemptAtUtc": "2026-12-22T22:18:06.976Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 344
+      "consecutiveFailures": 345
     },
     {
       "sourceId": "expace",
