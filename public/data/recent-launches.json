@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-22T18:43:45.918Z",
-  "checkedAtUtc": "2026-12-22T18:43:45.918Z",
+  "generatedAtUtc": "2026-12-22T20:43:45.619Z",
+  "checkedAtUtc": "2026-12-22T20:43:45.619Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -545,6 +545,24 @@
         "lon": 100.343333
       },
       "url": "https://spacelaunchnow.me/launch/kuaizhou-1a-centispace-1-group-07-01-02"
+    },
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "utc": "2026-12-21T21:13:57.000Z",
+      "outcome": "success",
+      "vehicle": "Starship V3",
+      "mission": "Starlink Group 31-3 (Starship Flight 16)",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 235,
+        "name": "Orbital Launch Pad 2",
+        "location": "SpaceX Starbase, TX, USA",
+        "countryCode": "US",
+        "lat": 25.99677,
+        "lon": -97.15799
+      },
+      "url": "https://spacelaunchnow.me/launch/starship-starlink-group-31-3-starship-flight-16"
     }
   ]
 }
