@@ -1,8 +1,46 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-22T09:17:54.437Z",
-  "newsCheckedAtUtc": "2026-12-22T09:17:54.437Z",
+  "generatedAtUtc": "2026-12-22T10:17:55.571Z",
+  "newsCheckedAtUtc": "2026-12-22T10:17:55.571Z",
   "cards": [
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
+      "title": "Artemis solar wing controller tested in Europe",
+      "publishedDate": "2026-12-22",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-22T10:17:55.571Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "The technology responsible for moving the European Service Module’s solar arrays that power NASA’s Orion spacecraft was recently tested at ESTEC, ESA’s technical centre in the Netherlands.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
+      "title": "Extended Hera mission will go to unknown asteroid",
+      "publishedDate": "2026-12-22",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-22T10:17:55.571Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "The European Space Agency’s Hera mission for planetary defence will go on to visit a third asteroid once its current exploration of the Didymos and Dimorphos binary system comes to an end next year.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "After an 11-month trip into the inner Asteroid Belt, the spacecraft will perform a flyby of the 12-km-diameter asteroid Benguella on 8 May 2028, about which almost nothing is known.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
@@ -22,7 +60,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "nasa",
@@ -46,7 +84,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "nasa",
@@ -63,7 +101,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "nasa",
@@ -84,7 +122,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "nasa",
@@ -108,7 +146,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "nasa",
@@ -129,7 +167,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "nasa",
@@ -146,7 +184,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "esa",
@@ -167,7 +205,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "esa",
@@ -188,7 +226,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "esa",
@@ -205,7 +243,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "esa",
@@ -226,7 +264,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "esa",
@@ -243,7 +281,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "esa",
@@ -260,7 +298,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "esa",
@@ -277,7 +315,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "esa",
@@ -298,7 +336,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "esa",
@@ -319,7 +357,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "esa",
@@ -336,7 +374,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "esa",
@@ -353,7 +391,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "esa",
@@ -374,7 +412,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
       "sourceId": "esa",
@@ -395,41 +433,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
-    },
-    {
-      "sourceId": "esa",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms",
-      "title": "Swarm unveils the impacts of different geomagnetic storms",
-      "publishedDate": "2026-12-02",
-      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
-      "extractedAtUtc": "2026-12-19T05:18:06.999Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Swarm reveals how three different types of geomagnetic storm affect Earth’s upper atmosphere, shedding new light on the complex processes that shape our near-Earth space environment.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
-    },
-    {
-      "sourceId": "esa",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "publishedDate": "2026-12-02",
-      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
-      "extractedAtUtc": "2026-12-19T05:18:06.999Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T09:17:54.437Z"
+      "sourceCheckedAtUtc": "2026-12-22T10:17:55.571Z"
     }
   ],
   "diagnostics": [
@@ -439,25 +443,25 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-22T09:17:54.437Z",
+      "lastAttemptAtUtc": "2026-12-22T10:17:55.571Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 330
+      "consecutiveFailures": 331
     },
     {
       "sourceId": "spacex-investor",
       "url": "https://www.sec.gov/edgar/search/",
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
-      "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-22T09:17:54.437Z",
+      "reason": "HTTP 403",
+      "lastAttemptAtUtc": "2026-12-22T10:17:55.571Z",
       "lastSuccessAtUtc": null,
-      "errorType": "parse",
+      "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 330
+      "consecutiveFailures": 331
     },
     {
       "sourceId": "spacex-sec",
@@ -465,8 +469,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-22T09:17:54.437Z",
-      "lastSuccessAtUtc": "2026-12-22T09:17:54.437Z",
+      "lastAttemptAtUtc": "2026-12-22T10:17:55.571Z",
+      "lastSuccessAtUtc": "2026-12-22T10:17:55.571Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -478,8 +482,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-22T09:17:54.437Z",
-      "lastSuccessAtUtc": "2026-12-22T09:17:54.437Z",
+      "lastAttemptAtUtc": "2026-12-22T10:17:55.571Z",
+      "lastSuccessAtUtc": "2026-12-22T10:17:55.571Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -491,12 +495,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-22T09:17:54.437Z",
+      "lastAttemptAtUtc": "2026-12-22T10:17:55.571Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 330
+      "consecutiveFailures": 331
     },
     {
       "sourceId": "roscosmos",
@@ -504,12 +508,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-22T09:17:54.437Z",
+      "lastAttemptAtUtc": "2026-12-22T10:17:55.571Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 330
+      "consecutiveFailures": 331
     },
     {
       "sourceId": "expace",
