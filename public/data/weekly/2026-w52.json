@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-22T16:11:31.548Z",
+  "updatedAtUtc": "2026-12-22T16:43:49.291Z",
   "launches": [
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
@@ -43,6 +43,42 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
+      "title": "我国成功发射遥感五十六号22-27星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T16:17:56.388Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
+      "title": "我国成功发射高分七号02卫星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T16:17:56.388Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
+      "title": "国家航天局迅速启动航天应急响应机制 全力保障甘肃会宁抗震救灾工作",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T16:17:56.388Z"
+    },
     {
       "id": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
       "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
@@ -291,42 +327,6 @@
       "track": "national",
       "entityIds": [
         "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
-      "title": "我国成功发射遥感五十六号22-27星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
-      "title": "我国成功发射高分七号02卫星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
-      "title": "国家航天局迅速启动航天应急响应机制 全力保障甘肃会宁抗震救灾工作",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
