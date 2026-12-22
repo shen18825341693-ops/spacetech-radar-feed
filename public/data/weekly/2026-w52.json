@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-22T12:43:47.370Z",
+  "updatedAtUtc": "2026-12-22T14:43:51.745Z",
   "launches": [
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
@@ -53,7 +53,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:33:46.014Z"
+      "firstSeenAtUtc": "2026-12-22T14:17:56.576Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
@@ -65,7 +65,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:33:46.014Z"
+      "firstSeenAtUtc": "2026-12-22T14:17:56.576Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
@@ -77,7 +77,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:33:46.014Z"
+      "firstSeenAtUtc": "2026-12-22T14:17:56.576Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
@@ -89,7 +89,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:33:46.014Z"
+      "firstSeenAtUtc": "2026-12-22T14:17:56.576Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
@@ -101,7 +101,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:33:46.014Z"
+      "firstSeenAtUtc": "2026-12-22T14:17:56.576Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
@@ -113,7 +113,139 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:33:46.014Z"
+      "firstSeenAtUtc": "2026-12-22T14:17:56.576Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Axiom4_Mission_Successful_completion_of_microgravity_experiments.html",
+      "url": "https://www.isro.gov.in/Axiom4_Mission_Successful_completion_of_microgravity_experiments.html",
+      "title": "Axiom-4 Mission: Successful completion of Microgravity experiments",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Axiom4_Successful_Undocking_of_Crew_Dragon_Spacecraft.html",
+      "url": "https://www.isro.gov.in/Axiom4_Successful_Undocking_of_Crew_Dragon_Spacecraft.html",
+      "title": "Axiom-4 Mission: Successful Undocking of Crew Dragon Spacecraft with Gaganyatri from ISS",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
+      "title": "单忠德出席金砖国家航天机构合作会议国家航天局将担任2027年金砖国家航天领域主席机构",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
+    },
+    {
+      "id": "https://exolaunch.com/news_140",
+      "url": "https://exolaunch.com/news_140",
+      "title": "Skyroot and Exolaunch Announce Strategic Partnership Agreement",
+      "sourceId": "skyroot",
+      "track": "commercial",
+      "entityIds": [
+        "skyroot"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
+      "title": "我国成功发射卫星互联网低轨31组卫星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html",
+      "title": "我国成功发射中国移动03星、泰景六号卫星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827960/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827960/content.html",
+      "title": "国家太空领域“两个中心”挂牌运行",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829720/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829720/content.html",
+      "title": "我国成功发射卫星互联网低轨32组卫星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
+      "title": "我国成功发射遥感五十号05星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
+      "title": "我国又一型重复使用火箭完成垂直起降技术验证",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
+    },
+    {
+      "id": "https://fireflyspace.com/news/firefly-aerospace-integrates-solux-cameras-to-capture-unprecedented-views-during-mission-to-the-moons-far-side",
+      "url": "https://fireflyspace.com/news/firefly-aerospace-integrates-solux-cameras-to-capture-unprecedented-views-during-mission-to-the-moons-far-side",
+      "title": "Firefly Aerospace Integrates Solux Cameras to Capture Unprecedented Views During Mission to the Moon’s Far Side",
+      "sourceId": "firefly",
+      "track": "commercial",
+      "entityIds": [
+        "firefly"
+      ],
+      "publishedDate": "2026-12-22",
+      "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
     },
     {
       "id": "https://www.isro.gov.in/Aditya_L1_Mission_soliciting_proposals_for_the_fourth_AO_cycle_observations.html",
@@ -272,18 +404,6 @@
       "firstSeenAtUtc": "2026-12-22T10:17:55.571Z"
     },
     {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
-      "title": "单忠德出席金砖国家航天机构合作会议国家航天局将担任2027年金砖国家航天领域主席机构",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T09:17:54.437Z"
-    },
-    {
       "id": "https://www.cmse.gov.cn/xwzx/202612/t20261222_58015.html",
       "url": "https://www.cmse.gov.cn/xwzx/202612/t20261222_58015.html",
       "title": "今日太空实验室丨国际首次！给太空设备做一台“微创手术”！",
@@ -306,18 +426,6 @@
       ],
       "publishedDate": "2026-12-22",
       "firstSeenAtUtc": "2026-12-22T05:17:55.947Z"
-    },
-    {
-      "id": "https://exolaunch.com/news_140",
-      "url": "https://exolaunch.com/news_140",
-      "title": "Skyroot and Exolaunch Announce Strategic Partnership Agreement",
-      "sourceId": "skyroot",
-      "track": "commercial",
-      "entityIds": [
-        "skyroot"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T00:18:19.443Z"
     },
     {
       "id": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
@@ -414,114 +522,6 @@
       ],
       "publishedDate": "2026-12-21",
       "firstSeenAtUtc": "2026-12-21T16:17:53.256Z"
-    },
-    {
-      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next",
-      "title": "Hera asteroid mission versus boulders: what next?",
-      "sourceId": "esa",
-      "track": "national",
-      "entityIds": [
-        "europe"
-      ],
-      "publishedDate": "2026-12-21",
-      "firstSeenAtUtc": "2026-12-21T14:17:55.782Z"
-    },
-    {
-      "id": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
-      "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
-      "title": "New brain for Galileo",
-      "sourceId": "esa",
-      "track": "national",
-      "entityIds": [
-        "europe"
-      ],
-      "publishedDate": "2026-12-21",
-      "firstSeenAtUtc": "2026-12-21T13:17:54.014Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
-      "title": "我国成功发射卫星互联网低轨31组卫星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T07:17:55.086Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html",
-      "title": "我国成功发射中国移动03星、泰景六号卫星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T07:17:55.086Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827960/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827960/content.html",
-      "title": "国家太空领域“两个中心”挂牌运行",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T07:17:55.086Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829720/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829720/content.html",
-      "title": "我国成功发射卫星互联网低轨32组卫星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T07:17:55.086Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
-      "title": "我国成功发射遥感五十号05星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T07:17:55.086Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
-      "title": "我国又一型重复使用火箭完成垂直起降技术验证",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T07:17:55.086Z"
-    },
-    {
-      "id": "https://global.jaxa.jp/press/2026/12/20261221-1_e.html",
-      "url": "https://global.jaxa.jp/press/2026/12/20261221-1_e.html",
-      "title": "[release] Scientific Findings from the Smart Lander for Investigating Moon (SLIM) Published in Science and Science Advances (Japanese Only)",
-      "sourceId": "jaxa",
-      "track": "national",
-      "entityIds": [
-        "japan"
-      ],
-      "publishedDate": "2026-12-21",
-      "firstSeenAtUtc": "2026-12-21T06:18:12.700Z"
     }
   ]
 }

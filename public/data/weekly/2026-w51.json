@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": true,
-  "updatedAtUtc": "2026-12-22T12:43:47.370Z",
+  "updatedAtUtc": "2026-12-22T14:43:51.745Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -167,30 +167,6 @@
       "id": "https://www.isro.gov.in/Cryogenic_engine_test_GSLV.html",
       "url": "https://www.isro.gov.in/Cryogenic_engine_test_GSLV.html",
       "title": "ISRO conducts flight acceptance test of Cryogenic engine for next GSLV mission",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/Axiom4_Mission_Successful_completion_of_microgravity_experiments.html",
-      "url": "https://www.isro.gov.in/Axiom4_Mission_Successful_completion_of_microgravity_experiments.html",
-      "title": "Axiom-4 Mission: Successful completion of Microgravity experiments",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/Axiom4_Successful_Undocking_of_Crew_Dragon_Spacecraft.html",
-      "url": "https://www.isro.gov.in/Axiom4_Successful_Undocking_of_Crew_Dragon_Spacecraft.html",
-      "title": "Axiom-4 Mission: Successful Undocking of Crew Dragon Spacecraft with Gaganyatri from ISS",
       "sourceId": "isro",
       "track": "national",
       "entityIds": [
@@ -636,6 +612,30 @@
       ],
       "publishedDate": "2026-12-17",
       "firstSeenAtUtc": "2026-12-17T14:17:50.821Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
+      "title": "Hera closes in on worldlet in motion",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-17",
+      "firstSeenAtUtc": "2026-12-17T11:17:50.297Z"
+    },
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot",
+      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot",
+      "title": "Terra’s Parting Shot",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-17",
+      "firstSeenAtUtc": "2026-12-17T06:17:53.091Z"
     }
   ]
 }
