@@ -1,8 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-22T20:17:54.120Z",
-  "newsCheckedAtUtc": "2026-12-22T20:17:54.120Z",
+  "generatedAtUtc": "2026-12-22T21:17:54.645Z",
+  "newsCheckedAtUtc": "2026-12-22T21:17:54.645Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "publishedDate": "2026-12-22",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-22T21:17:54.645Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
+    },
     {
       "sourceId": "esa",
       "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
@@ -18,7 +35,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "esa",
@@ -39,7 +56,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "nasa",
@@ -60,7 +77,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "nasa",
@@ -84,7 +101,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "nasa",
@@ -101,7 +118,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "nasa",
@@ -125,7 +142,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "nasa",
@@ -146,24 +163,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior",
-      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-      "publishedDate": "2026-12-21",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-21T19:17:55.114Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "esa",
@@ -184,7 +184,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "esa",
@@ -205,7 +205,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "esa",
@@ -222,7 +222,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "esa",
@@ -243,7 +243,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "esa",
@@ -260,7 +260,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "esa",
@@ -277,7 +277,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "esa",
@@ -294,7 +294,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "esa",
@@ -315,7 +315,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "esa",
@@ -336,7 +336,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "esa",
@@ -353,7 +353,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "esa",
@@ -370,7 +370,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "esa",
@@ -391,7 +391,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
       "sourceId": "esa",
@@ -412,7 +412,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T20:17:54.120Z"
+      "sourceCheckedAtUtc": "2026-12-22T21:17:54.645Z"
     }
   ],
   "diagnostics": [
@@ -422,25 +422,25 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-22T20:17:54.120Z",
+      "lastAttemptAtUtc": "2026-12-22T21:17:54.645Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 343
+      "consecutiveFailures": 344
     },
     {
       "sourceId": "spacex-investor",
       "url": "https://www.sec.gov/edgar/search/",
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
-      "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-22T20:17:54.120Z",
+      "reason": "No matching headlines; parser or access needs review",
+      "lastAttemptAtUtc": "2026-12-22T21:17:54.645Z",
       "lastSuccessAtUtc": null,
-      "errorType": "access",
+      "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 343
+      "consecutiveFailures": 344
     },
     {
       "sourceId": "spacex-sec",
@@ -448,8 +448,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-22T20:17:54.120Z",
-      "lastSuccessAtUtc": "2026-12-22T20:17:54.120Z",
+      "lastAttemptAtUtc": "2026-12-22T21:17:54.645Z",
+      "lastSuccessAtUtc": "2026-12-22T21:17:54.645Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -461,8 +461,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-22T20:17:54.120Z",
-      "lastSuccessAtUtc": "2026-12-22T20:17:54.120Z",
+      "lastAttemptAtUtc": "2026-12-22T21:17:54.645Z",
+      "lastSuccessAtUtc": "2026-12-22T21:17:54.645Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -474,12 +474,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-22T20:17:54.120Z",
+      "lastAttemptAtUtc": "2026-12-22T21:17:54.645Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 343
+      "consecutiveFailures": 344
     },
     {
       "sourceId": "roscosmos",
@@ -487,12 +487,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-22T20:17:54.120Z",
+      "lastAttemptAtUtc": "2026-12-22T21:17:54.645Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 343
+      "consecutiveFailures": 344
     },
     {
       "sourceId": "expace",
