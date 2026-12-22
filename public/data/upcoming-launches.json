@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-22T04:43:47.276Z",
-  "checkedAtUtc": "2026-12-22T04:43:47.276Z",
+  "generatedAtUtc": "2026-12-22T06:43:47.083Z",
+  "checkedAtUtc": "2026-12-22T06:43:47.083Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -169,26 +169,26 @@
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-      "netUtc": "2026-12-27T00:00:00.000Z",
-      "windowStartUtc": "2026-12-27T00:00:00.000Z",
-      "windowEndUtc": "2026-12-27T04:00:00.000Z",
+      "netUtc": "2026-12-27T00:50:00.000Z",
+      "windowStartUtc": "2026-12-27T00:41:00.000Z",
+      "windowEndUtc": "2026-12-27T01:02:00.000Z",
       "precision": "hour",
-      "status": "tbc",
+      "status": "go",
       "vehicle": "Smart Dragon 3",
-      "mission": "Unknown Payload",
-      "missionType": "Unknown",
-      "orbit": "N/A",
+      "mission": "Geely Constellation Group 07?",
+      "missionType": "Communications",
+      "orbit": "LEO",
       "provider": "China Rocket Co. Ltd.",
       "track": "national",
       "pad": {
-        "name": "Rizhao offshore launch location",
+        "name": "Haiyang offshore launch location",
         "location": "Haiyang Oriental Spaceport",
         "countryCode": "CN",
-        "lat": 35.391667,
-        "lon": 119.598667
+        "lat": 36.631333,
+        "lon": 121.198361
       },
       "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/smart-dragon-3-unknown-payload"
+      "url": "https://spacelaunchnow.me/launch/smart-dragon-3-geely-constellation-group-07"
     },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",

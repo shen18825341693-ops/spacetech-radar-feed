@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-22T04:43:48.110Z",
+  "updatedAtUtc": "2026-12-22T06:43:47.823Z",
   "launches": [
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
@@ -43,6 +43,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://global.jaxa.jp/press/2026/12/20261222-1_e.html",
+      "url": "https://global.jaxa.jp/press/2026/12/20261222-1_e.html",
+      "title": "[release] Launch schedule of Space Domain Awareness satellite (SDA satellite) aboard H3 Launch Vehicle flight No.12 (H3 F12)",
+      "sourceId": "jaxa",
+      "track": "national",
+      "entityIds": [
+        "japan"
+      ],
+      "publishedDate": "2026-12-22",
+      "firstSeenAtUtc": "2026-12-22T05:17:55.947Z"
+    },
     {
       "id": "https://exolaunch.com/news_140",
       "url": "https://exolaunch.com/news_140",
