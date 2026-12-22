@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-22T10:43:50.189Z",
+  "updatedAtUtc": "2026-12-22T12:43:47.370Z",
   "launches": [
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
@@ -43,6 +43,210 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
+      "title": "星河动力航天完成24亿元D轮融资",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:33:46.014Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
+      "title": "星河动力智神星一号可重复使用运载火箭一子级动力系统海上试车圆满成功",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:33:46.014Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
+      "title": "“希望”升空，喜迎商业航天开门红！谷神星一号海上发射圆满成功！",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:33:46.014Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
+      "title": "工艺革新，星河动力 CQ-50 发动机交付速度再提升",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:33:46.014Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
+      "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:33:46.014Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
+      "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:33:46.014Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Aditya_L1_Mission_soliciting_proposals_for_the_fourth_AO_cycle_observations.html",
+      "url": "https://www.isro.gov.in/Aditya_L1_Mission_soliciting_proposals_for_the_fourth_AO_cycle_observations.html",
+      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the fourth AO cycle observations",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Atmospheric_Re_entry_of_LVM3_M5_Upper_Stage.html",
+      "url": "https://www.isro.gov.in/Atmospheric_Re_entry_of_LVM3_M5_Upper_Stage.html",
+      "title": "Atmospheric Re-entry of LVM3 M5 Upper Stage on 30 July 2026",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Axiom04_mission_successfully_concluded_return_ISRO_Gaganyatri_ShubhanshuShukla.html",
+      "url": "https://www.isro.gov.in/Axiom04_mission_successfully_concluded_return_ISRO_Gaganyatri_ShubhanshuShukla.html",
+      "title": "Axiom-4 Mission: A saga of ~12 million kilometers and ~282 orbits aboard ISS",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
+      "title": "我国成功发射遥感五十六号22-27星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
+      "title": "我国成功发射高分七号02卫星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
+      "title": "国家航天局迅速启动航天应急响应机制 全力保障甘肃会宁抗震救灾工作",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/AdityaL1_first_AO_cycle.html",
+      "url": "https://www.isro.gov.in/AdityaL1_first_AO_cycle.html",
+      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the first AO cycle observations",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/AdityaL1_Mission_Announcement_of_opportunity.html",
+      "url": "https://www.isro.gov.in/AdityaL1_Mission_Announcement_of_opportunity.html",
+      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the third AO cycle observations",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/AdityaL1_second_cycle_AO.html",
+      "url": "https://www.isro.gov.in/AdityaL1_second_cycle_AO.html",
+      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the second AO cycle observations",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Ax-04_MissionUpdates_13062025.html",
+      "url": "https://www.isro.gov.in/Ax-04_MissionUpdates_13062025.html",
+      "title": "Ax-04 Mission Updates",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Ax-04_MissionUpdates_14062025.html",
+      "url": "https://www.isro.gov.in/Ax-04_MissionUpdates_14062025.html",
+      "title": "Ax-04 Mission Press Update",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
+    },
     {
       "id": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
       "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
@@ -236,78 +440,6 @@
       "firstSeenAtUtc": "2026-12-21T13:17:54.014Z"
     },
     {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
-      "title": "星河动力航天完成24亿元D轮融资",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T08:18:01.852Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
-      "title": "星河动力智神星一号可重复使用运载火箭一子级动力系统海上试车圆满成功",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T08:18:01.852Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
-      "title": "“希望”升空，喜迎商业航天开门红！谷神星一号海上发射圆满成功！",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T08:18:01.852Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
-      "title": "工艺革新，星河动力 CQ-50 发动机交付速度再提升",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T08:18:01.852Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T08:18:01.852Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
-      "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T07:17:55.086Z"
-    },
-    {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
       "title": "我国成功发射卫星互联网低轨31组卫星",
@@ -390,138 +522,6 @@
       ],
       "publishedDate": "2026-12-21",
       "firstSeenAtUtc": "2026-12-21T06:18:12.700Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10821300/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10821300/content.html",
-      "title": "国家航天局展台亮相第十六届中国航展",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T05:36:46.074Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822459/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822459/content.html",
-      "title": "第十六届中国航展在广东珠海开幕",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T05:36:46.074Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
-      "title": "我国成功发射遥感五十六号22-27星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T05:36:46.074Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
-      "title": "我国成功发射高分七号02卫星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T05:36:46.074Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
-      "title": "国家航天局迅速启动航天应急响应机制 全力保障甘肃会宁抗震救灾工作",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T05:36:46.074Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/AdityaL1_first_AO_cycle.html",
-      "url": "https://www.isro.gov.in/AdityaL1_first_AO_cycle.html",
-      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the first AO cycle observations",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T05:17:56.071Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/AdityaL1_Mission_Announcement_of_opportunity.html",
-      "url": "https://www.isro.gov.in/AdityaL1_Mission_Announcement_of_opportunity.html",
-      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the third AO cycle observations",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T05:17:56.071Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/AdityaL1_second_cycle_AO.html",
-      "url": "https://www.isro.gov.in/AdityaL1_second_cycle_AO.html",
-      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the second AO cycle observations",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T05:17:56.071Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/Ax-04_MissionUpdates_13062025.html",
-      "url": "https://www.isro.gov.in/Ax-04_MissionUpdates_13062025.html",
-      "title": "Ax-04 Mission Updates",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T05:17:56.071Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/Ax-04_MissionUpdates_14062025.html",
-      "url": "https://www.isro.gov.in/Ax-04_MissionUpdates_14062025.html",
-      "title": "Ax-04 Mission Press Update",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-21T05:17:56.071Z"
-    },
-    {
-      "id": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-      "sourceId": "esa",
-      "track": "national",
-      "entityIds": [
-        "europe"
-      ],
-      "publishedDate": "2026-12-21",
-      "firstSeenAtUtc": "2026-12-14T14:17:54.929Z"
     }
   ]
 }

@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-22T10:43:48.391Z",
-  "checkedAtUtc": "2026-12-22T10:43:48.391Z",
+  "generatedAtUtc": "2026-12-22T12:43:45.693Z",
+  "checkedAtUtc": "2026-12-22T12:43:45.693Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "951a341f-236b-42fe-a667-4ab2fcf36eac",
-      "utc": "2026-11-22T12:23:56.000Z",
-      "outcome": "success",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "NROL-136",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "id": 16,
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-136"
-    },
     {
       "id": "8dd5de11-831b-445f-86f0-bffefe0550d9",
       "utc": "2026-11-24T10:17:46.000Z",
