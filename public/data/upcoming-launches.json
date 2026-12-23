@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-23T04:43:45.816Z",
-  "checkedAtUtc": "2026-12-23T04:43:45.816Z",
+  "generatedAtUtc": "2026-12-23T06:44:04.770Z",
+  "checkedAtUtc": "2026-12-23T06:44:04.770Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "netUtc": "2026-12-23T05:16:00.000Z",
-      "windowStartUtc": "2026-12-23T05:16:00.000Z",
-      "windowEndUtc": "2026-12-23T05:16:00.000Z",
-      "precision": "minute",
-      "status": "go",
-      "vehicle": "Electron",
-      "mission": "LOX'd & Loaded (LOXSAT 1)",
-      "missionType": "Technology",
-      "orbit": "LEO",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Rocket Lab Launch Complex 1B",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.262833,
-        "lon": 177.864469
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/electron-loxd-loaded-loxsat-1"
-    },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "netUtc": "2026-12-23T20:02:00.000Z",
