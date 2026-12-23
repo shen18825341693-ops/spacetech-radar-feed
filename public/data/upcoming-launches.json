@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-23T20:43:44.741Z",
-  "checkedAtUtc": "2026-12-23T20:43:44.741Z",
+  "generatedAtUtc": "2026-12-23T22:44:10.125Z",
+  "checkedAtUtc": "2026-12-23T22:44:10.125Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -8,7 +8,7 @@
   "launches": [
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "netUtc": "2026-12-23T22:49:25.000Z",
+      "netUtc": "2026-12-23T23:08:47.000Z",
       "windowStartUtc": "2026-12-23T20:02:00.000Z",
       "windowEndUtc": "2026-12-24T00:02:00.000Z",
       "precision": "second",
@@ -26,7 +26,7 @@
         "lat": 34.632,
         "lon": -120.611
       },
-      "webcastLive": false,
+      "webcastLive": true,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
     },
     {

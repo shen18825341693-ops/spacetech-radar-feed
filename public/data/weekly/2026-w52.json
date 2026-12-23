@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-23T20:43:45.351Z",
+  "updatedAtUtc": "2026-12-23T22:44:10.564Z",
   "launches": [
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -89,7 +89,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-23T20:40:49.742Z"
+      "firstSeenAtUtc": "2026-12-23T22:17:53.771Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
@@ -101,7 +101,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-23T20:40:49.742Z"
+      "firstSeenAtUtc": "2026-12-23T22:17:53.771Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
@@ -113,7 +113,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-23T20:40:49.742Z"
+      "firstSeenAtUtc": "2026-12-23T22:17:53.771Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
@@ -125,7 +125,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-23T20:40:49.742Z"
+      "firstSeenAtUtc": "2026-12-23T22:17:53.771Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
@@ -137,7 +137,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-23T20:40:49.742Z"
+      "firstSeenAtUtc": "2026-12-23T22:17:53.771Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
@@ -149,7 +149,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-23T20:40:49.742Z"
+      "firstSeenAtUtc": "2026-12-23T22:17:53.771Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
@@ -161,7 +161,19 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-23T20:17:57.070Z"
+      "firstSeenAtUtc": "2026-12-23T22:17:53.771Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
+      "title": "单忠德出席金砖国家航天机构合作会议国家航天局将担任2027年金砖国家航天领域主席机构",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-23T22:17:53.771Z"
     },
     {
       "id": "https://exolaunch.com/news_140",
@@ -239,18 +251,6 @@
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829720/content.html",
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829720/content.html",
       "title": "我国成功发射卫星互联网低轨32组卫星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-23T18:17:57.921Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
-      "title": "单忠德出席金砖国家航天机构合作会议国家航天局将担任2027年金砖国家航天领域主席机构",
       "sourceId": "cnsa",
       "track": "national",
       "entityIds": [
