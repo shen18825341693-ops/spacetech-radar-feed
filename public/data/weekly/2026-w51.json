@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": true,
-  "updatedAtUtc": "2026-12-23T11:51:47.190Z",
+  "updatedAtUtc": "2026-12-23T12:43:44.539Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -167,30 +167,6 @@
       "id": "https://www.isro.gov.in/Cryogenic_engine_test_GSLV.html",
       "url": "https://www.isro.gov.in/Cryogenic_engine_test_GSLV.html",
       "title": "ISRO conducts flight acceptance test of Cryogenic engine for next GSLV mission",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/brics_heads_of_Space_Agencies_2026.html",
-      "url": "https://www.isro.gov.in/brics_heads_of_Space_Agencies_2026.html",
-      "title": "BRICS Heads of Space Agencies 2026 Conclude Meeting in Bengaluru, Advancing Discussions on Remote Sensing Satellite Constellation and Space Sustainability",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-20T16:08:12.606Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/CabinetapprovesThirdLaunchPad.html",
-      "url": "https://www.isro.gov.in/CabinetapprovesThirdLaunchPad.html",
-      "title": "Cabinet approves the establishment of “Third Launch Pad”",
       "sourceId": "isro",
       "track": "national",
       "entityIds": [
@@ -636,6 +612,30 @@
       ],
       "publishedDate": "2026-12-17",
       "firstSeenAtUtc": "2026-12-17T06:17:53.091Z"
+    },
+    {
+      "id": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
+      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
+      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-16",
+      "firstSeenAtUtc": "2026-12-17T00:17:54.222Z"
+    },
+    {
+      "id": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
+      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
+      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-16",
+      "firstSeenAtUtc": "2026-12-16T22:18:02.715Z"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-23T11:51:47.190Z",
+  "updatedAtUtc": "2026-12-23T12:43:44.539Z",
   "launches": [
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -79,6 +79,150 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.isro.gov.in/brics_heads_of_Space_Agencies_2026.html",
+      "url": "https://www.isro.gov.in/brics_heads_of_Space_Agencies_2026.html",
+      "title": "BRICS Heads of Space Agencies 2026 Conclude Meeting in Bengaluru, Advancing Discussions on Remote Sensing Satellite Constellation and Space Sustainability",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/CabinetapprovesThirdLaunchPad.html",
+      "url": "https://www.isro.gov.in/CabinetapprovesThirdLaunchPad.html",
+      "title": "Cabinet approves the establishment of “Third Launch Pad”",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Axiom4_Mission_Successful_completion_of_microgravity_experiments.html",
+      "url": "https://www.isro.gov.in/Axiom4_Mission_Successful_completion_of_microgravity_experiments.html",
+      "title": "Axiom-4 Mission: Successful completion of Microgravity experiments",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Axiom4_Successful_Undocking_of_Crew_Dragon_Spacecraft.html",
+      "url": "https://www.isro.gov.in/Axiom4_Successful_Undocking_of_Crew_Dragon_Spacecraft.html",
+      "title": "Axiom-4 Mission: Successful Undocking of Crew Dragon Spacecraft with Gaganyatri from ISS",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Aditya_L1_Mission_soliciting_proposals_for_the_fourth_AO_cycle_observations.html",
+      "url": "https://www.isro.gov.in/Aditya_L1_Mission_soliciting_proposals_for_the_fourth_AO_cycle_observations.html",
+      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the fourth AO cycle observations",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Atmospheric_Re_entry_of_LVM3_M5_Upper_Stage.html",
+      "url": "https://www.isro.gov.in/Atmospheric_Re_entry_of_LVM3_M5_Upper_Stage.html",
+      "title": "Atmospheric Re-entry of LVM3 M5 Upper Stage on 30 July 2026",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Axiom04_mission_successfully_concluded_return_ISRO_Gaganyatri_ShubhanshuShukla.html",
+      "url": "https://www.isro.gov.in/Axiom04_mission_successfully_concluded_return_ISRO_Gaganyatri_ShubhanshuShukla.html",
+      "title": "Axiom-4 Mission: A saga of ~12 million kilometers and ~282 orbits aboard ISS",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/AdityaL1_first_AO_cycle.html",
+      "url": "https://www.isro.gov.in/AdityaL1_first_AO_cycle.html",
+      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the first AO cycle observations",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/AdityaL1_Mission_Announcement_of_opportunity.html",
+      "url": "https://www.isro.gov.in/AdityaL1_Mission_Announcement_of_opportunity.html",
+      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the third AO cycle observations",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/AdityaL1_second_cycle_AO.html",
+      "url": "https://www.isro.gov.in/AdityaL1_second_cycle_AO.html",
+      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the second AO cycle observations",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Ax-04_MissionUpdates_13062025.html",
+      "url": "https://www.isro.gov.in/Ax-04_MissionUpdates_13062025.html",
+      "title": "Ax-04 Mission Updates",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
+    },
+    {
+      "id": "https://www.isro.gov.in/Ax-04_MissionUpdates_14062025.html",
+      "url": "https://www.isro.gov.in/Ax-04_MissionUpdates_14062025.html",
+      "title": "Ax-04 Mission Press Update",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
+    },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
@@ -332,30 +476,6 @@
       "firstSeenAtUtc": "2026-12-22T21:17:54.645Z"
     },
     {
-      "id": "https://www.isro.gov.in/Axiom4_Mission_Successful_completion_of_microgravity_experiments.html",
-      "url": "https://www.isro.gov.in/Axiom4_Mission_Successful_completion_of_microgravity_experiments.html",
-      "title": "Axiom-4 Mission: Successful completion of Microgravity experiments",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/Axiom4_Successful_Undocking_of_Crew_Dragon_Spacecraft.html",
-      "url": "https://www.isro.gov.in/Axiom4_Successful_Undocking_of_Crew_Dragon_Spacecraft.html",
-      "title": "Axiom-4 Mission: Successful Undocking of Crew Dragon Spacecraft with Gaganyatri from ISS",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
-    },
-    {
       "id": "https://fireflyspace.com/news/firefly-aerospace-integrates-solux-cameras-to-capture-unprecedented-views-during-mission-to-the-moons-far-side",
       "url": "https://fireflyspace.com/news/firefly-aerospace-integrates-solux-cameras-to-capture-unprecedented-views-during-mission-to-the-moons-far-side",
       "title": "Firefly Aerospace Integrates Solux Cameras to Capture Unprecedented Views During Mission to the Moon’s Far Side",
@@ -366,102 +486,6 @@
       ],
       "publishedDate": "2026-12-22",
       "firstSeenAtUtc": "2026-12-22T13:17:54.142Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/Aditya_L1_Mission_soliciting_proposals_for_the_fourth_AO_cycle_observations.html",
-      "url": "https://www.isro.gov.in/Aditya_L1_Mission_soliciting_proposals_for_the_fourth_AO_cycle_observations.html",
-      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the fourth AO cycle observations",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/Atmospheric_Re_entry_of_LVM3_M5_Upper_Stage.html",
-      "url": "https://www.isro.gov.in/Atmospheric_Re_entry_of_LVM3_M5_Upper_Stage.html",
-      "title": "Atmospheric Re-entry of LVM3 M5 Upper Stage on 30 July 2026",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/Axiom04_mission_successfully_concluded_return_ISRO_Gaganyatri_ShubhanshuShukla.html",
-      "url": "https://www.isro.gov.in/Axiom04_mission_successfully_concluded_return_ISRO_Gaganyatri_ShubhanshuShukla.html",
-      "title": "Axiom-4 Mission: A saga of ~12 million kilometers and ~282 orbits aboard ISS",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/AdityaL1_first_AO_cycle.html",
-      "url": "https://www.isro.gov.in/AdityaL1_first_AO_cycle.html",
-      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the first AO cycle observations",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/AdityaL1_Mission_Announcement_of_opportunity.html",
-      "url": "https://www.isro.gov.in/AdityaL1_Mission_Announcement_of_opportunity.html",
-      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the third AO cycle observations",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/AdityaL1_second_cycle_AO.html",
-      "url": "https://www.isro.gov.in/AdityaL1_second_cycle_AO.html",
-      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the second AO cycle observations",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/Ax-04_MissionUpdates_13062025.html",
-      "url": "https://www.isro.gov.in/Ax-04_MissionUpdates_13062025.html",
-      "title": "Ax-04 Mission Updates",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/Ax-04_MissionUpdates_14062025.html",
-      "url": "https://www.isro.gov.in/Ax-04_MissionUpdates_14062025.html",
-      "title": "Ax-04 Mission Press Update",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-22T11:17:56.008Z"
     },
     {
       "id": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
@@ -536,30 +560,6 @@
       "dateKind": "mission",
       "missionPhase": "listed",
       "firstSeenAtUtc": "2026-12-22T22:18:06.976Z"
-    },
-    {
-      "id": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-21",
-      "firstSeenAtUtc": "2026-12-22T01:17:59.461Z"
-    },
-    {
-      "id": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development",
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-21",
-      "firstSeenAtUtc": "2026-12-21T22:38:15.792Z"
     }
   ]
 }
