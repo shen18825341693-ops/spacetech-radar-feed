@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-23T12:43:44.190Z",
-  "checkedAtUtc": "2026-12-23T12:43:44.190Z",
+  "generatedAtUtc": "2026-12-23T14:43:46.658Z",
+  "checkedAtUtc": "2026-12-23T14:43:46.658Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -145,29 +145,6 @@
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-494"
     },
     {
-      "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
-      "netUtc": "2026-12-28T20:00:00.000Z",
-      "windowStartUtc": "2026-12-28T20:00:00.000Z",
-      "windowEndUtc": "2026-12-28T23:00:00.000Z",
-      "precision": "hour",
-      "status": "tbc",
-      "vehicle": "Long March 12",
-      "mission": "SatNet LEO Group TBD?",
-      "missionType": "Communications",
-      "orbit": "LEO",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "track": "national",
-      "pad": {
-        "name": "Commercial LC-2",
-        "location": "Wenchang Space Launch Site, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 19.59755,
-        "lon": 110.936481
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/long-march-12-satnet-leo-group-tbd"
-    },
-    {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
       "netUtc": "2026-12-30T18:21:00.000Z",
       "windowStartUtc": "2026-12-30T18:21:00.000Z",
@@ -191,6 +168,29 @@
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-19"
     },
     {
+      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+      "netUtc": "2026-12-31T00:00:00.000Z",
+      "windowStartUtc": "2026-12-31T00:00:00.000Z",
+      "windowEndUtc": "2026-12-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "Soyuz 2.1b Fregat",
+      "mission": "Kosmos (EKS 7/Tundra 7?)",
+      "missionType": "Government/Top Secret",
+      "orbit": "Elliptical",
+      "provider": "Russian Space Forces",
+      "track": "national",
+      "pad": {
+        "name": "Unknown Pad",
+        "location": "Plesetsk Cosmodrome, Russian Federation",
+        "countryCode": "RU",
+        "lat": 62.925556,
+        "lon": 40.577778
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/soyuz-21bfregat-kosmos-eks-7tundra-7"
+    },
+    {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -212,29 +212,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/vega-c-iride-1"
-    },
-    {
-      "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "year",
-      "status": "tbd",
-      "vehicle": "Long March 12A",
-      "mission": "Flight 2",
-      "missionType": "Test Flight",
-      "orbit": "LEO",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "track": "national",
-      "pad": {
-        "name": "Long March 12 series Pad",
-        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 40.891596,
-        "lon": 100.217289
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/long-march-12a-flight-2"
     },
     {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
@@ -281,6 +258,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/h3-30-igs-optical-time-diversification-1"
+    },
+    {
+      "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+      "netUtc": "2027-01-16T14:00:00.000Z",
+      "windowStartUtc": "2027-01-16T14:00:00.000Z",
+      "windowEndUtc": "2027-01-16T18:00:00.000Z",
+      "precision": "hour",
+      "status": "tbc",
+      "vehicle": "Long March 12",
+      "mission": "SatNet LEO Group TBD?",
+      "missionType": "Communications",
+      "orbit": "LEO",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "name": "Commercial LC-2",
+        "location": "Wenchang Space Launch Site, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 19.59755,
+        "lon": 110.936481
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/long-march-12-satnet-leo-group-tbd"
     },
     {
       "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
