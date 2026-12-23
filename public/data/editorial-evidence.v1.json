@@ -1,8 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-23T13:17:59.593Z",
-  "newsCheckedAtUtc": "2026-12-23T13:17:59.593Z",
+  "generatedAtUtc": "2026-12-23T14:17:55.469Z",
+  "newsCheckedAtUtc": "2026-12-23T14:17:55.469Z",
   "cards": [
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight",
+      "title": "Hera’s asteroids spotlit in sunlight",
+      "publishedDate": "2026-12-23",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-23T14:17:55.469Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "An alternative view from the European Space Agency’s Hera mission for planetary defence of the Didymos and Dimorphos asteroids, seen here bathed in direct sunlight from just 13.8 km away.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Most previous images seen so far include angled shadows that highlight surface textures and relief; this is more like looking at the full Moon from Earth.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
@@ -22,7 +43,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "nasa",
@@ -43,7 +64,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "nasa",
@@ -60,7 +81,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "esa",
@@ -77,7 +98,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "esa",
@@ -98,7 +119,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "esa",
@@ -119,7 +140,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "nasa",
@@ -140,7 +161,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "nasa",
@@ -164,7 +185,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "nasa",
@@ -181,7 +202,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "esa",
@@ -202,7 +223,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "esa",
@@ -223,7 +244,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "esa",
@@ -244,7 +265,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "esa",
@@ -261,7 +282,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "esa",
@@ -278,7 +299,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "esa",
@@ -295,7 +316,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "esa",
@@ -316,7 +337,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "esa",
@@ -337,7 +358,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "esa",
@@ -354,7 +375,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "esa",
@@ -371,7 +392,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     },
     {
       "sourceId": "esa",
@@ -392,28 +413,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
-    },
-    {
-      "sourceId": "esa",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
-      "title": "Hera’s asteroid shows its crater face",
-      "publishedDate": "2026-12-03",
-      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
-      "extractedAtUtc": "2026-12-19T05:18:06.999Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "The outsized asteroid crater due to a spacecraft impact is picked out in shadow in this image from the European Space Agency’s Hera mission.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "The entire side of the smaller asteroid, Dimorphos, facing the larger asteroid Didymos, was turned into a flattened crater by NASA’s DART spacecraft colliding with it in 2022.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T13:17:59.593Z"
+      "sourceCheckedAtUtc": "2026-12-23T14:17:55.469Z"
     }
   ],
   "diagnostics": [
@@ -423,12 +423,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-23T13:17:59.593Z",
+      "lastAttemptAtUtc": "2026-12-23T14:17:55.469Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 362
+      "consecutiveFailures": 363
     },
     {
       "sourceId": "spacex-investor",
@@ -436,12 +436,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-23T13:17:59.593Z",
+      "lastAttemptAtUtc": "2026-12-23T14:17:55.469Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 362
+      "consecutiveFailures": 363
     },
     {
       "sourceId": "spacex-sec",
@@ -449,8 +449,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-23T13:17:59.593Z",
-      "lastSuccessAtUtc": "2026-12-23T13:17:59.593Z",
+      "lastAttemptAtUtc": "2026-12-23T14:17:55.469Z",
+      "lastSuccessAtUtc": "2026-12-23T14:17:55.469Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -462,8 +462,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-23T13:17:59.593Z",
-      "lastSuccessAtUtc": "2026-12-23T13:17:59.593Z",
+      "lastAttemptAtUtc": "2026-12-23T14:17:55.469Z",
+      "lastSuccessAtUtc": "2026-12-23T14:17:55.469Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -475,12 +475,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-23T13:17:59.593Z",
+      "lastAttemptAtUtc": "2026-12-23T14:17:55.469Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 362
+      "consecutiveFailures": 363
     },
     {
       "sourceId": "roscosmos",
@@ -488,12 +488,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-23T13:17:59.593Z",
+      "lastAttemptAtUtc": "2026-12-23T14:17:55.469Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 362
+      "consecutiveFailures": 363
     },
     {
       "sourceId": "expace",
