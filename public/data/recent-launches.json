@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-23T06:44:04.472Z",
-  "checkedAtUtc": "2026-12-23T06:44:04.472Z",
+  "generatedAtUtc": "2026-12-23T08:43:46.112Z",
+  "checkedAtUtc": "2026-12-23T08:43:46.112Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -563,6 +563,24 @@
         "lon": -97.15799
       },
       "url": "https://spacelaunchnow.me/launch/starship-starlink-group-31-3-starship-flight-16"
+    },
+    {
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "utc": "2026-12-23T05:16:00.000Z",
+      "outcome": "success",
+      "vehicle": "Electron",
+      "mission": "LOX'd & Loaded (LOXSAT 1)",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "id": 185,
+        "name": "Rocket Lab Launch Complex 1B",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.262833,
+        "lon": 177.864469
+      },
+      "url": "https://spacelaunchnow.me/launch/electron-loxd-loaded-loxsat-1"
     }
   ]
 }
