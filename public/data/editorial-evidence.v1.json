@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-22T23:17:53.619Z",
-  "newsCheckedAtUtc": "2026-12-22T23:17:53.619Z",
+  "generatedAtUtc": "2026-12-23T00:17:55.067Z",
+  "newsCheckedAtUtc": "2026-12-23T00:17:55.067Z",
   "cards": [
     {
       "sourceId": "nasa",
@@ -22,7 +22,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "nasa",
@@ -43,7 +43,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "nasa",
@@ -60,7 +60,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "esa",
@@ -77,7 +77,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "esa",
@@ -98,7 +98,28 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+      "publishedDate": "2026-12-22",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-23T00:17:55.067Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Following a technical event affecting the launcher’s ground support means, the launch has been postponed to early January 2027.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The new launch date will be announced soon.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "nasa",
@@ -119,7 +140,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "nasa",
@@ -143,7 +164,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "nasa",
@@ -160,7 +181,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "nasa",
@@ -184,7 +205,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "esa",
@@ -205,7 +226,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "esa",
@@ -226,24 +247,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
-    },
-    {
-      "sourceId": "esa",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-      "publishedDate": "2026-12-21",
-      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
-      "extractedAtUtc": "2026-12-22T00:18:19.443Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Due to unfavourable weather conditions, the launch is rescheduled to 23 December at 01:36 CET (22 December at 21:36 local time).",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "esa",
@@ -264,7 +268,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "esa",
@@ -281,7 +285,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "esa",
@@ -298,7 +302,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "esa",
@@ -315,7 +319,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "esa",
@@ -336,7 +340,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "esa",
@@ -357,7 +361,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "esa",
@@ -374,7 +378,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "esa",
@@ -391,7 +395,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "esa",
@@ -412,7 +416,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     },
     {
       "sourceId": "esa",
@@ -433,7 +437,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-22T23:17:53.619Z"
+      "sourceCheckedAtUtc": "2026-12-23T00:17:55.067Z"
     }
   ],
   "diagnostics": [
@@ -443,12 +447,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-22T23:17:53.619Z",
+      "lastAttemptAtUtc": "2026-12-23T00:17:55.067Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 346
+      "consecutiveFailures": 347
     },
     {
       "sourceId": "spacex-investor",
@@ -456,12 +460,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-22T23:17:53.619Z",
+      "lastAttemptAtUtc": "2026-12-23T00:17:55.067Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 346
+      "consecutiveFailures": 347
     },
     {
       "sourceId": "spacex-sec",
@@ -469,8 +473,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-22T23:17:53.619Z",
-      "lastSuccessAtUtc": "2026-12-22T23:17:53.619Z",
+      "lastAttemptAtUtc": "2026-12-23T00:17:55.067Z",
+      "lastSuccessAtUtc": "2026-12-23T00:17:55.067Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -482,8 +486,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-22T23:17:53.619Z",
-      "lastSuccessAtUtc": "2026-12-22T23:17:53.619Z",
+      "lastAttemptAtUtc": "2026-12-23T00:17:55.067Z",
+      "lastSuccessAtUtc": "2026-12-23T00:17:55.067Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -495,12 +499,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-22T23:17:53.619Z",
+      "lastAttemptAtUtc": "2026-12-23T00:17:55.067Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 346
+      "consecutiveFailures": 347
     },
     {
       "sourceId": "roscosmos",
@@ -508,12 +512,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-22T23:17:53.619Z",
+      "lastAttemptAtUtc": "2026-12-23T00:17:55.067Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 346
+      "consecutiveFailures": 347
     },
     {
       "sourceId": "expace",
