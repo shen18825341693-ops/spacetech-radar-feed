@@ -1,8 +1,55 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-23T20:17:57.070Z",
-  "newsCheckedAtUtc": "2026-12-23T20:17:57.070Z",
+  "generatedAtUtc": "2026-12-23T20:40:49.742Z",
+  "newsCheckedAtUtc": "2026-12-23T20:40:49.742Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "publishedDate": "2026-12-23",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-23T20:40:49.742Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/e1a-pia26783-moonfall-commercial-drone-test.jpg?w=1024",
+          "label": "Two men lean over a large, multirotor drone equipped with scientific instruments. They stand on dry, rocky ground beneath a bright sky.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/e2-pia26784-moonfall-drone-mockup.jpg?w=2048",
+          "label": "Five men gather around a large, spherical spacecraft model mounted on a wheeled cart inside a brightly lit engineering lab lined with shelves of hardware.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "publishedDate": "2026-12-23",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-23T20:40:49.742Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
+    },
     {
       "sourceId": "esa",
       "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight",
@@ -22,7 +69,66 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T20:17:57.070Z"
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "publishedDate": "2026-12-22",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-23T20:40:49.742Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The agency is targeting no earlier than 6 a.m.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "publishedDate": "2026-12-22",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-23T20:40:49.742Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Editor’s note: This advisory was updated on Dec.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "publishedDate": "2026-12-22",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-23T20:40:49.742Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
     },
     {
       "sourceId": "esa",
@@ -39,7 +145,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T20:17:57.070Z"
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
     },
     {
       "sourceId": "esa",
@@ -60,7 +166,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T20:17:57.070Z"
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
     },
     {
       "sourceId": "esa",
@@ -81,7 +187,28 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T20:17:57.070Z"
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "publishedDate": "2026-12-21",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-23T20:40:49.742Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
     },
     {
       "sourceId": "esa",
@@ -102,7 +229,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T20:17:57.070Z"
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
     },
     {
       "sourceId": "esa",
@@ -123,7 +250,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T20:17:57.070Z"
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
     },
     {
       "sourceId": "esa",
@@ -144,7 +271,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T20:17:57.070Z"
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
     },
     {
       "sourceId": "esa",
@@ -161,7 +288,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T20:17:57.070Z"
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
     },
     {
       "sourceId": "esa",
@@ -178,7 +305,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T20:17:57.070Z"
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
     },
     {
       "sourceId": "esa",
@@ -195,7 +322,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T20:17:57.070Z"
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
     },
     {
       "sourceId": "esa",
@@ -216,7 +343,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T20:17:57.070Z"
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
     },
     {
       "sourceId": "esa",
@@ -237,7 +364,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T20:17:57.070Z"
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
     },
     {
       "sourceId": "esa",
@@ -254,7 +381,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T20:17:57.070Z"
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
     },
     {
       "sourceId": "esa",
@@ -271,7 +398,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T20:17:57.070Z"
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
     },
     {
       "sourceId": "esa",
@@ -292,7 +419,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-23T20:17:57.070Z"
+      "sourceCheckedAtUtc": "2026-12-23T20:40:49.742Z"
     }
   ],
   "diagnostics": [
@@ -302,12 +429,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-23T20:17:57.070Z",
+      "lastAttemptAtUtc": "2026-12-23T20:40:49.742Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 370
+      "consecutiveFailures": 371
     },
     {
       "sourceId": "spacex-investor",
@@ -315,12 +442,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-23T20:17:57.070Z",
+      "lastAttemptAtUtc": "2026-12-23T20:40:49.742Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 370
+      "consecutiveFailures": 371
     },
     {
       "sourceId": "spacex-sec",
@@ -328,8 +455,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-23T20:17:57.070Z",
-      "lastSuccessAtUtc": "2026-12-23T20:17:57.070Z",
+      "lastAttemptAtUtc": "2026-12-23T20:40:49.742Z",
+      "lastSuccessAtUtc": "2026-12-23T20:40:49.742Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -341,8 +468,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-23T20:17:57.070Z",
-      "lastSuccessAtUtc": "2026-12-23T20:17:57.070Z",
+      "lastAttemptAtUtc": "2026-12-23T20:40:49.742Z",
+      "lastSuccessAtUtc": "2026-12-23T20:40:49.742Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -354,12 +481,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-23T20:17:57.070Z",
+      "lastAttemptAtUtc": "2026-12-23T20:40:49.742Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 370
+      "consecutiveFailures": 371
     },
     {
       "sourceId": "roscosmos",
@@ -367,12 +494,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-23T20:17:57.070Z",
+      "lastAttemptAtUtc": "2026-12-23T20:40:49.742Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 370
+      "consecutiveFailures": 371
     },
     {
       "sourceId": "expace",
