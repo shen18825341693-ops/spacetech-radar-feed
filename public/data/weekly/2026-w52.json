@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-24T12:44:09.651Z",
+  "updatedAtUtc": "2026-12-24T14:43:45.244Z",
   "launches": [
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -79,6 +79,66 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
+      "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-24T14:17:57.104Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
+      "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-24T14:17:57.104Z"
+    },
+    {
+      "id": "https://exolaunch.com/news_140",
+      "url": "https://exolaunch.com/news_140",
+      "title": "Skyroot and Exolaunch Announce Strategic Partnership Agreement",
+      "sourceId": "skyroot",
+      "track": "commercial",
+      "entityIds": [
+        "skyroot"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-24T13:17:56.898Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
+      "title": "星河动力航天完成24亿元D轮融资",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-24T13:17:56.898Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
+      "title": "星河动力智神星一号可重复使用运载火箭一子级动力系统海上试车圆满成功",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-24T13:17:56.898Z"
+    },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
@@ -164,18 +224,6 @@
       "firstSeenAtUtc": "2026-12-24T10:17:54.718Z"
     },
     {
-      "id": "https://exolaunch.com/news_140",
-      "url": "https://exolaunch.com/news_140",
-      "title": "Skyroot and Exolaunch Announce Strategic Partnership Agreement",
-      "sourceId": "skyroot",
-      "track": "commercial",
-      "entityIds": [
-        "skyroot"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T09:17:54.172Z"
-    },
-    {
       "id": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
       "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
       "title": "PM Modi Inaugurates Skyroot’s Infinity Campus",
@@ -186,30 +234,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-24T09:17:54.172Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
-      "title": "星河动力航天完成24亿元D轮融资",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T08:50:06.130Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
-      "title": "星河动力智神星一号可重复使用运载火箭一子级动力系统海上试车圆满成功",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T08:50:06.130Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
@@ -246,30 +270,6 @@
       ],
       "publishedDate": "2026-12-24",
       "firstSeenAtUtc": "2026-12-24T08:17:59.433Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
-      "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T04:17:55.395Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T04:17:55.395Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
