@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-24T10:43:43.465Z",
-  "checkedAtUtc": "2026-12-24T10:43:43.465Z",
+  "generatedAtUtc": "2026-12-24T12:44:08.992Z",
+  "checkedAtUtc": "2026-12-24T12:44:08.992Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "7bdc412b-c965-4517-a131-f57a01189803",
-      "utc": "2026-11-24T11:14:52.000Z",
-      "outcome": "success",
-      "vehicle": "Ariane 64 Block 2",
-      "mission": "Amazon Leo (LE-04)",
-      "provider": "Arianespace",
-      "track": "national",
-      "pad": {
-        "id": 67,
-        "name": "Ariane Launch Area 4",
-        "location": "Guiana Space Centre, French Guiana",
-        "countryCode": "GF",
-        "lat": 5.256319,
-        "lon": -52.786838
-      },
-      "url": "https://spacelaunchnow.me/launch/ariane-64-block-2-amazon-leo-le-04"
-    },
     {
       "id": "460d9db7-eaf6-4cd9-b095-cff433534c09",
       "utc": "2026-11-24T16:08:59.000Z",
