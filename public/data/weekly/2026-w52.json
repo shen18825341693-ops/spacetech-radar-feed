@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-23T22:44:10.564Z",
+  "updatedAtUtc": "2026-12-24T00:43:50.221Z",
   "launches": [
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -79,6 +79,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-23",
+      "firstSeenAtUtc": "2026-12-24T00:17:59.591Z"
+    },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
       "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
@@ -539,18 +551,6 @@
       "id": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
       "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
       "title": "Artemis solar wing controller tested in Europe",
-      "sourceId": "esa",
-      "track": "national",
-      "entityIds": [
-        "europe"
-      ],
-      "publishedDate": "2026-12-22",
-      "firstSeenAtUtc": "2026-12-22T10:17:55.571Z"
-    },
-    {
-      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
-      "title": "Extended Hera mission will go to unknown asteroid",
       "sourceId": "esa",
       "track": "national",
       "entityIds": [
