@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-24T17:27:32.122Z",
-  "checkedAtUtc": "2026-12-24T17:27:32.122Z",
+  "generatedAtUtc": "2026-12-24T18:43:45.760Z",
+  "checkedAtUtc": "2026-12-24T18:43:45.760Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -145,29 +145,6 @@
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-494"
     },
     {
-      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-      "netUtc": "2026-12-30T18:21:00.000Z",
-      "windowStartUtc": "2026-12-30T18:21:00.000Z",
-      "windowEndUtc": "2026-12-30T22:21:00.000Z",
-      "precision": "minute",
-      "status": "go",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "Starlink Group 15-19",
-      "missionType": "Communications",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-19"
-    },
-    {
       "id": "82949491-5117-4e7c-8d48-10304d2868ca",
       "netUtc": "2026-12-31T00:00:00.000Z",
       "windowStartUtc": "2026-12-31T00:00:00.000Z",
@@ -189,6 +166,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/soyuz-21bfregat-kosmos-eks-7tundra-7"
+    },
+    {
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "netUtc": "2027-01-02T17:38:00.000Z",
+      "windowStartUtc": "2027-01-02T17:38:00.000Z",
+      "windowEndUtc": "2027-01-02T21:38:00.000Z",
+      "precision": "minute",
+      "status": "go",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "Starlink Group 15-19",
+      "missionType": "Communications",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-19"
     },
     {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
