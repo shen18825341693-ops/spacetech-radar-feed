@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-24T20:43:50.086Z",
+  "updatedAtUtc": "2026-12-24T22:43:47.796Z",
   "launches": [
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -107,7 +107,7 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T20:17:56.260Z"
+      "firstSeenAtUtc": "2026-12-24T22:17:52.839Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
@@ -119,7 +119,7 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T20:17:56.260Z"
+      "firstSeenAtUtc": "2026-12-24T22:17:52.839Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
@@ -131,7 +131,7 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T20:17:56.260Z"
+      "firstSeenAtUtc": "2026-12-24T22:17:52.839Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html",
@@ -143,7 +143,7 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T20:17:56.260Z"
+      "firstSeenAtUtc": "2026-12-24T22:17:52.839Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
@@ -155,7 +155,7 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T20:17:56.260Z"
+      "firstSeenAtUtc": "2026-12-24T22:17:52.839Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
