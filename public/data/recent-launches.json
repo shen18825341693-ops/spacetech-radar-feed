@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-24T09:24:26.395Z",
-  "checkedAtUtc": "2026-12-24T09:24:26.395Z",
+  "generatedAtUtc": "2026-12-24T10:43:43.465Z",
+  "checkedAtUtc": "2026-12-24T10:43:43.465Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "8dd5de11-831b-445f-86f0-bffefe0550d9",
-      "utc": "2026-11-24T10:17:46.000Z",
-      "outcome": "success",
-      "vehicle": "Soyuz 2.1b",
-      "mission": "Progress MS-36 (97P)",
-      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-      "track": "national",
-      "pad": {
-        "id": 20,
-        "name": "31/6",
-        "location": "Baikonur Cosmodrome, Republic of Kazakhstan",
-        "countryCode": "KZ",
-        "lat": 45.996034,
-        "lon": 63.564003
-      },
-      "url": "https://spacelaunchnow.me/launch/soyuz-21b-progress-ms-36-97p"
-    },
     {
       "id": "7bdc412b-c965-4517-a131-f57a01189803",
       "utc": "2026-11-24T11:14:52.000Z",
