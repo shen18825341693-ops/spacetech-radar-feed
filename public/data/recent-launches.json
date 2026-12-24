@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-24T14:43:44.745Z",
-  "checkedAtUtc": "2026-12-24T14:43:44.745Z",
+  "generatedAtUtc": "2026-12-24T16:43:44.837Z",
+  "checkedAtUtc": "2026-12-24T16:43:44.837Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "460d9db7-eaf6-4cd9-b095-cff433534c09",
-      "utc": "2026-11-24T16:08:59.000Z",
-      "outcome": "success",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "USSF-266",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "id": 16,
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-266"
-    },
     {
       "id": "c9605b67-8a53-4239-a8ae-577fe3b79799",
       "utc": "2026-11-25T00:18:52.000Z",
@@ -545,6 +527,24 @@
         "lon": 177.864469
       },
       "url": "https://spacelaunchnow.me/launch/electron-loxd-loaded-loxsat-1"
+    },
+    {
+      "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+      "utc": "2026-12-24T14:27:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 2C",
+      "mission": "Yaogan 51-01 to 03",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 66,
+        "name": "Launch Complex 3 (LC-3/LA-1)",
+        "location": "Xichang Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 28.247059,
+        "lon": 102.029008
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-2c-yaogan-51-01-to-03"
     }
   ]
 }
