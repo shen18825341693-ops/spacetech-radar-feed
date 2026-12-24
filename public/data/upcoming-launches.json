@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-24T18:43:45.760Z",
-  "checkedAtUtc": "2026-12-24T18:43:45.760Z",
+  "generatedAtUtc": "2026-12-24T20:43:49.153Z",
+  "checkedAtUtc": "2026-12-24T20:43:49.153Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -28,29 +28,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/long-march-4b-unknown-payload"
-    },
-    {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "netUtc": "2026-12-26T12:45:00.000Z",
-      "windowStartUtc": "2026-12-26T12:45:00.000Z",
-      "windowEndUtc": "2026-12-26T15:00:00.000Z",
-      "precision": "hour",
-      "status": "go",
-      "vehicle": "Electron",
-      "mission": "BlackSky Gen-3 7",
-      "missionType": "Earth Science",
-      "orbit": "LEO",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.260881,
-        "lon": 177.865826
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/electron-blacksky-gen-3-7"
     },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -97,6 +74,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/smart-dragon-3-geely-constellation-group-07"
+    },
+    {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "netUtc": "2026-12-27T12:15:00.000Z",
+      "windowStartUtc": "2026-12-27T12:15:00.000Z",
+      "windowEndUtc": "2026-12-27T15:00:00.000Z",
+      "precision": "hour",
+      "status": "go",
+      "vehicle": "Electron",
+      "mission": "BlackSky Gen-3 7",
+      "missionType": "Earth Science",
+      "orbit": "LEO",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "name": "Unknown Pad",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.260881,
+        "lon": 177.865826
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/electron-blacksky-gen-3-7"
     },
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -189,29 +189,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-19"
-    },
-    {
-      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
-      "netUtc": "2027-01-03T08:50:00.000Z",
-      "windowStartUtc": "2027-01-03T08:50:00.000Z",
-      "windowEndUtc": "2027-01-03T12:50:00.000Z",
-      "precision": "minute",
-      "status": "tbc",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "NROL-195",
-      "missionType": "Government/Top Secret",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-195"
     },
     {
       "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
@@ -419,6 +396,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-2-transport-layer-c"
+    },
+    {
+      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+      "netUtc": "2027-01-31T00:00:00.000Z",
+      "windowStartUtc": "2027-01-31T00:00:00.000Z",
+      "windowEndUtc": "2027-01-31T00:00:00.000Z",
+      "precision": "month",
+      "status": "tbd",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "NROL-195",
+      "missionType": "Government/Top Secret",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-195"
     },
     {
       "id": "602dd99f-c8da-43cb-b984-424ce57a50de",
