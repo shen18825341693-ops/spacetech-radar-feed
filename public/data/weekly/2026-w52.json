@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-25T04:43:48.326Z",
+  "updatedAtUtc": "2026-12-25T06:43:45.243Z",
   "launches": [
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -98,6 +98,66 @@
   ],
   "news": [
     {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
+      "title": "星河动力航天完成24亿元D轮融资",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-25T06:17:55.789Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
+      "title": "星河动力智神星一号可重复使用运载火箭一子级动力系统海上试车圆满成功",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-25T06:17:55.789Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
+      "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-25T06:17:55.789Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
+      "title": "“希望”升空，喜迎商业航天开门红！谷神星一号海上发射圆满成功！",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-25T06:17:55.789Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
+      "title": "工艺革新，星河动力 CQ-50 发动机交付速度再提升",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-25T06:17:55.789Z"
+    },
+    {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
       "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
       "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
@@ -132,30 +192,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-25T04:17:53.732Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
-      "title": "星河动力航天完成24亿元D轮融资",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T03:17:58.248Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
-      "title": "星河动力智神星一号可重复使用运载火箭一子级动力系统海上试车圆满成功",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T03:17:58.248Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
@@ -218,18 +254,6 @@
       "firstSeenAtUtc": "2026-12-25T02:33:46.124Z"
     },
     {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T00:18:14.267Z"
-    },
-    {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
       "title": "我国成功发射遥感五十六号22-27星",
@@ -252,30 +276,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-24T22:17:52.839Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
-      "title": "“希望”升空，喜迎商业航天开门红！谷神星一号海上发射圆满成功！",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T18:18:06.515Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
-      "title": "工艺革新，星河动力 CQ-50 发动机交付速度再提升",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T18:18:06.515Z"
     },
     {
       "id": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
