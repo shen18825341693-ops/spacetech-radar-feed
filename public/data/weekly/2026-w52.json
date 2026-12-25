@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-25T16:43:47.866Z",
+  "updatedAtUtc": "2026-12-25T18:43:44.366Z",
   "launches": [
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -98,6 +98,18 @@
   ],
   "news": [
     {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
+      "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-25T18:17:55.239Z"
+    },
+    {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
       "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
       "title": "“希望”升空，喜迎商业航天开门红！谷神星一号海上发射圆满成功！",
@@ -107,7 +119,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T16:17:56.740Z"
+      "firstSeenAtUtc": "2026-12-25T17:43:55.292Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
@@ -119,19 +131,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T16:17:56.740Z"
-    },
-    {
-      "id": "https://exolaunch.com/news_140",
-      "url": "https://exolaunch.com/news_140",
-      "title": "Skyroot and Exolaunch Announce Strategic Partnership Agreement",
-      "sourceId": "skyroot",
-      "track": "commercial",
-      "entityIds": [
-        "skyroot"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T16:17:56.740Z"
+      "firstSeenAtUtc": "2026-12-25T17:43:55.292Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
@@ -143,7 +143,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T16:17:56.740Z"
+      "firstSeenAtUtc": "2026-12-25T17:43:55.292Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
@@ -153,6 +153,18 @@
       "track": "commercial",
       "entityIds": [
         "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-25T17:43:55.292Z"
+    },
+    {
+      "id": "https://exolaunch.com/news_140",
+      "url": "https://exolaunch.com/news_140",
+      "title": "Skyroot and Exolaunch Announce Strategic Partnership Agreement",
+      "sourceId": "skyroot",
+      "track": "commercial",
+      "entityIds": [
+        "skyroot"
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-25T16:17:56.740Z"
@@ -288,18 +300,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-25T08:17:55.732Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
-      "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T07:17:56.148Z"
     },
     {
       "id": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
