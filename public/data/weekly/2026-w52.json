@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-25T14:43:46.611Z",
+  "updatedAtUtc": "2026-12-25T15:59:26.102Z",
   "launches": [
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -97,6 +97,66 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830460/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830460/content.html",
+      "title": "单忠德会见巴基斯坦空间和外大气层研究委员会主席穆罕默德·优素福·汗",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-25T15:17:54.508Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
+      "title": "单忠德出席金砖国家航天机构合作会议国家航天局将担任2027年金砖国家航天领域主席机构",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-25T15:17:54.508Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
+      "title": "我国又一型重复使用火箭完成垂直起降技术验证",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-25T15:17:54.508Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
+      "title": "我国成功发射遥感五十号05星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-25T15:17:54.508Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830475/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830475/content.html",
+      "title": "我国成功发射遥感五十一号01-03星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-25T15:17:54.508Z"
+    },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
@@ -254,18 +314,6 @@
       "firstSeenAtUtc": "2026-12-25T04:17:53.732Z"
     },
     {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830460/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830460/content.html",
-      "title": "单忠德会见巴基斯坦空间和外大气层研究委员会主席穆罕默德·优素福·汗",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T02:33:46.124Z"
-    },
-    {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
       "title": "我国成功发射遥感五十六号22-27星",
@@ -312,42 +360,6 @@
       ],
       "publishedDate": "2026-12-24",
       "firstSeenAtUtc": "2026-12-24T08:17:59.433Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
-      "title": "单忠德出席金砖国家航天机构合作会议国家航天局将担任2027年金砖国家航天领域主席机构",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T03:18:00.225Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
-      "title": "我国又一型重复使用火箭完成垂直起降技术验证",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T03:18:00.225Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
-      "title": "我国成功发射遥感五十号05星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T02:17:57.635Z"
     },
     {
       "id": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
@@ -564,18 +576,6 @@
       ],
       "publishedDate": "2026-12-22",
       "firstSeenAtUtc": "2026-12-22T23:17:53.619Z"
-    },
-    {
-      "id": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
-      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-22",
-      "firstSeenAtUtc": "2026-12-22T22:18:06.976Z"
     }
   ]
 }
