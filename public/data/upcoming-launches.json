@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-25T20:43:45.229Z",
-  "checkedAtUtc": "2026-12-25T20:43:45.229Z",
+  "generatedAtUtc": "2026-12-25T21:37:53.489Z",
+  "checkedAtUtc": "2026-12-25T21:37:53.489Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -31,10 +31,10 @@
     },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "netUtc": "2026-12-26T19:18:00.000Z",
+      "netUtc": "2026-12-26T20:00:00.000Z",
       "windowStartUtc": "2026-12-26T19:18:00.000Z",
       "windowEndUtc": "2026-12-26T23:18:00.000Z",
-      "precision": "minute",
+      "precision": "second",
       "status": "go",
       "vehicle": "Falcon 9 Block 5",
       "mission": "Starlink Group 15-21",
