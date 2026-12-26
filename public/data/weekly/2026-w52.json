@@ -3,8 +3,44 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-26T10:43:43.733Z",
+  "updatedAtUtc": "2026-12-26T12:43:47.606Z",
   "launches": [
+    {
+      "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+      "utc": "2026-12-26T11:40:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 4B",
+      "mission": "Yaogan 56-04 to 09",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 22,
+        "name": "Launch Area 94 (SLS-2 / 603)",
+        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 40.960482,
+        "lon": 100.298059
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-4b-yaogan-56-04-to-09"
+    },
+    {
+      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+      "utc": "2026-12-26T05:30:00.000Z",
+      "outcome": "success",
+      "vehicle": "Soyuz 2.1b Fregat",
+      "mission": "Kosmos (EKS 7/Tundra 7?)",
+      "provider": "Russian Space Forces",
+      "track": "national",
+      "pad": {
+        "id": 85,
+        "name": "43/4 (43R)",
+        "location": "Plesetsk Cosmodrome, Russian Federation",
+        "countryCode": "RU",
+        "lat": 62.92883,
+        "lon": 40.457098
+      },
+      "url": "https://spacelaunchnow.me/launch/soyuz-21bfregat-kosmos-eks-7tundra-7"
+    },
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
       "utc": "2026-12-24T14:27:00.000Z",
@@ -107,7 +143,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T10:17:54.390Z"
+      "firstSeenAtUtc": "2026-12-26T12:18:14.220Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
@@ -119,7 +155,31 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T10:17:54.390Z"
+      "firstSeenAtUtc": "2026-12-26T12:18:14.220Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
+      "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-26T11:17:54.529Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
+      "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-26T11:17:54.529Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
@@ -156,18 +216,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-26T10:17:54.390Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
-      "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T08:18:15.873Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
@@ -288,18 +336,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-25T15:17:54.508Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T08:17:55.732Z"
     },
     {
       "id": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",

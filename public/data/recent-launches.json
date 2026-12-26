@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-26T10:43:43.239Z",
-  "checkedAtUtc": "2026-12-26T10:43:43.239Z",
+  "generatedAtUtc": "2026-12-26T12:43:46.889Z",
+  "checkedAtUtc": "2026-12-26T12:43:46.889Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -509,6 +509,42 @@
         "lon": 102.029008
       },
       "url": "https://spacelaunchnow.me/launch/long-march-2c-yaogan-51-01-to-03"
+    },
+    {
+      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+      "utc": "2026-12-26T05:30:00.000Z",
+      "outcome": "success",
+      "vehicle": "Soyuz 2.1b Fregat",
+      "mission": "Kosmos (EKS 7/Tundra 7?)",
+      "provider": "Russian Space Forces",
+      "track": "national",
+      "pad": {
+        "id": 85,
+        "name": "43/4 (43R)",
+        "location": "Plesetsk Cosmodrome, Russian Federation",
+        "countryCode": "RU",
+        "lat": 62.92883,
+        "lon": 40.457098
+      },
+      "url": "https://spacelaunchnow.me/launch/soyuz-21bfregat-kosmos-eks-7tundra-7"
+    },
+    {
+      "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+      "utc": "2026-12-26T11:40:00.000Z",
+      "outcome": "success",
+      "vehicle": "Long March 4B",
+      "mission": "Yaogan 56-04 to 09",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "track": "national",
+      "pad": {
+        "id": 22,
+        "name": "Launch Area 94 (SLS-2 / 603)",
+        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "countryCode": "CN",
+        "lat": 40.960482,
+        "lon": 100.298059
+      },
+      "url": "https://spacelaunchnow.me/launch/long-march-4b-yaogan-56-04-to-09"
     }
   ]
 }

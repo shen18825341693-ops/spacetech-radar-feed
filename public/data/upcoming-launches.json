@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-26T10:43:43.486Z",
-  "checkedAtUtc": "2026-12-26T10:43:43.486Z",
+  "generatedAtUtc": "2026-12-26T12:43:47.382Z",
+  "checkedAtUtc": "2026-12-26T12:43:47.382Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-      "netUtc": "2026-12-26T11:40:00.000Z",
-      "windowStartUtc": "2026-12-26T11:32:00.000Z",
-      "windowEndUtc": "2026-12-26T11:54:00.000Z",
-      "precision": "hour",
-      "status": "go",
-      "vehicle": "Long March 4B",
-      "mission": "Unknown Payload",
-      "missionType": "Unknown",
-      "orbit": "N/A",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "track": "national",
-      "pad": {
-        "name": "Launch Area 94 (SLS-2 / 603)",
-        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 40.960482,
-        "lon": 100.298059
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/long-march-4b-unknown-payload"
-    },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "netUtc": "2026-12-26T20:00:00.000Z",
@@ -143,29 +120,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-494"
-    },
-    {
-      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "netUtc": "2026-12-31T00:00:00.000Z",
-      "windowStartUtc": "2026-12-31T00:00:00.000Z",
-      "windowEndUtc": "2026-12-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Soyuz 2.1b Fregat",
-      "mission": "Kosmos (EKS 7/Tundra 7?)",
-      "missionType": "Government/Top Secret",
-      "orbit": "Elliptical",
-      "provider": "Russian Space Forces",
-      "track": "national",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Plesetsk Cosmodrome, Russian Federation",
-        "countryCode": "RU",
-        "lat": 62.925556,
-        "lon": 40.577778
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/soyuz-21bfregat-kosmos-eks-7tundra-7"
     },
     {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -465,29 +419,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-05"
-    },
-    {
-      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-      "netUtc": "2027-01-31T00:00:00.000Z",
-      "windowStartUtc": "2027-01-31T00:00:00.000Z",
-      "windowEndUtc": "2027-01-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Falcon Heavy",
-      "mission": "Griffin Mission One",
-      "missionType": "Lunar Exploration",
-      "orbit": "LO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Launch Complex 39A",
-        "location": "Kennedy Space Center, FL, USA",
-        "countryCode": "US",
-        "lat": 28.60822681,
-        "lon": -80.60428186
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-heavy-griffin-mission-one"
     },
     {
       "id": "de3d5d91-f115-4a86-b923-203a91a08735",
