@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-26T02:43:59.295Z",
+  "updatedAtUtc": "2026-12-26T04:43:44.079Z",
   "launches": [
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -107,7 +107,7 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T02:17:54.724Z"
+      "firstSeenAtUtc": "2026-12-26T04:17:57.480Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html",
@@ -119,7 +119,7 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T02:17:54.724Z"
+      "firstSeenAtUtc": "2026-12-26T04:17:57.480Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
@@ -131,7 +131,7 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T02:17:54.724Z"
+      "firstSeenAtUtc": "2026-12-26T04:17:57.480Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827960/content.html",
@@ -143,7 +143,19 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T02:17:54.724Z"
+      "firstSeenAtUtc": "2026-12-26T04:17:57.480Z"
+    },
+    {
+      "id": "https://exolaunch.com/news_140",
+      "url": "https://exolaunch.com/news_140",
+      "title": "Skyroot and Exolaunch Announce Strategic Partnership Agreement",
+      "sourceId": "skyroot",
+      "track": "commercial",
+      "entityIds": [
+        "skyroot"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-26T04:17:57.480Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829720/content.html",
@@ -156,18 +168,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-26T02:17:54.724Z"
-    },
-    {
-      "id": "https://exolaunch.com/news_140",
-      "url": "https://exolaunch.com/news_140",
-      "title": "Skyroot and Exolaunch Announce Strategic Partnership Agreement",
-      "sourceId": "skyroot",
-      "track": "commercial",
-      "entityIds": [
-        "skyroot"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T21:17:57.712Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830460/content.html",
