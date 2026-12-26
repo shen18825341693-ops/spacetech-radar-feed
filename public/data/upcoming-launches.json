@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-26T16:43:48.319Z",
-  "checkedAtUtc": "2026-12-26T16:43:48.319Z",
+  "generatedAtUtc": "2026-12-26T18:44:04.956Z",
+  "checkedAtUtc": "2026-12-26T18:44:04.956Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -306,52 +306,6 @@
       "url": "https://spacelaunchnow.me/launch/astra-rocket-4-maiden-flight"
     },
     {
-      "id": "5276b922-e440-466b-9b19-5851a2d67e75",
-      "netUtc": "2027-01-31T00:00:00.000Z",
-      "windowStartUtc": "2027-01-31T00:00:00.000Z",
-      "windowEndUtc": "2027-01-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "SDA Tranche 2 Transport Layer F",
-      "missionType": "Government/Top Secret",
-      "orbit": "PO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-2-transport-layer-f"
-    },
-    {
-      "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
-      "netUtc": "2027-01-31T00:00:00.000Z",
-      "windowStartUtc": "2027-01-31T00:00:00.000Z",
-      "windowEndUtc": "2027-01-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "SDA Tranche 2 Transport Layer C",
-      "missionType": "Government/Top Secret",
-      "orbit": "PO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "countryCode": "US",
-        "lat": 28.458,
-        "lon": -80.528
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-sda-tranche-2-transport-layer-c"
-    },
-    {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
       "netUtc": "2027-01-31T00:00:00.000Z",
       "windowStartUtc": "2027-01-31T00:00:00.000Z",
@@ -419,29 +373,6 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-05"
-    },
-    {
-      "id": "de3d5d91-f115-4a86-b923-203a91a08735",
-      "netUtc": "2027-01-31T00:00:00.000Z",
-      "windowStartUtc": "2027-01-31T00:00:00.000Z",
-      "windowEndUtc": "2027-01-31T00:00:00.000Z",
-      "precision": "month",
-      "status": "tbd",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "Axiom Space Mission 5",
-      "missionType": "Tourism",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 40",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "countryCode": "US",
-        "lat": 28.56194122,
-        "lon": -80.57735736
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-axiom-space-mission-5"
     },
     {
       "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
