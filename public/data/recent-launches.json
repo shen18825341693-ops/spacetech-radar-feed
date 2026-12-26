@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-26T20:43:49.460Z",
-  "checkedAtUtc": "2026-12-26T20:43:49.460Z",
+  "generatedAtUtc": "2026-12-26T22:43:44.739Z",
+  "checkedAtUtc": "2026-12-26T22:43:44.739Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -245,7 +245,7 @@
       "utc": "2026-12-11T10:50:00.000Z",
       "outcome": "success",
       "vehicle": "Angara 1.2",
-      "mission": "Kosmos (Unknown Payload)",
+      "mission": "Kosmos 2622-2625?",
       "provider": "Russian Space Forces",
       "track": "national",
       "pad": {
@@ -256,7 +256,7 @@
         "lat": 62.927319,
         "lon": 40.574897
       },
-      "url": "https://spacelaunchnow.me/launch/angara-12-kosmos-unknown-payload"
+      "url": "https://spacelaunchnow.me/launch/angara-12-kosmos-2622-2625"
     },
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -512,10 +512,10 @@
     },
     {
       "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "utc": "2026-12-26T05:30:00.000Z",
+      "utc": "2026-12-26T03:30:00.000Z",
       "outcome": "success",
       "vehicle": "Soyuz 2.1b Fregat",
-      "mission": "Kosmos (EKS 7/Tundra 7?)",
+      "mission": "Kosmos 2626? (EKS 7/Tundra 7)",
       "provider": "Russian Space Forces",
       "track": "national",
       "pad": {
@@ -526,7 +526,7 @@
         "lat": 62.92883,
         "lon": 40.457098
       },
-      "url": "https://spacelaunchnow.me/launch/soyuz-21bfregat-kosmos-eks-7tundra-7"
+      "url": "https://spacelaunchnow.me/launch/soyuz-21bfregat-kosmos-2626-eks-7tundra-7"
     },
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",

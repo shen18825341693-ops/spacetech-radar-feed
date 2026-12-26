@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-26T20:43:50.273Z",
+  "updatedAtUtc": "2026-12-26T22:43:45.545Z",
   "launches": [
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -25,10 +25,10 @@
     },
     {
       "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "utc": "2026-12-26T05:30:00.000Z",
+      "utc": "2026-12-26T03:30:00.000Z",
       "outcome": "success",
       "vehicle": "Soyuz 2.1b Fregat",
-      "mission": "Kosmos (EKS 7/Tundra 7?)",
+      "mission": "Kosmos 2626? (EKS 7/Tundra 7)",
       "provider": "Russian Space Forces",
       "track": "national",
       "pad": {
@@ -39,7 +39,7 @@
         "lat": 62.92883,
         "lon": 40.457098
       },
-      "url": "https://spacelaunchnow.me/launch/soyuz-21bfregat-kosmos-eks-7tundra-7"
+      "url": "https://spacelaunchnow.me/launch/soyuz-21bfregat-kosmos-2626-eks-7tundra-7"
     },
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -134,18 +134,6 @@
   ],
   "news": [
     {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
-      "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T20:17:54.741Z"
-    },
-    {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
       "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
       "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
@@ -155,7 +143,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T20:17:54.741Z"
+      "firstSeenAtUtc": "2026-12-26T22:17:52.200Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
@@ -167,7 +155,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T19:17:53.750Z"
+      "firstSeenAtUtc": "2026-12-26T22:17:52.200Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
@@ -179,7 +167,43 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T19:17:53.750Z"
+      "firstSeenAtUtc": "2026-12-26T22:17:52.200Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
+      "title": "“希望”升空，喜迎商业航天开门红！谷神星一号海上发射圆满成功！",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-26T22:17:52.200Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
+      "title": "工艺革新，星河动力 CQ-50 发动机交付速度再提升",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-26T22:17:52.200Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
+      "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-26T20:17:54.741Z"
     },
     {
       "id": "https://exolaunch.com/news_140",
@@ -312,30 +336,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-26T14:17:53.322Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
-      "title": "“希望”升空，喜迎商业航天开门红！谷神星一号海上发射圆满成功！",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T12:18:14.220Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
-      "title": "工艺革新，星河动力 CQ-50 发动机交付速度再提升",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T12:18:14.220Z"
     },
     {
       "id": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
