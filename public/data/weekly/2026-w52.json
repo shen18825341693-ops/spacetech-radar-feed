@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-26T12:43:47.606Z",
+  "updatedAtUtc": "2026-12-26T14:44:06.539Z",
   "launches": [
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -133,6 +133,66 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830460/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830460/content.html",
+      "title": "单忠德会见巴基斯坦空间和外大气层研究委员会主席穆罕默德·优素福·汗",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-26T14:17:53.322Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
+      "title": "单忠德出席金砖国家航天机构合作会议国家航天局将担任2027年金砖国家航天领域主席机构",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-26T14:17:53.322Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
+      "title": "我国又一型重复使用火箭完成垂直起降技术验证",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-26T14:17:53.322Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
+      "title": "我国成功发射遥感五十号05星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-26T14:17:53.322Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830475/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830475/content.html",
+      "title": "我国成功发射遥感五十一号01-03星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-26T14:17:53.322Z"
+    },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
       "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
@@ -276,66 +336,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-26T02:17:54.724Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830460/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830460/content.html",
-      "title": "单忠德会见巴基斯坦空间和外大气层研究委员会主席穆罕默德·优素福·汗",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T21:17:57.712Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
-      "title": "单忠德出席金砖国家航天机构合作会议国家航天局将担任2027年金砖国家航天领域主席机构",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T21:17:57.712Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
-      "title": "我国又一型重复使用火箭完成垂直起降技术验证",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T21:17:57.712Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
-      "title": "我国成功发射遥感五十号05星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T21:17:57.712Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830475/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830475/content.html",
-      "title": "我国成功发射遥感五十一号01-03星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T15:17:54.508Z"
     },
     {
       "id": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
