@@ -3,8 +3,26 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-26T22:43:45.545Z",
+  "updatedAtUtc": "2026-12-27T00:05:51.074Z",
   "launches": [
+    {
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "utc": "2026-12-26T22:28:02.000Z",
+      "outcome": "success",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "Starlink Group 15-21",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
+    },
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
       "utc": "2026-12-26T11:40:00.000Z",
@@ -134,6 +152,32 @@
   ],
   "news": [
     {
+      "id": "https://www.spacex.com/launches/ussf494",
+      "url": "https://www.spacex.com/launches/ussf494",
+      "title": "USSF-494 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-27",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-18T21:57:24.672Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
+      "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-26T23:17:55.369Z"
+    },
+    {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
       "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
       "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
@@ -192,18 +236,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-26T22:17:52.200Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
-      "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T20:17:54.741Z"
     },
     {
       "id": "https://exolaunch.com/news_140",
@@ -600,18 +632,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
-    },
-    {
-      "id": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-22",
-      "firstSeenAtUtc": "2026-12-22T23:17:53.619Z"
     }
   ]
 }

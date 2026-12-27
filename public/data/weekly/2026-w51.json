@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": true,
-  "updatedAtUtc": "2026-12-26T22:43:45.545Z",
+  "updatedAtUtc": "2026-12-27T00:05:51.074Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -284,20 +284,6 @@
       ],
       "publishedDate": "2026-12-18",
       "firstSeenAtUtc": "2026-12-18T23:17:54.218Z"
-    },
-    {
-      "id": "https://www.spacex.com/launches/ussf494",
-      "url": "https://www.spacex.com/launches/ussf494",
-      "title": "USSF-494 Mission",
-      "sourceId": "spacex-missions",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-27",
-      "dateKind": "mission",
-      "missionPhase": "planned",
-      "firstSeenAtUtc": "2026-12-18T21:57:24.672Z"
     },
     {
       "id": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
@@ -636,6 +622,18 @@
       ],
       "publishedDate": "2026-12-16",
       "firstSeenAtUtc": "2026-12-16T22:18:02.715Z"
+    },
+    {
+      "id": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
+      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-16",
+      "firstSeenAtUtc": "2026-12-16T20:17:56.932Z"
     }
   ]
 }

@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-26T22:43:45.164Z",
-  "checkedAtUtc": "2026-12-26T22:43:45.164Z",
+  "generatedAtUtc": "2026-12-27T00:05:50.778Z",
+  "checkedAtUtc": "2026-12-27T00:05:50.778Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "netUtc": "2026-12-26T22:28:02.000Z",
-      "windowStartUtc": "2026-12-26T19:18:00.000Z",
-      "windowEndUtc": "2026-12-26T23:18:00.000Z",
-      "precision": "second",
-      "status": "in-flight",
-      "vehicle": "Falcon 9 Block 5",
-      "mission": "Starlink Group 15-21",
-      "missionType": "Communications",
-      "orbit": "LEO",
-      "provider": "SpaceX",
-      "track": "commercial",
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "countryCode": "US",
-        "lat": 34.632,
-        "lon": -120.611
-      },
-      "webcastLive": true,
-      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
-    },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
       "netUtc": "2026-12-27T00:50:00.000Z",
