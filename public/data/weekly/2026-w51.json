@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": true,
-  "updatedAtUtc": "2026-12-27T00:05:51.074Z",
+  "updatedAtUtc": "2026-12-27T00:43:41.650Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -502,20 +502,6 @@
       "firstSeenAtUtc": "2026-12-18T06:17:51.850Z"
     },
     {
-      "id": "https://www.spacex.com/launches/sl-15-21",
-      "url": "https://www.spacex.com/launches/sl-15-21",
-      "title": "Starlink Mission",
-      "sourceId": "spacex-missions",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-18",
-      "dateKind": "mission",
-      "missionPhase": "planned",
-      "firstSeenAtUtc": "2026-12-07T20:17:49.609Z"
-    },
-    {
       "id": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm",
       "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm",
       "title": "Rocket Lab SEC filing 8-K · 2026-12-17",
@@ -634,6 +620,18 @@
       ],
       "publishedDate": "2026-12-16",
       "firstSeenAtUtc": "2026-12-16T20:17:56.932Z"
+    },
+    {
+      "id": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-16",
+      "firstSeenAtUtc": "2026-12-16T17:17:51.943Z"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-27T00:05:51.074Z",
+  "updatedAtUtc": "2026-12-27T00:43:41.650Z",
   "launches": [
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -152,6 +152,18 @@
   ],
   "news": [
     {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
+      "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-27T00:17:52.415Z"
+    },
+    {
       "id": "https://www.spacex.com/launches/ussf494",
       "url": "https://www.spacex.com/launches/ussf494",
       "title": "USSF-494 Mission",
@@ -176,18 +188,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-26T23:17:55.369Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T22:17:52.200Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
@@ -368,6 +368,20 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-26T14:17:53.322Z"
+    },
+    {
+      "id": "https://www.spacex.com/launches/sl-15-21",
+      "url": "https://www.spacex.com/launches/sl-15-21",
+      "title": "Starlink Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2026-12-26",
+      "dateKind": "mission",
+      "missionPhase": "listed",
+      "firstSeenAtUtc": "2026-12-07T20:17:49.609Z"
     },
     {
       "id": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
@@ -613,18 +627,6 @@
       "id": "https://www.isro.gov.in/Ax-04_MissionUpdates_13062025.html",
       "url": "https://www.isro.gov.in/Ax-04_MissionUpdates_13062025.html",
       "title": "Ax-04 Mission Updates",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
-    },
-    {
-      "id": "https://www.isro.gov.in/Ax-04_MissionUpdates_14062025.html",
-      "url": "https://www.isro.gov.in/Ax-04_MissionUpdates_14062025.html",
-      "title": "Ax-04 Mission Press Update",
       "sourceId": "isro",
       "track": "national",
       "entityIds": [

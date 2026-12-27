@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-27T00:05:50.338Z",
-  "checkedAtUtc": "2026-12-27T00:05:50.338Z",
+  "generatedAtUtc": "2026-12-27T00:43:41.066Z",
+  "checkedAtUtc": "2026-12-27T00:43:41.066Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "2093e4fc-ac8c-4296-a1b5-deececee6a72",
-      "utc": "2026-11-27T00:15:00.000Z",
-      "outcome": "success",
-      "vehicle": "Electron",
-      "mission": "Night Owls Never Sleep (StriX Launch 14)",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "id": 185,
-        "name": "Rocket Lab Launch Complex 1B",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.262833,
-        "lon": 177.864469
-      },
-      "url": "https://spacelaunchnow.me/launch/electron-night-owls-never-sleep-strix-launch-14"
-    },
     {
       "id": "a6421db3-7c8a-4cf7-a659-cec195140f7f",
       "utc": "2026-11-27T13:05:00.000Z",
