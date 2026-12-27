@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-27T14:01:17.220Z",
-  "checkedAtUtc": "2026-12-27T14:01:17.220Z",
+  "generatedAtUtc": "2026-12-27T14:43:54.682Z",
+  "checkedAtUtc": "2026-12-27T14:43:54.682Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -8,11 +8,11 @@
   "launches": [
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "netUtc": "2026-12-27T12:45:00.000Z",
+      "netUtc": "2026-12-27T13:56:00.000Z",
       "windowStartUtc": "2026-12-27T12:15:00.000Z",
       "windowEndUtc": "2026-12-27T15:00:00.000Z",
-      "precision": "hour",
-      "status": "go",
+      "precision": "minute",
+      "status": "in-flight",
       "vehicle": "Electron",
       "mission": "BlackSky Gen-3 7",
       "missionType": "Earth Science",
