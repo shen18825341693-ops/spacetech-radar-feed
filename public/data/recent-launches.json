@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-27T00:43:41.066Z",
-  "checkedAtUtc": "2026-12-27T00:43:41.066Z",
+  "generatedAtUtc": "2026-12-27T02:43:40.930Z",
+  "checkedAtUtc": "2026-12-27T02:43:40.930Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -545,6 +545,24 @@
         "lon": -120.611
       },
       "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
+    },
+    {
+      "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+      "utc": "2026-12-27T00:51:00.000Z",
+      "outcome": "success",
+      "vehicle": "Smart Dragon 3",
+      "mission": "Geely Constellation Group 07",
+      "provider": "China Rocket Co. Ltd.",
+      "track": "national",
+      "pad": {
+        "id": 89,
+        "name": "Haiyang offshore launch location",
+        "location": "Haiyang Oriental Spaceport",
+        "countryCode": "CN",
+        "lat": 36.631333,
+        "lon": 121.198361
+      },
+      "url": "https://spacelaunchnow.me/launch/smart-dragon-3-geely-constellation-group-07"
     }
   ]
 }
