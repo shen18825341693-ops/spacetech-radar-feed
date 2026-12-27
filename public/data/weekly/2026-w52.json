@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-27T04:43:44.541Z",
+  "updatedAtUtc": "2026-12-27T06:36:16.059Z",
   "launches": [
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
@@ -179,7 +179,7 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T04:17:55.487Z"
+      "firstSeenAtUtc": "2026-12-27T06:17:56.280Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html",
@@ -191,7 +191,7 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T04:17:55.487Z"
+      "firstSeenAtUtc": "2026-12-27T06:17:56.280Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
@@ -203,7 +203,7 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T04:17:55.487Z"
+      "firstSeenAtUtc": "2026-12-27T06:17:56.280Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827960/content.html",
@@ -215,7 +215,19 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T04:17:55.487Z"
+      "firstSeenAtUtc": "2026-12-27T06:17:56.280Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830475/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830475/content.html",
+      "title": "我国成功发射遥感五十一号01-03星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-27T06:17:56.280Z"
     },
     {
       "id": "https://exolaunch.com/news_140",
@@ -367,18 +379,6 @@
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
       "title": "我国成功发射遥感五十号05星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-26T14:17:53.322Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830475/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830475/content.html",
-      "title": "我国成功发射遥感五十一号01-03星",
       "sourceId": "cnsa",
       "track": "national",
       "entityIds": [
