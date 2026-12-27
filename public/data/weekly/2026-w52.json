@@ -3,8 +3,26 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": false,
-  "updatedAtUtc": "2026-12-27T14:43:54.969Z",
+  "updatedAtUtc": "2026-12-27T16:43:55.896Z",
   "launches": [
+    {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "utc": "2026-12-27T13:56:00.000Z",
+      "outcome": "success",
+      "vehicle": "Electron",
+      "mission": "The Fast And The Curious (BlackSky Gen-3 7)",
+      "provider": "Rocket Lab",
+      "track": "commercial",
+      "pad": {
+        "id": 65,
+        "name": "Rocket Lab Launch Complex 1A",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "countryCode": "NZ",
+        "lat": -39.262833,
+        "lon": 177.864469
+      },
+      "url": "https://spacelaunchnow.me/launch/electron-the-fast-and-the-curious-blacksky-gen-3-7"
+    },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
       "utc": "2026-12-27T00:51:00.000Z",
@@ -179,7 +197,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T14:32:39.243Z"
+      "firstSeenAtUtc": "2026-12-27T16:17:54.613Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
@@ -191,7 +209,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T14:32:39.243Z"
+      "firstSeenAtUtc": "2026-12-27T16:17:54.613Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
@@ -203,7 +221,7 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T14:32:39.243Z"
+      "firstSeenAtUtc": "2026-12-27T16:17:54.613Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
@@ -215,7 +233,19 @@
         "galactic-energy"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T14:32:39.243Z"
+      "firstSeenAtUtc": "2026-12-27T16:17:54.613Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
+      "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-27T16:17:54.613Z"
     },
     {
       "id": "https://exolaunch.com/news_140",
@@ -288,18 +318,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-27T13:17:54.505Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T12:18:14.181Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830475/content.html",

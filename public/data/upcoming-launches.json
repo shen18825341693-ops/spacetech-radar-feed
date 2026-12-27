@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-27T14:43:54.682Z",
-  "checkedAtUtc": "2026-12-27T14:43:54.682Z",
+  "generatedAtUtc": "2026-12-27T16:43:55.442Z",
+  "checkedAtUtc": "2026-12-27T16:43:55.442Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "netUtc": "2026-12-27T13:56:00.000Z",
-      "windowStartUtc": "2026-12-27T12:15:00.000Z",
-      "windowEndUtc": "2026-12-27T15:00:00.000Z",
-      "precision": "minute",
-      "status": "in-flight",
-      "vehicle": "Electron",
-      "mission": "BlackSky Gen-3 7",
-      "missionType": "Earth Science",
-      "orbit": "LEO",
-      "provider": "Rocket Lab",
-      "track": "commercial",
-      "pad": {
-        "name": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "countryCode": "NZ",
-        "lat": -39.260881,
-        "lon": 177.865826
-      },
-      "webcastLive": false,
-      "url": "https://spacelaunchnow.me/launch/electron-blacksky-gen-3-7"
-    },
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
       "netUtc": "2026-12-28T09:44:25.000Z",
