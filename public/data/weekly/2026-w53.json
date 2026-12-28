@@ -3,7 +3,7 @@
   "fromDate": "2026-12-28",
   "toDate": "2027-01-03",
   "final": false,
-  "updatedAtUtc": "2026-12-28T12:43:45.962Z",
+  "updatedAtUtc": "2026-12-28T14:43:45.006Z",
   "launches": [],
   "news": [
     {
@@ -16,7 +16,31 @@
         "skyroot"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-28T12:17:54.995Z"
+      "firstSeenAtUtc": "2026-12-28T14:17:53.836Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
+      "title": "我国成功发射卫星互联网低轨31组卫星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-28T14:17:53.836Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+      "title": "Six radar satellites join Italy’s IRIDE",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-28",
+      "firstSeenAtUtc": "2026-12-28T13:17:52.721Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
@@ -41,18 +65,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-28T12:17:54.995Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
-      "title": "我国成功发射卫星互联网低轨31组卫星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-28T10:17:54.253Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html",
