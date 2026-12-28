@@ -1,34 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-28T10:43:46.346Z",
-  "checkedAtUtc": "2026-12-28T10:43:46.346Z",
+  "generatedAtUtc": "2026-12-28T12:43:45.549Z",
+  "checkedAtUtc": "2026-12-28T12:43:45.549Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
   "status": "updated",
   "launches": [
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "netUtc": "2026-12-28T09:44:25.000Z",
-      "windowStartUtc": "2026-12-28T09:44:25.000Z",
-      "windowEndUtc": "2026-12-28T09:44:25.000Z",
-      "precision": "second",
-      "status": "in-flight",
-      "vehicle": "Vega-C",
-      "mission": "IRIDE 1",
-      "missionType": "Earth Science",
-      "orbit": "LEO",
-      "provider": "Avio S.p.A",
-      "track": "commercial",
-      "pad": {
-        "name": "Ariane Launch Area 1 (ELV)",
-        "location": "Guiana Space Centre, French Guiana",
-        "countryCode": "GF",
-        "lat": 5.236,
-        "lon": -52.775
-      },
-      "webcastLive": true,
-      "url": "https://spacelaunchnow.me/launch/vega-c-iride-1"
-    },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
       "netUtc": "2026-12-30T01:20:00.000Z",
