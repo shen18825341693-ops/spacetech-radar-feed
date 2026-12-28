@@ -3,7 +3,7 @@
   "fromDate": "2026-12-28",
   "toDate": "2027-01-03",
   "final": false,
-  "updatedAtUtc": "2026-12-28T14:43:45.006Z",
+  "updatedAtUtc": "2026-12-28T16:43:41.862Z",
   "launches": [],
   "news": [
     {
@@ -16,7 +16,19 @@
         "skyroot"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-28T14:17:53.836Z"
+      "firstSeenAtUtc": "2026-12-28T16:17:55.040Z"
+    },
+    {
+      "id": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
+      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-28",
+      "firstSeenAtUtc": "2026-12-28T16:17:55.040Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
