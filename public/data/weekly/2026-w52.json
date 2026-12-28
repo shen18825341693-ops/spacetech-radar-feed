@@ -2,8 +2,8 @@
   "week": "2026-w52",
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
-  "final": false,
-  "updatedAtUtc": "2026-12-27T22:43:40.959Z",
+  "final": true,
+  "updatedAtUtc": "2026-12-28T00:18:33.710Z",
   "launches": [
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -248,54 +248,6 @@
       "firstSeenAtUtc": "2026-12-27T22:17:55.864Z"
     },
     {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
-      "title": "星河动力航天完成24亿元D轮融资",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T20:17:54.684Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
-      "title": "星河动力智神星一号可重复使用运载火箭一子级动力系统海上试车圆满成功",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T20:17:54.684Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
-      "title": "“希望”升空，喜迎商业航天开门红！谷神星一号海上发射圆满成功！",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T20:17:54.684Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/272",
-      "title": "工艺革新，星河动力 CQ-50 发动机交付速度再提升",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T20:17:54.684Z"
-    },
-    {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
       "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
       "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
@@ -478,6 +430,18 @@
       ],
       "publishedDate": "2026-12-24",
       "firstSeenAtUtc": "2026-12-24T08:17:59.433Z"
+    },
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation",
+      "title": "Watch live: Italy expands IRIDE constellation",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-23",
+      "firstSeenAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "id": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
@@ -670,6 +634,42 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
+    },
+    {
+      "id": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-22",
+      "firstSeenAtUtc": "2026-12-22T23:17:53.619Z"
+    },
+    {
+      "id": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-22",
+      "firstSeenAtUtc": "2026-12-22T22:18:06.976Z"
+    },
+    {
+      "id": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-22",
+      "firstSeenAtUtc": "2026-12-22T21:17:54.645Z"
     }
   ]
 }
