@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-28T08:43:47.421Z",
-  "checkedAtUtc": "2026-12-28T08:43:47.421Z",
+  "generatedAtUtc": "2026-12-28T10:43:46.346Z",
+  "checkedAtUtc": "2026-12-28T10:43:46.346Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -12,7 +12,7 @@
       "windowStartUtc": "2026-12-28T09:44:25.000Z",
       "windowEndUtc": "2026-12-28T09:44:25.000Z",
       "precision": "second",
-      "status": "go",
+      "status": "in-flight",
       "vehicle": "Vega-C",
       "mission": "IRIDE 1",
       "missionType": "Earth Science",
@@ -26,7 +26,7 @@
         "lat": 5.236,
         "lon": -52.775
       },
-      "webcastLive": false,
+      "webcastLive": true,
       "url": "https://spacelaunchnow.me/launch/vega-c-iride-1"
     },
     {

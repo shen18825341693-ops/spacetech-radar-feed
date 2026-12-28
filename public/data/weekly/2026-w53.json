@@ -3,7 +3,7 @@
   "fromDate": "2026-12-28",
   "toDate": "2027-01-03",
   "final": false,
-  "updatedAtUtc": "2026-12-28T08:43:47.829Z",
+  "updatedAtUtc": "2026-12-28T10:43:46.701Z",
   "launches": [],
   "news": [
     {
@@ -16,7 +16,7 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-28T08:17:54.960Z"
+      "firstSeenAtUtc": "2026-12-28T10:17:54.253Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html",
@@ -28,7 +28,7 @@
         "china"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-28T08:17:54.960Z"
+      "firstSeenAtUtc": "2026-12-28T10:17:54.253Z"
     },
     {
       "id": "https://exolaunch.com/news_140",
@@ -40,7 +40,7 @@
         "skyroot"
       ],
       "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-28T08:17:54.960Z"
+      "firstSeenAtUtc": "2026-12-28T10:17:54.253Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
