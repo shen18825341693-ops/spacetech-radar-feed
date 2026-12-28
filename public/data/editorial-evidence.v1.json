@@ -1,8 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-28T20:17:55.216Z",
-  "newsCheckedAtUtc": "2026-12-28T20:17:55.216Z",
+  "generatedAtUtc": "2026-12-28T21:18:06.477Z",
+  "newsCheckedAtUtc": "2026-12-28T21:18:06.477Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "publishedDate": "2026-12-28",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-28T21:18:06.477Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
@@ -25,7 +46,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "esa",
@@ -46,7 +67,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "nasa",
@@ -76,7 +97,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "nasa",
@@ -93,24 +114,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "publishedDate": "2026-12-23",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-28T18:17:54.471Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "esa",
@@ -131,7 +135,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "esa",
@@ -148,7 +152,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "esa",
@@ -169,7 +173,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "esa",
@@ -190,7 +194,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "esa",
@@ -211,7 +215,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "esa",
@@ -232,7 +236,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "esa",
@@ -249,7 +253,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "esa",
@@ -266,7 +270,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "esa",
@@ -283,7 +287,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "esa",
@@ -304,7 +308,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "esa",
@@ -325,7 +329,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "esa",
@@ -342,7 +346,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "esa",
@@ -359,7 +363,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
       "sourceId": "esa",
@@ -380,7 +384,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-28T20:17:55.216Z"
+      "sourceCheckedAtUtc": "2026-12-28T21:18:06.477Z"
     }
   ],
   "diagnostics": [
@@ -390,12 +394,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-28T20:17:55.216Z",
+      "lastAttemptAtUtc": "2026-12-28T21:18:06.477Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 510
+      "consecutiveFailures": 511
     },
     {
       "sourceId": "spacex-investor",
@@ -403,12 +407,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-28T20:17:55.216Z",
+      "lastAttemptAtUtc": "2026-12-28T21:18:06.477Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 510
+      "consecutiveFailures": 511
     },
     {
       "sourceId": "spacex-sec",
@@ -416,8 +420,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-28T20:17:55.216Z",
-      "lastSuccessAtUtc": "2026-12-28T20:17:55.216Z",
+      "lastAttemptAtUtc": "2026-12-28T21:18:06.477Z",
+      "lastSuccessAtUtc": "2026-12-28T21:18:06.477Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -429,8 +433,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-28T20:17:55.216Z",
-      "lastSuccessAtUtc": "2026-12-28T20:17:55.216Z",
+      "lastAttemptAtUtc": "2026-12-28T21:18:06.477Z",
+      "lastSuccessAtUtc": "2026-12-28T21:18:06.477Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -442,25 +446,25 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-28T20:17:55.216Z",
+      "lastAttemptAtUtc": "2026-12-28T21:18:06.477Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 510
+      "consecutiveFailures": 511
     },
     {
       "sourceId": "roscosmos",
       "url": "https://www.nasa.gov/blogs/spacestation/",
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
-      "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-28T20:17:55.216Z",
+      "reason": "robots.txt unavailable: fetch failed",
+      "lastAttemptAtUtc": "2026-12-28T21:18:06.477Z",
       "lastSuccessAtUtc": null,
-      "errorType": "access",
+      "errorType": "fetch",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 510
+      "consecutiveFailures": 511
     },
     {
       "sourceId": "expace",
