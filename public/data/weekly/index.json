@@ -1,13 +1,13 @@
 {
-  "generatedAtUtc": "2026-12-28T16:43:41.862Z",
+  "generatedAtUtc": "2026-12-28T18:43:42.519Z",
   "weeks": [
     {
       "week": "2026-w53",
       "fromDate": "2026-12-28",
       "toDate": "2027-01-03",
       "final": false,
-      "launches": 0,
-      "success": 0
+      "launches": 1,
+      "success": 1
     },
     {
       "week": "2026-w52",

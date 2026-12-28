@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": true,
-  "updatedAtUtc": "2026-12-28T16:43:41.862Z",
+  "updatedAtUtc": "2026-12-28T18:43:42.519Z",
   "launches": [
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -79,7 +79,7 @@
     },
     {
       "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "utc": "2026-12-26T03:30:00.000Z",
+      "utc": "2026-12-26T03:06:00.000Z",
       "outcome": "success",
       "vehicle": "Soyuz 2.1b Fregat",
       "mission": "Kosmos 2626? (EKS 7/Tundra 7)",

@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-28T16:43:41.262Z",
-  "checkedAtUtc": "2026-12-28T16:43:41.262Z",
+  "generatedAtUtc": "2026-12-28T18:43:41.835Z",
+  "checkedAtUtc": "2026-12-28T18:43:41.835Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -476,7 +476,7 @@
     },
     {
       "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "utc": "2026-12-26T03:30:00.000Z",
+      "utc": "2026-12-26T03:06:00.000Z",
       "outcome": "success",
       "vehicle": "Soyuz 2.1b Fregat",
       "mission": "Kosmos 2626? (EKS 7/Tundra 7)",
@@ -563,6 +563,24 @@
         "lon": 177.864469
       },
       "url": "https://spacelaunchnow.me/launch/electron-the-fast-and-the-curious-blacksky-gen-3-7"
+    },
+    {
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "utc": "2026-12-28T09:44:25.000Z",
+      "outcome": "success",
+      "vehicle": "Vega-C",
+      "mission": "IRIDE 1",
+      "provider": "Avio S.p.A",
+      "track": "commercial",
+      "pad": {
+        "id": 34,
+        "name": "Ariane Launch Area 1 (ELV)",
+        "location": "Guiana Space Centre, French Guiana",
+        "countryCode": "GF",
+        "lat": 5.236,
+        "lon": -52.775
+      },
+      "url": "https://spacelaunchnow.me/launch/vega-c-iride-1"
     }
   ]
 }

@@ -3,9 +3,40 @@
   "fromDate": "2026-12-28",
   "toDate": "2027-01-03",
   "final": false,
-  "updatedAtUtc": "2026-12-28T16:43:41.862Z",
-  "launches": [],
+  "updatedAtUtc": "2026-12-28T18:43:42.519Z",
+  "launches": [
+    {
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "utc": "2026-12-28T09:44:25.000Z",
+      "outcome": "success",
+      "vehicle": "Vega-C",
+      "mission": "IRIDE 1",
+      "provider": "Avio S.p.A",
+      "track": "commercial",
+      "pad": {
+        "id": 34,
+        "name": "Ariane Launch Area 1 (ELV)",
+        "location": "Guiana Space Centre, French Guiana",
+        "countryCode": "GF",
+        "lat": 5.236,
+        "lon": -52.775
+      },
+      "url": "https://spacelaunchnow.me/launch/vega-c-iride-1"
+    }
+  ],
   "news": [
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
+      "title": "星河动力航天完成24亿元D轮融资",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2026-12-28T18:17:54.471Z"
+    },
     {
       "id": "https://exolaunch.com/news_140",
       "url": "https://exolaunch.com/news_140",
@@ -53,18 +84,6 @@
       ],
       "publishedDate": "2026-12-28",
       "firstSeenAtUtc": "2026-12-28T13:17:52.721Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
-      "title": "星河动力航天完成24亿元D轮融资",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-28T12:17:54.995Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/270",
