@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": true,
-  "updatedAtUtc": "2026-12-28T04:44:00.184Z",
+  "updatedAtUtc": "2026-12-28T06:43:46.926Z",
   "launches": [
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -222,18 +222,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-27T22:17:55.864Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/275",
-      "title": "智神星一号（遥一）运载火箭首飞入轨圆满成功，星河动力翻开固液双轮驱动新篇章",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T20:17:54.684Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
@@ -670,6 +658,18 @@
       ],
       "publishedDate": "2026-12-22",
       "firstSeenAtUtc": "2026-12-22T08:17:53.885Z"
+    },
+    {
+      "id": "https://global.jaxa.jp/press/2026/12/20261222-1_e.html",
+      "url": "https://global.jaxa.jp/press/2026/12/20261222-1_e.html",
+      "title": "[release] Launch schedule of Space Domain Awareness satellite (SDA satellite) aboard H3 Launch Vehicle flight No.12 (H3 F12)",
+      "sourceId": "jaxa",
+      "track": "national",
+      "entityIds": [
+        "japan"
+      ],
+      "publishedDate": "2026-12-22",
+      "firstSeenAtUtc": "2026-12-22T05:17:55.947Z"
     }
   ]
 }
