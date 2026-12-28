@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-27T23:50:16.031Z",
-  "newsCheckedAtUtc": "2026-12-27T23:50:16.031Z",
+  "generatedAtUtc": "2026-12-28T00:17:54.631Z",
+  "newsCheckedAtUtc": "2026-12-28T00:17:54.631Z",
   "cards": [
     {
       "sourceId": "nasa",
@@ -18,7 +18,28 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
+    },
+    {
+      "sourceId": "esa",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation",
+      "title": "Watch live: Italy expands IRIDE constellation",
+      "publishedDate": "2026-12-23",
+      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
+      "extractedAtUtc": "2026-12-28T00:17:54.631Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "The next six satellites in the IRIDE constellation will be launched on board a Vega-C rocket on 28 December at 10:44 CET.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Watch live coverage from 10:25 CET.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "nasa",
@@ -35,7 +56,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "nasa",
@@ -65,7 +86,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "nasa",
@@ -82,7 +103,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "esa",
@@ -103,7 +124,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "esa",
@@ -120,7 +141,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "esa",
@@ -141,7 +162,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "esa",
@@ -162,7 +183,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "esa",
@@ -183,7 +204,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "esa",
@@ -204,7 +225,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "esa",
@@ -221,7 +242,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "esa",
@@ -238,7 +259,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "esa",
@@ -255,7 +276,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "esa",
@@ -276,7 +297,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "esa",
@@ -297,7 +318,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "esa",
@@ -314,7 +335,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "esa",
@@ -331,7 +352,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     },
     {
       "sourceId": "esa",
@@ -352,28 +373,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
-    },
-    {
-      "sourceId": "esa",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
-      "title": "Hera’s asteroid shows its crater face",
-      "publishedDate": "2026-12-03",
-      "rssUrl": "https://www.esa.int/rss/latest-news-homepage.rss",
-      "extractedAtUtc": "2026-12-24T00:17:59.591Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "The outsized asteroid crater due to a spacecraft impact is picked out in shadow in this image from the European Space Agency’s Hera mission.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "The entire side of the smaller asteroid, Dimorphos, facing the larger asteroid Didymos, was turned into a flattened crater by NASA’s DART spacecraft colliding with it in 2022.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-27T23:50:16.031Z"
+      "sourceCheckedAtUtc": "2026-12-28T00:17:54.631Z"
     }
   ],
   "diagnostics": [
@@ -383,12 +383,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-27T23:50:16.031Z",
+      "lastAttemptAtUtc": "2026-12-28T00:17:54.631Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 487
+      "consecutiveFailures": 488
     },
     {
       "sourceId": "spacex-investor",
@@ -396,12 +396,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-27T23:50:16.031Z",
+      "lastAttemptAtUtc": "2026-12-28T00:17:54.631Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 487
+      "consecutiveFailures": 488
     },
     {
       "sourceId": "spacex-sec",
@@ -409,8 +409,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-27T23:50:16.031Z",
-      "lastSuccessAtUtc": "2026-12-27T23:50:16.031Z",
+      "lastAttemptAtUtc": "2026-12-28T00:17:54.631Z",
+      "lastSuccessAtUtc": "2026-12-28T00:17:54.631Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -422,8 +422,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-27T23:50:16.031Z",
-      "lastSuccessAtUtc": "2026-12-27T23:50:16.031Z",
+      "lastAttemptAtUtc": "2026-12-28T00:17:54.631Z",
+      "lastSuccessAtUtc": "2026-12-28T00:17:54.631Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -435,12 +435,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-27T23:50:16.031Z",
+      "lastAttemptAtUtc": "2026-12-28T00:17:54.631Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 487
+      "consecutiveFailures": 488
     },
     {
       "sourceId": "roscosmos",
@@ -448,12 +448,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-27T23:50:16.031Z",
+      "lastAttemptAtUtc": "2026-12-28T00:17:54.631Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 487
+      "consecutiveFailures": 488
     },
     {
       "sourceId": "expace",
