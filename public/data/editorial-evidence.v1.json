@@ -1,95 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-29T21:17:56.103Z",
-  "newsCheckedAtUtc": "2026-12-29T21:17:56.103Z",
+  "generatedAtUtc": "2026-12-29T22:17:56.252Z",
+  "newsCheckedAtUtc": "2026-12-29T22:17:56.252Z",
   "cards": [
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three",
-      "title": "Counting Down to 2027: Three",
-      "publishedDate": "2026-12-29",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-29T06:17:54.585Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdown_three_oli_20140906.jpg?w=1440&h=1600&fit=clip",
-          "label": "A false-color image shows a blue ice field where it meets brown land along an edge that curves like the number three.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/85000/85655/holuhraun_oli_2015092.jpg?w=720&h=480&fit=clip",
-          "label": "All Quiet at Holuhraun",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/85000/85655/holuhraun_oli_2014249.jpg?w=720&h=480&fit=clip",
-          "label": "shortwave infrared - September 6, 2014",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/85000/85655/holuhraun_oli_2015092.jpg?w=720&h=480&fit=clip",
-          "label": "All Quiet at Holuhraun",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
-      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-      "publishedDate": "2026-12-28",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-28T21:18:06.477Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
-      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-      "publishedDate": "2026-12-28",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-28T18:17:54.471Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/image%20(9).png?w=1800&h=1030&fit=clip",
-          "label": "This nine-panel image of showcases various types of commercial data, including optical, SAR, hyperspectral, and greenhouse gas.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
-    },
     {
       "sourceId": "esa",
       "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
@@ -109,37 +22,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four",
-      "title": "Counting Down to 2027: Four",
-      "publishedDate": "2026-12-28",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-28T18:17:54.471Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/countdownfour_oli2_20260925.jpg?w=1440&h=1600&fit=clip",
-          "label": "River valleys appear bright green in a false-color satellite image and converge in the shape of the number four.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/utahbearriver_oli2_20260925.jpg?w=1440&h=1600&fit=clip",
-          "label": "River valleys appear bright green in a false-color satellite image and converge in the shape of the number four.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
+      "sourceCheckedAtUtc": "2026-12-29T22:17:56.252Z"
     },
     {
       "sourceId": "esa",
@@ -160,7 +43,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
+      "sourceCheckedAtUtc": "2026-12-29T22:17:56.252Z"
     },
     {
       "sourceId": "esa",
@@ -177,7 +60,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
+      "sourceCheckedAtUtc": "2026-12-29T22:17:56.252Z"
     },
     {
       "sourceId": "esa",
@@ -198,7 +81,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
+      "sourceCheckedAtUtc": "2026-12-29T22:17:56.252Z"
     },
     {
       "sourceId": "esa",
@@ -219,7 +102,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
+      "sourceCheckedAtUtc": "2026-12-29T22:17:56.252Z"
     },
     {
       "sourceId": "esa",
@@ -240,7 +123,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
+      "sourceCheckedAtUtc": "2026-12-29T22:17:56.252Z"
     },
     {
       "sourceId": "esa",
@@ -261,7 +144,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
+      "sourceCheckedAtUtc": "2026-12-29T22:17:56.252Z"
     },
     {
       "sourceId": "esa",
@@ -278,7 +161,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
+      "sourceCheckedAtUtc": "2026-12-29T22:17:56.252Z"
     },
     {
       "sourceId": "esa",
@@ -295,7 +178,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
+      "sourceCheckedAtUtc": "2026-12-29T22:17:56.252Z"
     },
     {
       "sourceId": "esa",
@@ -312,7 +195,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
+      "sourceCheckedAtUtc": "2026-12-29T22:17:56.252Z"
     },
     {
       "sourceId": "esa",
@@ -333,7 +216,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
+      "sourceCheckedAtUtc": "2026-12-29T22:17:56.252Z"
     },
     {
       "sourceId": "esa",
@@ -354,7 +237,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
+      "sourceCheckedAtUtc": "2026-12-29T22:17:56.252Z"
     },
     {
       "sourceId": "esa",
@@ -371,7 +254,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
+      "sourceCheckedAtUtc": "2026-12-29T22:17:56.252Z"
     },
     {
       "sourceId": "esa",
@@ -388,7 +271,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
+      "sourceCheckedAtUtc": "2026-12-29T22:17:56.252Z"
     },
     {
       "sourceId": "esa",
@@ -409,7 +292,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-29T21:17:56.103Z"
+      "sourceCheckedAtUtc": "2026-12-29T22:17:56.252Z"
     }
   ],
   "diagnostics": [
@@ -419,12 +302,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-29T21:17:56.103Z",
+      "lastAttemptAtUtc": "2026-12-29T22:17:56.252Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 538
+      "consecutiveFailures": 539
     },
     {
       "sourceId": "spacex-investor",
@@ -432,12 +315,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-29T21:17:56.103Z",
+      "lastAttemptAtUtc": "2026-12-29T22:17:56.252Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 538
+      "consecutiveFailures": 539
     },
     {
       "sourceId": "spacex-sec",
@@ -445,8 +328,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-29T21:17:56.103Z",
-      "lastSuccessAtUtc": "2026-12-29T21:17:56.103Z",
+      "lastAttemptAtUtc": "2026-12-29T22:17:56.252Z",
+      "lastSuccessAtUtc": "2026-12-29T22:17:56.252Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -458,8 +341,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-29T21:17:56.103Z",
-      "lastSuccessAtUtc": "2026-12-29T21:17:56.103Z",
+      "lastAttemptAtUtc": "2026-12-29T22:17:56.252Z",
+      "lastSuccessAtUtc": "2026-12-29T22:17:56.252Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -471,12 +354,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-29T21:17:56.103Z",
+      "lastAttemptAtUtc": "2026-12-29T22:17:56.252Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 538
+      "consecutiveFailures": 539
     },
     {
       "sourceId": "roscosmos",
@@ -484,12 +367,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-29T21:17:56.103Z",
+      "lastAttemptAtUtc": "2026-12-29T22:17:56.252Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 538
+      "consecutiveFailures": 539
     },
     {
       "sourceId": "expace",
