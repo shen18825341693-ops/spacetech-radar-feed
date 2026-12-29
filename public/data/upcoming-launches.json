@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-29T18:43:54.459Z",
-  "checkedAtUtc": "2026-12-29T18:43:54.459Z",
+  "generatedAtUtc": "2026-12-29T20:43:50.403Z",
+  "checkedAtUtc": "2026-12-29T20:43:50.403Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -76,6 +76,29 @@
       "url": "https://spacelaunchnow.me/launch/h3-30-igs-optical-time-diversification-1"
     },
     {
+      "id": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d",
+      "netUtc": "2027-01-12T18:20:00.000Z",
+      "windowStartUtc": "2027-01-12T18:20:00.000Z",
+      "windowEndUtc": "2027-01-12T18:50:00.000Z",
+      "precision": "minute",
+      "status": "go",
+      "vehicle": "Falcon 9 Block 5",
+      "mission": "NROL-159",
+      "missionType": "Government/Top Secret",
+      "orbit": "LEO",
+      "provider": "SpaceX",
+      "track": "commercial",
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "countryCode": "US",
+        "lat": 34.632,
+        "lon": -120.611
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-159"
+    },
+    {
       "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
       "netUtc": "2027-01-16T14:00:00.000Z",
       "windowStartUtc": "2027-01-16T14:00:00.000Z",
@@ -104,7 +127,7 @@
       "windowStartUtc": "2027-01-19T19:35:00.000Z",
       "windowEndUtc": "2027-01-19T19:35:00.000Z",
       "precision": "minute",
-      "status": "tbc",
+      "status": "go",
       "vehicle": "Atlas V N22",
       "mission": "Starliner-1",
       "missionType": "Human Exploration",
