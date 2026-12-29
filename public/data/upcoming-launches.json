@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-29T06:43:55.653Z",
-  "checkedAtUtc": "2026-12-29T06:43:55.653Z",
+  "generatedAtUtc": "2026-12-29T08:43:44.482Z",
+  "checkedAtUtc": "2026-12-29T08:43:44.482Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -373,6 +373,29 @@
       },
       "webcastLive": false,
       "url": "https://spacelaunchnow.me/launch/firefly-alpha-block-2-quicksounder"
+    },
+    {
+      "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+      "netUtc": "2027-02-27T06:50:00.000Z",
+      "windowStartUtc": "2027-02-27T06:50:00.000Z",
+      "windowEndUtc": "2027-02-27T08:30:00.000Z",
+      "precision": "minute",
+      "status": "go",
+      "vehicle": "H3-22",
+      "mission": "JSDF SDA satellite",
+      "missionType": "Government/Top Secret",
+      "orbit": "GTO",
+      "provider": "Mitsubishi Heavy Industries",
+      "track": "commercial",
+      "pad": {
+        "name": "Yoshinobu Launch Complex LP-2",
+        "location": "Tanegashima Space Center, Japan",
+        "countryCode": "JP",
+        "lat": 30.400938,
+        "lon": 130.97564
+      },
+      "webcastLive": false,
+      "url": "https://spacelaunchnow.me/launch/h3-22-jsdf-sda-satellite"
     }
   ]
 }
