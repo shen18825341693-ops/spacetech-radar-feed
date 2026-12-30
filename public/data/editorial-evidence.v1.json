@@ -1,8 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-30T20:17:54.941Z",
-  "newsCheckedAtUtc": "2026-12-30T20:17:54.941Z",
+  "generatedAtUtc": "2026-12-30T21:17:55.254Z",
+  "newsCheckedAtUtc": "2026-12-30T21:17:55.254Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "publishedDate": "2026-12-30",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-30T21:17:55.254Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg?w=2048",
+          "label": "2026 NESC Honor Awardees",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
@@ -22,7 +50,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "nasa",
@@ -52,7 +80,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "nasa",
@@ -80,7 +108,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "nasa",
@@ -122,28 +150,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
-      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-      "publishedDate": "2026-12-28",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-29T23:17:55.962Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        },
-        {
-          "text": "With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "esa",
@@ -164,7 +171,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "esa",
@@ -185,7 +192,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "esa",
@@ -202,7 +209,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "esa",
@@ -223,7 +230,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "esa",
@@ -244,7 +251,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "esa",
@@ -265,7 +272,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "esa",
@@ -286,7 +293,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "esa",
@@ -303,7 +310,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "esa",
@@ -320,7 +327,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "esa",
@@ -337,7 +344,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "esa",
@@ -358,7 +365,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "esa",
@@ -379,7 +386,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "esa",
@@ -396,7 +403,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "esa",
@@ -413,7 +420,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     },
     {
       "sourceId": "esa",
@@ -434,7 +441,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T20:17:54.941Z"
+      "sourceCheckedAtUtc": "2026-12-30T21:17:55.254Z"
     }
   ],
   "diagnostics": [
@@ -444,12 +451,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-30T20:17:54.941Z",
+      "lastAttemptAtUtc": "2026-12-30T21:17:55.254Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 564
+      "consecutiveFailures": 565
     },
     {
       "sourceId": "spacex-investor",
@@ -457,12 +464,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-30T20:17:54.941Z",
+      "lastAttemptAtUtc": "2026-12-30T21:17:55.254Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 564
+      "consecutiveFailures": 565
     },
     {
       "sourceId": "spacex-sec",
@@ -470,8 +477,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-30T20:17:54.941Z",
-      "lastSuccessAtUtc": "2026-12-30T20:17:54.941Z",
+      "lastAttemptAtUtc": "2026-12-30T21:17:55.254Z",
+      "lastSuccessAtUtc": "2026-12-30T21:17:55.254Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -483,8 +490,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-30T20:17:54.941Z",
-      "lastSuccessAtUtc": "2026-12-30T20:17:54.941Z",
+      "lastAttemptAtUtc": "2026-12-30T21:17:55.254Z",
+      "lastSuccessAtUtc": "2026-12-30T21:17:55.254Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -496,12 +503,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-30T20:17:54.941Z",
+      "lastAttemptAtUtc": "2026-12-30T21:17:55.254Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 564
+      "consecutiveFailures": 565
     },
     {
       "sourceId": "roscosmos",
@@ -509,12 +516,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-30T20:17:54.941Z",
+      "lastAttemptAtUtc": "2026-12-30T21:17:55.254Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 564
+      "consecutiveFailures": 565
     },
     {
       "sourceId": "expace",
