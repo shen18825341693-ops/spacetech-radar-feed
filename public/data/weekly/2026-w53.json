@@ -3,7 +3,7 @@
   "fromDate": "2026-12-28",
   "toDate": "2027-01-03",
   "final": false,
-  "updatedAtUtc": "2026-12-30T19:55:15.452Z",
+  "updatedAtUtc": "2026-12-30T20:43:46.313Z",
   "launches": [
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -25,6 +25,30 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-30",
+      "firstSeenAtUtc": "2026-12-30T20:17:54.941Z"
+    },
+    {
+      "id": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-30",
+      "firstSeenAtUtc": "2026-12-30T20:17:54.941Z"
+    },
     {
       "id": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two",
       "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two",
