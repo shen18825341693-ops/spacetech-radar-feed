@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": true,
-  "updatedAtUtc": "2026-12-30T20:43:46.313Z",
+  "updatedAtUtc": "2026-12-30T22:43:42.355Z",
   "launches": [
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -246,20 +246,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-27T18:17:55.035Z"
-    },
-    {
-      "id": "https://www.spacex.com/launches/ussf494",
-      "url": "https://www.spacex.com/launches/ussf494",
-      "title": "USSF-494 Mission",
-      "sourceId": "spacex-missions",
-      "track": "commercial",
-      "entityIds": [
-        "spacex"
-      ],
-      "publishedDate": "2026-12-27",
-      "dateKind": "mission",
-      "missionPhase": "planned",
-      "firstSeenAtUtc": "2026-12-18T21:57:24.672Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
@@ -672,6 +658,18 @@
       "dateKind": "mission",
       "missionPhase": "listed",
       "firstSeenAtUtc": "2026-12-22T22:18:06.976Z"
+    },
+    {
+      "id": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-21",
+      "firstSeenAtUtc": "2026-12-22T01:17:59.461Z"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "fromDate": "2026-12-14",
   "toDate": "2026-12-20",
   "final": true,
-  "updatedAtUtc": "2026-12-30T20:43:46.313Z",
+  "updatedAtUtc": "2026-12-30T22:43:42.355Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -284,6 +284,20 @@
       ],
       "publishedDate": "2026-12-18",
       "firstSeenAtUtc": "2026-12-18T23:17:54.218Z"
+    },
+    {
+      "id": "https://www.spacex.com/launches/ussf494",
+      "url": "https://www.spacex.com/launches/ussf494",
+      "title": "USSF-494 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2027-01-03",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-18T21:57:24.672Z"
     },
     {
       "id": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
@@ -620,18 +634,6 @@
       ],
       "publishedDate": "2026-12-16",
       "firstSeenAtUtc": "2026-12-16T20:17:56.932Z"
-    },
-    {
-      "id": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt",
-      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt",
-      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-16",
-      "firstSeenAtUtc": "2026-12-16T17:17:51.943Z"
     }
   ]
 }
