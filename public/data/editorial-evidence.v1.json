@@ -1,8 +1,157 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-30T23:17:56.713Z",
-  "newsCheckedAtUtc": "2026-12-30T23:17:56.713Z",
+  "generatedAtUtc": "2026-12-31T00:17:55.642Z",
+  "newsCheckedAtUtc": "2026-12-31T00:17:55.642Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "publishedDate": "2026-12-30",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-31T00:17:55.642Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg?w=2048",
+          "label": "2026 NESC Honor Awardees",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "publishedDate": "2026-12-30",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-31T00:17:55.642Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "For more information, contact Kamili J.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Shaw, Langley Research Center, kamili.j.shaw@nasa.gov.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two",
+      "title": "Counting Down to 2027: Two",
+      "publishedDate": "2026-12-30",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-31T00:17:55.642Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1440&h=1600&fit=clip",
+          "label": "Light green water colored by sediment swirls in the shape of a two amid darker green water. The lake is surrounded by brown land.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/146000/146780/iss062e040353.jpg?w=720&h=480&fit=clip",
+          "label": "2020-02-21 00:00:00",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract",
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "publishedDate": "2026-12-29",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-31T00:17:55.642Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
+          "label": "NASA meatball",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three",
+      "title": "Counting Down to 2027: Three",
+      "publishedDate": "2026-12-29",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-31T00:17:55.642Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdown_three_oli_20140906.jpg?w=1440&h=1600&fit=clip",
+          "label": "A false-color image shows a blue ice field where it meets brown land along an edge that curves like the number three.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/85000/85655/holuhraun_oli_2015092.jpg?w=720&h=480&fit=clip",
+          "label": "All Quiet at Holuhraun",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/85000/85655/holuhraun_oli_2014249.jpg?w=720&h=480&fit=clip",
+          "label": "shortwave infrared - September 6, 2014",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/85000/85655/holuhraun_oli_2015092.jpg?w=720&h=480&fit=clip",
+          "label": "All Quiet at Holuhraun",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
+    },
     {
       "sourceId": "esa",
       "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
@@ -22,7 +171,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T23:17:56.713Z"
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
     },
     {
       "sourceId": "esa",
@@ -43,7 +192,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T23:17:56.713Z"
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
     },
     {
       "sourceId": "esa",
@@ -60,7 +209,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T23:17:56.713Z"
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
     },
     {
       "sourceId": "esa",
@@ -81,7 +230,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T23:17:56.713Z"
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
     },
     {
       "sourceId": "esa",
@@ -102,7 +251,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T23:17:56.713Z"
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
     },
     {
       "sourceId": "esa",
@@ -123,7 +272,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T23:17:56.713Z"
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
     },
     {
       "sourceId": "esa",
@@ -144,7 +293,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T23:17:56.713Z"
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
     },
     {
       "sourceId": "esa",
@@ -161,7 +310,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T23:17:56.713Z"
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
     },
     {
       "sourceId": "esa",
@@ -178,7 +327,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T23:17:56.713Z"
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
     },
     {
       "sourceId": "esa",
@@ -195,7 +344,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T23:17:56.713Z"
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
     },
     {
       "sourceId": "esa",
@@ -216,7 +365,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T23:17:56.713Z"
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
     },
     {
       "sourceId": "esa",
@@ -237,7 +386,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T23:17:56.713Z"
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
     },
     {
       "sourceId": "esa",
@@ -254,7 +403,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T23:17:56.713Z"
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
     },
     {
       "sourceId": "esa",
@@ -271,7 +420,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T23:17:56.713Z"
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
     },
     {
       "sourceId": "esa",
@@ -292,7 +441,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-30T23:17:56.713Z"
+      "sourceCheckedAtUtc": "2026-12-31T00:17:55.642Z"
     }
   ],
   "diagnostics": [
@@ -302,25 +451,25 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-30T23:17:56.713Z",
+      "lastAttemptAtUtc": "2026-12-31T00:17:55.642Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 568
+      "consecutiveFailures": 569
     },
     {
       "sourceId": "spacex-investor",
       "url": "https://www.sec.gov/edgar/search/",
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
-      "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-30T23:17:56.713Z",
+      "reason": "HTTP 403",
+      "lastAttemptAtUtc": "2026-12-31T00:17:55.642Z",
       "lastSuccessAtUtc": null,
-      "errorType": "parse",
+      "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 568
+      "consecutiveFailures": 569
     },
     {
       "sourceId": "spacex-sec",
@@ -328,8 +477,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-30T23:17:56.713Z",
-      "lastSuccessAtUtc": "2026-12-30T23:17:56.713Z",
+      "lastAttemptAtUtc": "2026-12-31T00:17:55.642Z",
+      "lastSuccessAtUtc": "2026-12-31T00:17:55.642Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -341,8 +490,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-30T23:17:56.713Z",
-      "lastSuccessAtUtc": "2026-12-30T23:17:56.713Z",
+      "lastAttemptAtUtc": "2026-12-31T00:17:55.642Z",
+      "lastSuccessAtUtc": "2026-12-31T00:17:55.642Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -354,12 +503,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-30T23:17:56.713Z",
+      "lastAttemptAtUtc": "2026-12-31T00:17:55.642Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 568
+      "consecutiveFailures": 569
     },
     {
       "sourceId": "roscosmos",
@@ -367,12 +516,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-30T23:17:56.713Z",
+      "lastAttemptAtUtc": "2026-12-31T00:17:55.642Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 568
+      "consecutiveFailures": 569
     },
     {
       "sourceId": "expace",
