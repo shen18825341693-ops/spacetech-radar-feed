@@ -46,3 +46,11 @@ test("drops unfinished, coordinate-less and future launches, dedupes and sorts",
   assert.deepEqual(list.map((l) => l.id), ["a", "late"]);
   assert.doesNotThrow(() => validateRecent({ generatedAtUtc: now.toISOString(), launches: list }));
 });
+
+test("uses the official confidential-customer label only for the exact Rocket Lab flight", () => {
+  const row = base({ id: "5aa3575e-f3ff-48ec-969f-e7e4c669f866", mission: {name:"The Fast And The Curious (BlackSky Gen-3 7)"} });
+  const corrected = toRecentLaunch(row);
+  assert.equal(corrected.mission,"The Fast And The Curious (customer undisclosed)");
+  assert.equal(corrected.url,"https://rocketlabcorp.com/missions/launches/the-fast-and-the-curious/");
+  assert.equal(toRecentLaunch({...row,id:"other"}).mission,row.mission.name);
+});

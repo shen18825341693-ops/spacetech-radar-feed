@@ -15,7 +15,7 @@ function inspectLaunches(records, asOf) {
     const n = l.orbital_launch_attempt_count_year;
     if (!Number.isInteger(n) || n < 1 || sequences.has(n)) throw Error("Invalid orbital sequence");
     const netMs = Date.parse(l.net);
-    if (!Number.isFinite(netMs) || !l.net?.startsWith("2026-") || l.net.slice(0, 10) > asOf) throw Error("Date outside cutoff");
+    if (!Number.isFinite(netMs) || !l.net?.startsWith(asOf.slice(0, 4) + "-") || l.net.slice(0, 10) > asOf) throw Error("Date outside cutoff");
     if (!FINAL_STATUSES.has(l.status?.id)) {
       if (!PENDING_STATUSES.has(l.status?.id)) throw Error("Unknown orbital launch status");
       pending.push({ sequence: n, netMs });
@@ -26,7 +26,7 @@ function inspectLaunches(records, asOf) {
     // China is counted by launch-pad country, including sea launch pads coded CN by LL2.
     if (l.pad.country.alpha_2_code === "CN") chinaAttempts++;
   }
-  if (!sequences.size || Math.max(...sequences) !== sequences.size) throw Error("Incomplete orbital sequence");
+  if (sequences.size && Math.max(...sequences) !== sequences.size) throw Error("Incomplete orbital sequence");
   return { totals: { asOf, orbitalAttempts: sequences.size, spacexAttempts, chinaAttempts }, pending };
 }
 export function summarizeLaunches(records, asOf) {
@@ -35,9 +35,20 @@ export function summarizeLaunches(records, asOf) {
   return totals;
 }
 
-export function evaluateAnnualSnapshot(records, previous, now) {
+/** Keep the last verified closed-day cutoff; finalize the old year before moving forward. */
+export function annualTarget(previous, now) {
   const today = now.toISOString().slice(0, 10);
-  const asOf = new Date(Date.parse(today) - DAY_MS).toISOString().slice(0, 10);
+  const closedDay = new Date(Date.parse(today) - DAY_MS).toISOString().slice(0, 10);
+  const lastYear = Number(previous.asOf.slice(0, 4));
+  const yearEnd = `${lastYear}-12-31`;
+  // If a long outage spans more than one year, advance no more than one year at a time.
+  const nextYearEnd = `${lastYear + 1}-12-31`;
+  const asOf = closedDay > yearEnd && previous.asOf !== yearEnd ? yearEnd
+    : closedDay > nextYearEnd ? nextYearEnd : closedDay;
+  return { year: Number(asOf.slice(0, 4)), asOf };
+}
+export function evaluateAnnualSnapshot(records, previous, now, asOf = annualTarget(previous, now).asOf) {
+  const today = now.toISOString().slice(0, 10);
   const { totals, pending } = inspectLaunches(records, asOf);
   validateSnapshot(totals, previous, today);
   // A previously published result reverting to pending is not normal source lag.
@@ -49,7 +60,7 @@ export function evaluateAnnualSnapshot(records, previous, now) {
   return pending.length ? { pendingLaunchCount: pending.length } : { totals };
 }
 export function validateSnapshot(next, previous, today) {
-  if (next.asOf < previous.asOf || next.asOf >= today ||
+  if (next.asOf.slice(0, 4) !== previous.asOf.slice(0, 4) || next.asOf < previous.asOf || next.asOf >= today ||
     ![next.orbitalAttempts, next.spacexAttempts, next.chinaAttempts].every(n => Number.isInteger(n) && n >= 0) ||
     next.orbitalAttempts < previous.orbitalAttempts || next.spacexAttempts < previous.spacexAttempts ||
     next.chinaAttempts < previous.chinaAttempts || next.spacexAttempts + next.chinaAttempts > next.orbitalAttempts)

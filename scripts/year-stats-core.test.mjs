@@ -4,7 +4,7 @@ import { spawnSync } from 'node:child_process';
 import { cp, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { evaluateAnnualSnapshot, summarizeLaunches, validateSnapshot } from './year-stats-core.mjs';
+import { annualTarget, evaluateAnnualSnapshot, summarizeLaunches, validateSnapshot } from './year-stats-core.mjs';
 const row = (n, provider, country) => ({ id: 'l'+n, net: '2026-11-30T04:22:05Z', orbital_launch_attempt_count_year: n, status: {id: 3}, launch_service_provider: {id: provider}, pad: {country: {alpha_2_code: country}} });
 test('counts failed orbital attempts, excludes suborbital and attributes sea pads to CN', () => {
   const failed = {...row(2, 88, 'CN'), status: {id: 4}};
@@ -88,4 +88,38 @@ test('sync CLI exits cleanly for pending, updates on final result and fails on H
   } finally {
     await rm(root, {recursive:true, force:true});
   }
+});
+
+test('finalizes the prior UTC year before rolling over, even if its closing refresh was missed', () => {
+  const prior = {...snapshot, asOf:'2026-12-30'};
+  assert.deepEqual(annualTarget(prior,new Date('2027-01-01T00:43:00Z')),{year:2026,asOf:'2026-12-31'});
+  assert.deepEqual(annualTarget(prior,new Date('2027-01-02T00:43:00Z')),{year:2026,asOf:'2026-12-31'});
+  assert.deepEqual(annualTarget({...prior,asOf:'2026-12-31'},new Date('2027-01-02T00:43:00Z')),{year:2027,asOf:'2027-01-01'});
+  const blank = {asOf:'2027-01-01',orbitalAttempts:0,spacexAttempts:0,chinaAttempts:0};
+  const now = new Date('2027-01-02T00:43:00Z');
+  assert.deepEqual(evaluateAnnualSnapshot([],blank,now).totals,blank);
+  assert.deepEqual(evaluateAnnualSnapshot([{...row(1,121,'US'),net:'2027-01-01T05:00:00Z'}],blank,now).totals,
+    {...blank,orbitalAttempts:1,spacexAttempts:1});
+  assert.throws(()=>evaluateAnnualSnapshot([row(1,121,'US')],blank,now), /Date outside cutoff/);
+});
+test('rollover CLI stores 2026 finals and resets counters only after a complete 2027 source read', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'year-rollover-test-'));
+  try {
+    const scripts = join(root,'scripts'), data = join(root,'public','data');
+    await Promise.all([mkdir(scripts),mkdir(data,{recursive:true})]);
+    for (const file of ['sync-year-stats.mjs','year-stats-core.mjs','fetch-json.mjs']) await cp(new URL(file,import.meta.url),join(scripts,file));
+    const path = join(data,'year-stats.json'), stub = join(root,'source-fixture.mjs');
+    const final = {year:2026,asOf:'2026-12-31',orbitalAttempts:309,spacexAttempts:139,chinaAttempts:99,status:'updated'};
+    await writeFile(path,JSON.stringify(final));
+    await writeFile(stub,[
+      'const $Date=Date;',
+      'globalThis.Date=class extends $Date {constructor(...args){super(...(args.length?args:[process.env.TEST_NOW]));}};',
+      'globalThis.fetch=async (url)=>{if(!url.includes("net__gte=2027-01-01")||!url.includes("net__lt=2027-01-02")) throw Error("Wrong cutoff"); return Response.json({count:0,results:[],next:null});};',
+    ].join('\n'));
+    const run=spawnSync(process.execPath,['--import',stub,join(scripts,'sync-year-stats.mjs')],{encoding:'utf8',env:{...process.env,TEST_NOW:'2027-01-02T00:43:00Z'}});
+    assert.equal(run.status,0,run.stderr);
+    const next=JSON.parse(await readFile(path,'utf8'));
+    assert.equal(next.year,2027); assert.equal(next.asOf,'2027-01-01');
+    assert.equal(next.orbitalAttempts,0); assert.deepEqual(next.history['2026'],final);
+  } finally {await rm(root,{recursive:true,force:true});}
 });
