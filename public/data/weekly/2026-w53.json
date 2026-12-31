@@ -3,7 +3,7 @@
   "fromDate": "2026-12-28",
   "toDate": "2027-01-03",
   "final": false,
-  "updatedAtUtc": "2026-12-31T18:13:55.409Z",
+  "updatedAtUtc": "2026-12-31T18:43:39.025Z",
   "launches": [
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -25,6 +25,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-31",
+      "firstSeenAtUtc": "2026-12-31T18:17:55.560Z"
+    },
     {
       "id": "https://www.spacex.com/launches/lf-05",
       "url": "https://www.spacex.com/launches/lf-05",
