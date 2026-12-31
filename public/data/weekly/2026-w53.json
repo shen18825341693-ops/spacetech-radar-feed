@@ -3,7 +3,7 @@
   "fromDate": "2026-12-28",
   "toDate": "2027-01-03",
   "final": false,
-  "updatedAtUtc": "2026-12-31T04:43:41.341Z",
+  "updatedAtUtc": "2026-12-31T06:43:46.828Z",
   "launches": [
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -25,6 +25,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one",
+      "title": "Counting Down to 2027: One",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-31",
+      "firstSeenAtUtc": "2026-12-31T06:17:56.816Z"
+    },
     {
       "id": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
       "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
