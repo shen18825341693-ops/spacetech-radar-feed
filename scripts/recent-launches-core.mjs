@@ -25,12 +25,15 @@ export function toRecentLaunch(l) {
   if (!l?.id || !outcome || !l.net || Number.isNaN(Date.parse(l.net)) || lat === null || lon === null || !provider?.name) return null;
   if (Math.abs(lat) > 90 || Math.abs(lon) > 180) return null;
   const [vehicleFromName, missionFromName] = String(l.name ?? "").split("|").map((s) => s.trim());
+  // Rocket Lab confirmed the mission but publicly withheld its customer. Use the official
+  // statement for this exact flight, not the aggregator's inferred payload identity.
+  const confidential = l.id === "5aa3575e-f3ff-48ec-969f-e7e4c669f866";
   return {
     id: String(l.id),
     utc: new Date(l.net).toISOString(),
     outcome,
     vehicle: l.rocket?.configuration?.full_name || l.rocket?.configuration?.name || vehicleFromName || "Unknown rocket",
-    mission: l.mission?.name || missionFromName || "",
+    mission: confidential ? "The Fast And The Curious (customer undisclosed)" : l.mission?.name || missionFromName || "",
     provider: provider.name,
     track: classifyTrack(provider),
     pad: {
@@ -41,7 +44,7 @@ export function toRecentLaunch(l) {
       lat,
       lon,
     },
-    url: l.slug ? "https://spacelaunchnow.me/launch/" + l.slug : null,
+    url: confidential ? "https://rocketlabcorp.com/missions/launches/the-fast-and-the-curious/" : l.slug ? "https://spacelaunchnow.me/launch/" + l.slug : null,
   };
 }
 
