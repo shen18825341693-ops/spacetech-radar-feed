@@ -1,8 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-31T05:17:54.132Z",
-  "newsCheckedAtUtc": "2026-12-31T05:17:54.132Z",
+  "generatedAtUtc": "2026-12-31T06:17:56.816Z",
+  "newsCheckedAtUtc": "2026-12-31T06:17:56.816Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one",
+      "title": "Counting Down to 2027: One",
+      "publishedDate": "2026-12-31",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2026-12-31T06:17:56.816Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [],
+      "assets": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=1440&h=1600&fit=clip",
+          "label": "An elongated white cloud casts a shadow onto the green and brown land below.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/153000/153312/nzcloudwide_oli_20240907.jpg?w=720&h=700&fit=clip",
+          "label": "Marvelous Lenticularis",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
@@ -29,7 +54,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "nasa",
@@ -50,7 +75,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "nasa",
@@ -80,7 +105,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "nasa",
@@ -108,49 +133,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three",
-      "title": "Counting Down to 2027: Three",
-      "publishedDate": "2026-12-29",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-31T00:17:55.642Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdown_three_oli_20140906.jpg?w=1440&h=1600&fit=clip",
-          "label": "A false-color image shows a blue ice field where it meets brown land along an edge that curves like the number three.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/85000/85655/holuhraun_oli_2015092.jpg?w=720&h=480&fit=clip",
-          "label": "All Quiet at Holuhraun",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/85000/85655/holuhraun_oli_2014249.jpg?w=720&h=480&fit=clip",
-          "label": "shortwave infrared - September 6, 2014",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/85000/85655/holuhraun_oli_2015092.jpg?w=720&h=480&fit=clip",
-          "label": "All Quiet at Holuhraun",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "esa",
@@ -171,7 +154,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "esa",
@@ -192,7 +175,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "esa",
@@ -209,7 +192,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "esa",
@@ -230,7 +213,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "esa",
@@ -251,7 +234,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "esa",
@@ -272,7 +255,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "esa",
@@ -293,7 +276,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "esa",
@@ -310,7 +293,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "esa",
@@ -327,7 +310,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "esa",
@@ -344,7 +327,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "esa",
@@ -365,7 +348,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "esa",
@@ -386,7 +369,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "esa",
@@ -403,7 +386,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "esa",
@@ -420,7 +403,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     },
     {
       "sourceId": "esa",
@@ -441,7 +424,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2026-12-31T05:17:54.132Z"
+      "sourceCheckedAtUtc": "2026-12-31T06:17:56.816Z"
     }
   ],
   "diagnostics": [
@@ -451,12 +434,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2026-12-31T05:17:54.132Z",
+      "lastAttemptAtUtc": "2026-12-31T06:17:56.816Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 575
+      "consecutiveFailures": 576
     },
     {
       "sourceId": "spacex-investor",
@@ -464,12 +447,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2026-12-31T05:17:54.132Z",
+      "lastAttemptAtUtc": "2026-12-31T06:17:56.816Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 575
+      "consecutiveFailures": 576
     },
     {
       "sourceId": "spacex-sec",
@@ -477,8 +460,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-31T05:17:54.132Z",
-      "lastSuccessAtUtc": "2026-12-31T05:17:54.132Z",
+      "lastAttemptAtUtc": "2026-12-31T06:17:56.816Z",
+      "lastSuccessAtUtc": "2026-12-31T06:17:56.816Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -490,8 +473,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2026-12-31T05:17:54.132Z",
-      "lastSuccessAtUtc": "2026-12-31T05:17:54.132Z",
+      "lastAttemptAtUtc": "2026-12-31T06:17:56.816Z",
+      "lastSuccessAtUtc": "2026-12-31T06:17:56.816Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -503,12 +486,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2026-12-31T05:17:54.132Z",
+      "lastAttemptAtUtc": "2026-12-31T06:17:56.816Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 575
+      "consecutiveFailures": 576
     },
     {
       "sourceId": "roscosmos",
@@ -516,12 +499,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2026-12-31T05:17:54.132Z",
+      "lastAttemptAtUtc": "2026-12-31T06:17:56.816Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 575
+      "consecutiveFailures": 576
     },
     {
       "sourceId": "expace",
