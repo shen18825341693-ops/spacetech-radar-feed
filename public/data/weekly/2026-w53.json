@@ -3,7 +3,7 @@
   "fromDate": "2026-12-28",
   "toDate": "2027-01-03",
   "final": false,
-  "updatedAtUtc": "2026-12-31T12:43:39.857Z",
+  "updatedAtUtc": "2026-12-31T14:43:50.086Z",
   "launches": [
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -25,6 +25,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
+      "title": "Hera’s underlit view of rocky asteroids",
+      "sourceId": "esa",
+      "track": "national",
+      "entityIds": [
+        "europe"
+      ],
+      "publishedDate": "2026-12-31",
+      "firstSeenAtUtc": "2026-12-31T14:17:53.535Z"
+    },
     {
       "id": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one",
       "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one",
