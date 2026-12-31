@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-31T10:43:43.781Z",
-  "checkedAtUtc": "2026-12-31T10:43:43.781Z",
+  "generatedAtUtc": "2026-12-31T12:38:49.795Z",
+  "checkedAtUtc": "2026-12-31T12:38:49.795Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
@@ -479,7 +479,7 @@
       "utc": "2026-12-27T13:56:00.000Z",
       "outcome": "success",
       "vehicle": "Electron",
-      "mission": "The Fast And The Curious (BlackSky Gen-3 7)",
+      "mission": "The Fast And The Curious (customer undisclosed)",
       "provider": "Rocket Lab",
       "track": "commercial",
       "pad": {
@@ -490,7 +490,7 @@
         "lat": -39.262833,
         "lon": 177.864469
       },
-      "url": "https://spacelaunchnow.me/launch/electron-the-fast-and-the-curious-blacksky-gen-3-7"
+      "url": "https://rocketlabcorp.com/missions/launches/the-fast-and-the-curious/"
     },
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
