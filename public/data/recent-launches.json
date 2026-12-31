@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-31T01:20:21.611Z",
-  "checkedAtUtc": "2026-12-31T01:20:21.611Z",
+  "generatedAtUtc": "2026-12-31T02:43:42.183Z",
+  "checkedAtUtc": "2026-12-31T02:43:42.183Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "8b46d360-6b3b-423f-9036-d5568e485624",
-      "utc": "2026-12-01T01:49:00.000Z",
-      "outcome": "success",
-      "vehicle": "Kinetica 1",
-      "mission": "Tiangang Group 01",
-      "provider": "CAS Space",
-      "track": "commercial",
-      "pad": {
-        "id": 259,
-        "name": "South China Sea (launch location 4)",
-        "location": "Haiyang Oriental Spaceport",
-        "countryCode": "CN",
-        "lat": 21.133333,
-        "lon": 112.683333
-      },
-      "url": "https://spacelaunchnow.me/launch/kinetica-1-tiangang-group-01"
-    },
     {
       "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
       "utc": "2026-12-02T11:56:00.000Z",
