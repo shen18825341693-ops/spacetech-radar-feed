@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-31T16:43:42.899Z",
-  "checkedAtUtc": "2026-12-31T16:43:42.899Z",
+  "generatedAtUtc": "2026-12-31T18:13:55.141Z",
+  "checkedAtUtc": "2026-12-31T18:13:55.141Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
   "horizonDays": 60,
@@ -8,11 +8,11 @@
   "launches": [
     {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
-      "netUtc": "2027-01-07T23:49:00.000Z",
-      "windowStartUtc": "2027-01-07T23:49:00.000Z",
-      "windowEndUtc": "2027-01-08T03:06:00.000Z",
+      "netUtc": "2027-01-07T23:59:00.000Z",
+      "windowStartUtc": "2027-01-07T23:59:00.000Z",
+      "windowEndUtc": "2027-01-08T04:10:00.000Z",
       "precision": "minute",
-      "status": "tbc",
+      "status": "go",
       "vehicle": "Falcon 9 Block 5",
       "mission": "Amazon Leo (LF-05)",
       "missionType": "Communications",

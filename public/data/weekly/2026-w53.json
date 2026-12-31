@@ -3,7 +3,7 @@
   "fromDate": "2026-12-28",
   "toDate": "2027-01-03",
   "final": false,
-  "updatedAtUtc": "2026-12-31T16:43:43.201Z",
+  "updatedAtUtc": "2026-12-31T18:13:55.409Z",
   "launches": [
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -25,6 +25,20 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.spacex.com/launches/lf-05",
+      "url": "https://www.spacex.com/launches/lf-05",
+      "title": "LF-05 Mission",
+      "sourceId": "spacex-missions",
+      "track": "commercial",
+      "entityIds": [
+        "spacex"
+      ],
+      "publishedDate": "2027-01-07",
+      "dateKind": "mission",
+      "missionPhase": "planned",
+      "firstSeenAtUtc": "2026-12-31T17:17:51.588Z"
+    },
     {
       "id": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
       "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
