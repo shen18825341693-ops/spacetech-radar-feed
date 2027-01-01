@@ -1,29 +1,11 @@
 {
-  "generatedAtUtc": "2027-01-01T10:43:39.850Z",
-  "checkedAtUtc": "2027-01-01T10:43:39.850Z",
+  "generatedAtUtc": "2027-01-01T12:43:40.135Z",
+  "checkedAtUtc": "2027-01-01T12:43:40.135Z",
   "source": "Launch Library 2 (The Space Devs)",
   "sourceUrl": "https://ll.thespacedevs.com/2.3.0/launches/previous/",
   "windowDays": 30,
   "status": "updated",
   "launches": [
-    {
-      "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
-      "utc": "2026-12-02T11:56:00.000Z",
-      "outcome": "success",
-      "vehicle": "Kuaizhou 11",
-      "mission": "DEAR-6 & DEAR-11",
-      "provider": "ExPace",
-      "track": "national",
-      "pad": {
-        "id": 21,
-        "name": "Launch Area 95A",
-        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "countryCode": "CN",
-        "lat": 40.969117,
-        "lon": 100.343333
-      },
-      "url": "https://spacelaunchnow.me/launch/kuaizhou-11-dear-6-dear-11"
-    },
     {
       "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
       "utc": "2026-12-03T03:22:00.000Z",
