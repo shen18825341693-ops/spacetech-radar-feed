@@ -3,7 +3,7 @@
   "fromDate": "2026-12-28",
   "toDate": "2027-01-03",
   "final": false,
-  "updatedAtUtc": "2027-01-01T02:43:55.332Z",
+  "updatedAtUtc": "2027-01-01T04:43:39.700Z",
   "launches": [
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -25,6 +25,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.nasa.gov/news-release/nasa",
+      "url": "https://www.nasa.gov/news-release/nasa",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2027-01-01",
+      "firstSeenAtUtc": "2027-01-01T03:17:50.999Z"
+    },
     {
       "id": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
       "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
