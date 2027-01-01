@@ -1,8 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2027-01-01T05:18:11.234Z",
-  "newsCheckedAtUtc": "2027-01-01T05:18:11.234Z",
+  "generatedAtUtc": "2027-01-01T06:18:13.277Z",
+  "newsCheckedAtUtc": "2027-01-01T06:18:13.277Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+      "title": "2027 and Still Counting",
+      "publishedDate": "2027-01-01",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2027-01-01T06:18:13.277Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=1440&h=600&fit=clip",
+          "label": "Five Earth images spell “2027!” Cloud bands form a 2, a circular rock formation a 0, swirling green water a 2, snow streaks a 7, and green islands an exclamation point.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=150&h=150&fit=clip",
+          "label": "Five Earth images spell “2027!” Cloud bands form a 2, a circular rock formation a 0, swirling green water a 2, snow streaks a 7, and green islands an exclamation point.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://www.nasa.gov/news-release/nasa",
@@ -25,7 +55,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "nasa",
@@ -49,7 +79,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "esa",
@@ -66,7 +96,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "nasa",
@@ -91,7 +121,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "nasa",
@@ -119,7 +149,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "nasa",
@@ -140,7 +170,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "esa",
@@ -161,7 +191,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "esa",
@@ -182,7 +212,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "esa",
@@ -199,7 +229,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "esa",
@@ -220,7 +250,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "esa",
@@ -241,7 +271,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "esa",
@@ -262,7 +292,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "esa",
@@ -283,7 +313,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "esa",
@@ -300,7 +330,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "esa",
@@ -317,7 +347,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "esa",
@@ -334,7 +364,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "esa",
@@ -355,7 +385,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "esa",
@@ -376,7 +406,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "esa",
@@ -393,7 +423,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     },
     {
       "sourceId": "esa",
@@ -410,7 +440,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T05:18:11.234Z"
+      "sourceCheckedAtUtc": "2027-01-01T06:18:13.277Z"
     }
   ],
   "diagnostics": [
@@ -420,12 +450,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2027-01-01T05:18:11.234Z",
+      "lastAttemptAtUtc": "2027-01-01T06:18:13.277Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 602
+      "consecutiveFailures": 603
     },
     {
       "sourceId": "spacex-investor",
@@ -433,12 +463,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2027-01-01T05:18:11.234Z",
+      "lastAttemptAtUtc": "2027-01-01T06:18:13.277Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 602
+      "consecutiveFailures": 603
     },
     {
       "sourceId": "spacex-sec",
@@ -446,8 +476,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2027-01-01T05:18:11.234Z",
-      "lastSuccessAtUtc": "2027-01-01T05:18:11.234Z",
+      "lastAttemptAtUtc": "2027-01-01T06:18:13.277Z",
+      "lastSuccessAtUtc": "2027-01-01T06:18:13.277Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -459,8 +489,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2027-01-01T05:18:11.234Z",
-      "lastSuccessAtUtc": "2027-01-01T05:18:11.234Z",
+      "lastAttemptAtUtc": "2027-01-01T06:18:13.277Z",
+      "lastSuccessAtUtc": "2027-01-01T06:18:13.277Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -472,25 +502,25 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2027-01-01T05:18:11.234Z",
+      "lastAttemptAtUtc": "2027-01-01T06:18:13.277Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 602
+      "consecutiveFailures": 603
     },
     {
       "sourceId": "roscosmos",
       "url": "https://www.nasa.gov/blogs/spacestation/",
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
-      "reason": "robots.txt unavailable: fetch failed",
-      "lastAttemptAtUtc": "2027-01-01T05:18:11.234Z",
+      "reason": "robots.txt unavailable: HTTP 403",
+      "lastAttemptAtUtc": "2027-01-01T06:18:13.277Z",
       "lastSuccessAtUtc": null,
-      "errorType": "fetch",
+      "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 602
+      "consecutiveFailures": 603
     },
     {
       "sourceId": "expace",
