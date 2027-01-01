@@ -1,8 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2027-01-01T02:17:54.836Z",
-  "newsCheckedAtUtc": "2027-01-01T02:17:54.836Z",
+  "generatedAtUtc": "2027-01-01T03:17:50.999Z",
+  "newsCheckedAtUtc": "2027-01-01T03:17:50.999Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasa",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "publishedDate": "2027-01-01",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2027-01-01T03:17:50.999Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+          "label": "Image of NASA meatball logo",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
+    },
     {
       "sourceId": "nasa",
       "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
@@ -25,7 +49,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "esa",
@@ -42,7 +66,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "nasa",
@@ -67,7 +91,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "nasa",
@@ -95,7 +119,7 @@
           "rights": "needs_review"
         }
       ],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "nasa",
@@ -116,37 +140,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
-    },
-    {
-      "sourceId": "nasa",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two",
-      "title": "Counting Down to 2027: Two",
-      "publishedDate": "2026-12-30",
-      "rssUrl": "https://www.nasa.gov/news-release/feed/",
-      "extractedAtUtc": "2026-12-31T00:17:55.642Z",
-      "verification": "publisher_extract_unverified",
-      "facts": [
-        {
-          "text": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
-          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
-        }
-      ],
-      "assets": [
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1440&h=1600&fit=clip",
-          "label": "Light green water colored by sediment swirls in the shape of a two amid darker green water. The lake is surrounded by brown land.",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        },
-        {
-          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/146000/146780/iss062e040353.jpg?w=720&h=480&fit=clip",
-          "label": "2020-02-21 00:00:00",
-          "kind": "unclassified",
-          "rights": "needs_review"
-        }
-      ],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "esa",
@@ -167,7 +161,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "esa",
@@ -188,7 +182,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "esa",
@@ -205,7 +199,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "esa",
@@ -226,7 +220,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "esa",
@@ -247,7 +241,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "esa",
@@ -268,7 +262,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "esa",
@@ -289,7 +283,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "esa",
@@ -306,7 +300,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "esa",
@@ -323,7 +317,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "esa",
@@ -340,7 +334,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "esa",
@@ -361,7 +355,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "esa",
@@ -382,7 +376,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "esa",
@@ -399,7 +393,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     },
     {
       "sourceId": "esa",
@@ -416,7 +410,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-01T02:17:54.836Z"
+      "sourceCheckedAtUtc": "2027-01-01T03:17:50.999Z"
     }
   ],
   "diagnostics": [
@@ -426,12 +420,12 @@
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2027-01-01T02:17:54.836Z",
+      "lastAttemptAtUtc": "2027-01-01T03:17:50.999Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 599
+      "consecutiveFailures": 600
     },
     {
       "sourceId": "spacex-investor",
@@ -439,12 +433,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2027-01-01T02:17:54.836Z",
+      "lastAttemptAtUtc": "2027-01-01T03:17:50.999Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 599
+      "consecutiveFailures": 600
     },
     {
       "sourceId": "spacex-sec",
@@ -452,8 +446,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2027-01-01T02:17:54.836Z",
-      "lastSuccessAtUtc": "2027-01-01T02:17:54.836Z",
+      "lastAttemptAtUtc": "2027-01-01T03:17:50.999Z",
+      "lastSuccessAtUtc": "2027-01-01T03:17:50.999Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -465,8 +459,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2027-01-01T02:17:54.836Z",
-      "lastSuccessAtUtc": "2027-01-01T02:17:54.836Z",
+      "lastAttemptAtUtc": "2027-01-01T03:17:50.999Z",
+      "lastSuccessAtUtc": "2027-01-01T03:17:50.999Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -478,12 +472,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2027-01-01T02:17:54.836Z",
+      "lastAttemptAtUtc": "2027-01-01T03:17:50.999Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 599
+      "consecutiveFailures": 600
     },
     {
       "sourceId": "roscosmos",
@@ -491,12 +485,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2027-01-01T02:17:54.836Z",
+      "lastAttemptAtUtc": "2027-01-01T03:17:50.999Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 599
+      "consecutiveFailures": 600
     },
     {
       "sourceId": "expace",
