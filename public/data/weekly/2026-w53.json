@@ -3,7 +3,7 @@
   "fromDate": "2026-12-28",
   "toDate": "2027-01-03",
   "final": false,
-  "updatedAtUtc": "2027-01-01T04:43:39.700Z",
+  "updatedAtUtc": "2027-01-01T06:43:39.319Z",
   "launches": [
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -25,6 +25,18 @@
     }
   ],
   "news": [
+    {
+      "id": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+      "title": "2027 and Still Counting",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2027-01-01",
+      "firstSeenAtUtc": "2027-01-01T06:18:13.277Z"
+    },
     {
       "id": "https://www.nasa.gov/news-release/nasa",
       "url": "https://www.nasa.gov/news-release/nasa",
