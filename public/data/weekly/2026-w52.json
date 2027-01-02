@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": true,
-  "updatedAtUtc": "2027-01-02T02:43:38.760Z",
+  "updatedAtUtc": "2027-01-02T04:43:57.134Z",
   "launches": [
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -224,18 +224,6 @@
       ],
       "publishedDate": "2026-12-25",
       "firstSeenAtUtc": "2027-01-02T02:22:44.709Z"
-    },
-    {
-      "id": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
-      "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
-      "title": "PM Modi Inaugurates Skyroot’s Infinity Campus",
-      "sourceId": "skyroot",
-      "track": "commercial",
-      "entityIds": [
-        "skyroot"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-25T04:17:53.732Z"
     },
     {
       "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830460/content.html",
@@ -663,6 +651,18 @@
       "id": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science",
       "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science",
       "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-21",
+      "firstSeenAtUtc": "2026-12-21T21:17:56.707Z"
+    },
+    {
+      "id": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel",
+      "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel",
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
       "sourceId": "nasa",
       "track": "national",
       "entityIds": [
