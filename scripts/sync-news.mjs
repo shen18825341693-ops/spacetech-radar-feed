@@ -1,4 +1,5 @@
 import { buildCards } from "./news/evidence-lifecycle.mjs";
+import { retainNewsCoverage, sourceCoverage, hasCachedCoverage, verifiedHeadlines } from "./news/coverage.mjs";
 import { createHash } from "node:crypto";
 import { readFile, writeFile, mkdir, rename } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
@@ -17,6 +18,8 @@ try {
 if (previous && (previous.schemaVersion !== 1 || !Array.isArray(previous.items)))
   throw Error("Refusing to overwrite an invalid existing dataset");
 const now = new Date().toISOString();
+const manualRows = JSON.parse(await readFile(root + "scripts/news/verified-headlines.json", "utf8"));
+const manual = verifiedHeadlines(manualRows, config, now);
 const agent = "SpaceTechRadar/1.0 (+https://github.com/shen18825341693-ops/spacetech-radar)";
 const secContact = process.env.SEC_EDGAR_CONTACT?.trim();
 const secAgent = secContact && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(secContact)
@@ -80,6 +83,7 @@ const adapterRevision = createHash("sha256")
   .update(JSON.stringify(config))
   .update(await readFile(root + "scripts/news/parse-source.py"))
   .update(await readFile(root + "scripts/news/evidence.py"))
+  .update(await readFile(root + "scripts/news/coverage.mjs"))
   .update(await readFile(root + "src/lib/ingest.ts"))
   .update(await readFile(fileURLToPath(import.meta.url)))
   .digest("hex");
@@ -95,6 +99,10 @@ try {
 const newCards = new Map();
 const unchangedEvidenceSources = new Set();
 const targeted = [
+  ["cnsa", "https://www.cnsa.gov.cn/n6758823/n6758838/index.html", "国家航天局要闻缺口及发布日期复核"],
+  ["galactic-energy", "https://www.galactic-energy.cn/", "星河动力公开公告覆盖复核"],
+  ["skyroot", "https://www.skyroot.in/newsroom", "官网链接及原文日期复核"],
+  ["isro", "https://www.isro.gov.in/", "ISRO公开公告覆盖复核"],
   ["rocket-lab-newsroom", "https://www.sec.gov/edgar/browse/?CIK=1819994", "投资者公告、财报与合同补核"],
   ["spacex-investor", "https://www.sec.gov/edgar/search/", "监管披露补核；投资者列表未稳定解析"],
   ["spacex-sec", "https://ir.spacex.com/updates/", "SEC 仅覆盖监管披露；投资者活动另核"],
@@ -129,6 +137,7 @@ async function check(source) {
     if (!(await allowed(source.url, requestAgent))) throw Error("robots.txt disallows this path");
     const headers = { "User-Agent": requestAgent };
     const canReuse = old?.status === "ok" && old.adapterRevision === adapterRevision &&
+      hasCachedCoverage(source.id, previous?.items ?? []) &&
       (!evidenceSources.has(source.id) || priorCards.some(card => card?.sourceId === source.id));
     if (canReuse && old?.etag) headers["If-None-Match"] = old.etag;
     if (canReuse && old?.lastModified)
@@ -167,7 +176,7 @@ async function check(source) {
         )
           continue;
         if (source.titlePattern && !new RegExp(source.titlePattern, "i").test(title)) continue;
-        if (source.id === "china-rocket" && !entry.publishedDate && detailBudget > 0) {
+        if (["china-rocket", "cnsa"].includes(source.id) && !entry.publishedDate && detailBudget > 0) {
           const known = previous?.items.find(item => item.sourceId === source.id && item.url === url);
           if (known?.publishedDate) entry.publishedDate = known.publishedDate;
           else {
@@ -175,8 +184,10 @@ async function check(source) {
             try {
               if (await allowed(url)) {
                 const detail = await request(url, {}, 500000, "error");
-                const date = /日期[：:]\s*(20\d{2})年(\d{2})月(\d{2})日/.exec(detail.text);
-                if (date) entry.publishedDate = date.slice(1).join("-");
+                const date = source.id === "cnsa"
+                  ? /发布时间[：:]\s*(20\d{2})[-年](\d{1,2})[-月](\d{1,2})/.exec(detail.text)
+                  : /日期[：:]\s*(20\d{2})年(\d{2})月(\d{2})日/.exec(detail.text);
+                if (date) entry.publishedDate = [date[1],date[2].padStart(2,"0"),date[3].padStart(2,"0")].join("-");
               }
             } catch { /* A listing without a verified year remains undated. */ }
           }
@@ -248,12 +259,15 @@ await Promise.all(
     }
   }),
 );
-const items = mergeNewsItems(previous?.items ?? [], incoming).slice(0, 500);
-const good = results.filter((s) => s.status === "ok").length;
+// Manual official links only fill missing or undated entries, never overwrite a dated automatic result.
+const merged = mergeNewsItems(previous?.items ?? [], incoming);
+const byUrl = new Map(merged.map(item => [item.url, item]));
+const gaps = manual.filter(item => !byUrl.get(item.url)?.publishedDate);
+const items = retainNewsCoverage(mergeNewsItems(merged, gaps));
 const enrichedResults = results.map((source) => {
   const saved = items.filter((item) => item.sourceId === source.id);
   return {
-    ...source,
+    ...sourceCoverage(source, saved),
     collectedCount: saved.length,
     newestItemDate:
       saved
@@ -267,7 +281,9 @@ const enrichedResults = results.map((source) => {
         .at(-1) || null,
   };
 });
-const addedCount = items.filter((item) => item.firstSeenAtUtc === now).length;
+const good = enrichedResults.filter((s) => s.status === "ok").length;
+const previousUrls = new Set((previous?.items ?? []).map(item => normalizeNewsUrl(item.url)));
+const addedCount = items.filter(item => !previousUrls.has(item.url)).length;
 const lastNewItemAtUtc =
   items
     .map((item) => item.firstSeenAtUtc)
@@ -292,9 +308,9 @@ const data = {
 await mkdir(root + "public/data", { recursive: true });
 await writeFile(output + ".tmp", JSON.stringify(data, null, 2) + "\n");
 await rename(output + ".tmp", output);
-const resultById = new Map(results.map(source => [source.id, source]));
+const resultById = new Map(enrichedResults.map(source => [source.id, source]));
 const cards = buildCards({
-  items, sources: results, collected: newCards, previous: priorCards,
+  items, sources: enrichedResults, collected: newCards, previous: priorCards,
   unchanged: unchangedEvidenceSources, now,
 });
 let priorDiagnostics = [];
@@ -311,7 +327,7 @@ const diagnostics = targeted.map(([sourceId, url, gap]) => {
     lastSuccessAtUtc: current?.lastSuccessAtUtc ?? null,
     errorType: status === "paused" ? "paused" : status !== "error" ? null :
       /429/.test(reason) ? "rate_limit" : /403|disallows/.test(reason) ? "access" :
-        /No matching|parser/.test(reason) ? "parse" : "fetch",
+        /No matching|parser|Coverage gap/.test(reason) ? "parse" : "fetch",
     previousStatus: prior?.status ?? null,
     lastNewItemAtUtc: enrichedResults.find(source => source.id === sourceId)?.lastNewItemAtUtc ?? null,
     consecutiveFailures: status === "error" ?
@@ -328,8 +344,8 @@ console.log(
       successfulSources: good,
       attemptedSources: results.filter((s) => s.status !== "paused").length,
       items: items.length,
-      added: items.filter((i) => i.firstSeenAtUtc === now).length,
-      failed: results
+      added: addedCount,
+      failed: enrichedResults
         .filter((s) => s.status === "error")
         .map((s) => ({ id: s.id, reason: s.reason })),
     },

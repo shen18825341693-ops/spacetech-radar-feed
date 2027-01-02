@@ -138,6 +138,29 @@ def extract(text, kind):
                     if p.tag in ('h1','h2','h3','h4') or (kind=='orienspace' and p.tag=='p' and 'desc' in p.attrs.get('class','').split()): yield p.text()
                     else: yield from headings(p)
         hs=list(headings(a)); title=hs[0] if hs else title
+        if kind == 'cnsa' and not hs and not a.attrs.get('title'):
+            # The official listing may put a headline, date and description in one link.
+            # Prefer an explicit title node or leading text before a standalone date.
+            def explicit_titles(n):
+                for part in n.parts:
+                    if isinstance(part, Node):
+                        if re.search(r'(?:^|[ _-])(?:title|headline)(?:$|[ _-])',part.attrs.get('class',''),re.I):
+                            yield part.text()
+                        else:
+                            yield from explicit_titles(part)
+            candidate=next(iter(explicit_titles(a)),None)
+            if candidate: title=candidate
+            else:
+                # Do not infer a publication date from text embedded in a headline.
+                for part in a.parts:
+                    if isinstance(part,Node) and part.tag == 'time': break
+                    if isinstance(part,Node):
+                        value=part.text()
+                        if value and re.fullmatch(r'20\d{2}[-/]\d{1,2}[-/]\d{1,2}',value): break
+                        if value and len(value) <= 120:
+                            title=value;break
+                    elif clean(part):
+                        title=clean(part);break
         def date_nodes(n):
             for child in n.parts:
                 if not isinstance(child,Node): continue
