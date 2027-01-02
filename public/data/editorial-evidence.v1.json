@@ -1,8 +1,86 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2027-01-02T02:17:54.512Z",
-  "newsCheckedAtUtc": "2027-01-02T02:17:54.512Z",
+  "generatedAtUtc": "2027-01-02T02:22:44.709Z",
+  "newsCheckedAtUtc": "2027-01-02T02:22:44.709Z",
   "cards": [
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+      "title": "2027 and Still Counting",
+      "publishedDate": "2027-01-01",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2027-01-02T02:22:44.709Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=1440&h=600&fit=clip",
+          "label": "Five Earth images spell “2027!” Cloud bands form a 2, a circular rock formation a 0, swirling green water a 2, snow streaks a 7, and green islands an exclamation point.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=150&h=150&fit=clip",
+          "label": "Five Earth images spell “2027!” Cloud bands form a 2, a circular rock formation a 0, swirling green water a 2, snow streaks a 7, and green islands an exclamation point.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasa",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "publishedDate": "2027-01-01",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2027-01-02T02:22:44.709Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+          "label": "Image of NASA meatball logo",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "publishedDate": "2026-12-31",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2027-01-02T02:22:44.709Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Supermoon_Cáceres-Spain_BEATRIZ%20SM%20via%20Adobe%20Stock_2000463062.jpeg?w=2048&h=2048&fit=clip",
+          "label": "Yellow full Moon above a darkened Cáceres, Spain, skyline and beneath an orange sky.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
+    },
     {
       "sourceId": "esa",
       "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
@@ -18,7 +96,81 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-02T02:17:54.512Z"
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one",
+      "title": "Counting Down to 2027: One",
+      "publishedDate": "2026-12-31",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2027-01-02T02:22:44.709Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [],
+      "assets": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=1440&h=1600&fit=clip",
+          "label": "An elongated white cloud casts a shadow onto the green and brown land below.",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/153000/153312/nzcloudwide_oli_20240907.jpg?w=720&h=700&fit=clip",
+          "label": "Marvelous Lenticularis",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "publishedDate": "2026-12-30",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2027-01-02T02:22:44.709Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg?w=2048",
+          "label": "2026 NESC Honor Awardees",
+          "kind": "unclassified",
+          "rights": "needs_review"
+        }
+      ],
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
+    },
+    {
+      "sourceId": "nasa",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "publishedDate": "2026-12-30",
+      "rssUrl": "https://www.nasa.gov/news-release/feed/",
+      "extractedAtUtc": "2027-01-02T02:22:44.709Z",
+      "verification": "publisher_extract_unverified",
+      "facts": [
+        {
+          "text": "For more information, contact Kamili J.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        },
+        {
+          "text": "Shaw, Langley Research Center, kamili.j.shaw@nasa.gov.",
+          "locator": "官方 RSS 摘要（按文章链接匹配，查找完整摘录）"
+        }
+      ],
+      "assets": [],
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "sourceId": "esa",
@@ -39,7 +191,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-02T02:17:54.512Z"
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "sourceId": "esa",
@@ -60,7 +212,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-02T02:17:54.512Z"
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "sourceId": "esa",
@@ -77,7 +229,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-02T02:17:54.512Z"
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "sourceId": "esa",
@@ -98,7 +250,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-02T02:17:54.512Z"
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "sourceId": "esa",
@@ -119,7 +271,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-02T02:17:54.512Z"
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "sourceId": "esa",
@@ -140,7 +292,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-02T02:17:54.512Z"
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "sourceId": "esa",
@@ -161,7 +313,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-02T02:17:54.512Z"
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "sourceId": "esa",
@@ -178,7 +330,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-02T02:17:54.512Z"
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "sourceId": "esa",
@@ -195,7 +347,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-02T02:17:54.512Z"
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "sourceId": "esa",
@@ -212,7 +364,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-02T02:17:54.512Z"
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "sourceId": "esa",
@@ -233,7 +385,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-02T02:17:54.512Z"
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "sourceId": "esa",
@@ -254,7 +406,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-02T02:17:54.512Z"
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "sourceId": "esa",
@@ -271,7 +423,7 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-02T02:17:54.512Z"
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "sourceId": "esa",
@@ -288,22 +440,74 @@
         }
       ],
       "assets": [],
-      "sourceCheckedAtUtc": "2027-01-02T02:17:54.512Z"
+      "sourceCheckedAtUtc": "2027-01-02T02:22:44.709Z"
     }
   ],
   "diagnostics": [
+    {
+      "sourceId": "cnsa",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/index.html",
+      "gap": "国家航天局要闻缺口及发布日期复核",
+      "status": "ok",
+      "reason": null,
+      "lastAttemptAtUtc": "2027-01-02T02:22:44.709Z",
+      "lastSuccessAtUtc": "2027-01-02T02:22:44.709Z",
+      "errorType": null,
+      "previousStatus": "ok",
+      "lastNewItemAtUtc": "2027-01-02T02:22:44.709Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "sourceId": "galactic-energy",
+      "url": "https://www.galactic-energy.cn/",
+      "gap": "星河动力公开公告覆盖复核",
+      "status": "ok",
+      "reason": "Publication dates unverified; headlines retained but freshness cannot be established",
+      "lastAttemptAtUtc": "2027-01-02T02:22:44.709Z",
+      "lastSuccessAtUtc": "2027-01-02T02:22:44.709Z",
+      "errorType": null,
+      "previousStatus": "ok",
+      "lastNewItemAtUtc": "2027-01-02T02:22:44.709Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "sourceId": "skyroot",
+      "url": "https://www.skyroot.in/newsroom",
+      "gap": "官网链接及原文日期复核",
+      "status": "ok",
+      "reason": "Publication dates unverified; headlines retained but freshness cannot be established",
+      "lastAttemptAtUtc": "2027-01-02T02:22:44.709Z",
+      "lastSuccessAtUtc": "2027-01-02T02:22:44.709Z",
+      "errorType": null,
+      "previousStatus": "ok",
+      "lastNewItemAtUtc": "2027-01-02T02:22:44.709Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "sourceId": "isro",
+      "url": "https://www.isro.gov.in/",
+      "gap": "ISRO公开公告覆盖复核",
+      "status": "ok",
+      "reason": "Publication dates unverified; headlines retained but freshness cannot be established",
+      "lastAttemptAtUtc": "2027-01-02T02:22:44.709Z",
+      "lastSuccessAtUtc": "2027-01-02T02:22:44.709Z",
+      "errorType": null,
+      "previousStatus": "ok",
+      "lastNewItemAtUtc": "2027-01-02T02:22:44.709Z",
+      "consecutiveFailures": 0
+    },
     {
       "sourceId": "rocket-lab-newsroom",
       "url": "https://www.sec.gov/edgar/browse/?CIK=1819994",
       "gap": "投资者公告、财报与合同补核",
       "status": "error",
       "reason": "HTTP 403",
-      "lastAttemptAtUtc": "2027-01-02T02:17:54.512Z",
+      "lastAttemptAtUtc": "2027-01-02T02:22:44.709Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 626
+      "consecutiveFailures": 627
     },
     {
       "sourceId": "spacex-investor",
@@ -311,12 +515,12 @@
       "gap": "监管披露补核；投资者列表未稳定解析",
       "status": "error",
       "reason": "No matching headlines; parser or access needs review",
-      "lastAttemptAtUtc": "2027-01-02T02:17:54.512Z",
+      "lastAttemptAtUtc": "2027-01-02T02:22:44.709Z",
       "lastSuccessAtUtc": null,
       "errorType": "parse",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 626
+      "consecutiveFailures": 627
     },
     {
       "sourceId": "spacex-sec",
@@ -324,8 +528,8 @@
       "gap": "SEC 仅覆盖监管披露；投资者活动另核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2027-01-02T02:17:54.512Z",
-      "lastSuccessAtUtc": "2027-01-02T02:17:54.512Z",
+      "lastAttemptAtUtc": "2027-01-02T02:22:44.709Z",
+      "lastSuccessAtUtc": "2027-01-02T02:22:44.709Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-14T04:05:36.419Z",
@@ -337,8 +541,8 @@
       "gap": "捷龙原始任务及发布日期补核",
       "status": "ok",
       "reason": null,
-      "lastAttemptAtUtc": "2027-01-02T02:17:54.512Z",
-      "lastSuccessAtUtc": "2027-01-02T02:17:54.512Z",
+      "lastAttemptAtUtc": "2027-01-02T02:22:44.709Z",
+      "lastSuccessAtUtc": "2027-01-02T02:22:44.709Z",
       "errorType": null,
       "previousStatus": "ok",
       "lastNewItemAtUtc": "2026-12-10T05:27:42.573Z",
@@ -350,12 +554,12 @@
       "gap": "官网限流，合作任务查 NASA",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 429",
-      "lastAttemptAtUtc": "2027-01-02T02:17:54.512Z",
+      "lastAttemptAtUtc": "2027-01-02T02:22:44.709Z",
       "lastSuccessAtUtc": null,
       "errorType": "rate_limit",
       "previousStatus": "error",
-      "lastNewItemAtUtc": null,
-      "consecutiveFailures": 626
+      "lastNewItemAtUtc": "2027-01-02T02:21:29.000Z",
+      "consecutiveFailures": 627
     },
     {
       "sourceId": "roscosmos",
@@ -363,12 +567,12 @@
       "gap": "仅覆盖国际空间站合作任务",
       "status": "error",
       "reason": "robots.txt unavailable: HTTP 403",
-      "lastAttemptAtUtc": "2027-01-02T02:17:54.512Z",
+      "lastAttemptAtUtc": "2027-01-02T02:22:44.709Z",
       "lastSuccessAtUtc": null,
       "errorType": "access",
       "previousStatus": "error",
       "lastNewItemAtUtc": null,
-      "consecutiveFailures": 626
+      "consecutiveFailures": 627
     },
     {
       "sourceId": "expace",
