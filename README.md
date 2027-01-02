@@ -35,3 +35,21 @@ GitHub's own `schedule:` runs are often delayed or skipped, so a Cloudflare Work
 - Orienspace uses its official `/newsPage` listing and the WeChat article URLs actually linked there. Its date format is DD/MM/YYYY. This is company-curated coverage, not a complete WeChat feed.
 - Northrop uses public CMS article cards embedded in its server-rendered newsroom; these may be older than the latest release and do not include client-side search results. Skyroot only follows the official newsroom’s government/partner announcement links; unverified publication dates are left empty.
 - Live QA recovered annual statistics and the newsroom adapters. SpaceX investor relations, Rocket Lab, Blue Origin and Roscosmos may still report access failures. Failures remain visible and past headlines are preserved; they are not marked healthy merely to silence an alert.
+
+## Source coverage repair — 2 January 2027
+
+A healthy HTTP response or a 304 alone is not enough to establish news coverage.
+The capped 500-headline feed reserves one automatically collected record per represented
+source before filling remaining slots in normal date order. Undated headlines stay undated
+and sort after dated items; the source state warns that freshness cannot be established.
+A source with no retained automatic records is marked as a coverage gap, with separate
+automatic, manually verified and dated automatic record counts. A conditional request is
+not reused if no automatic records remain. Existing fetch/robots/rate-limit safeguards
+and the hourly schedule are unchanged.
+
+CNSA uses its official news listing, with bounded publication-date checks on original
+article pages. `scripts/news/verified-headlines.json` fills specifically verified omissions
+from official publishers (CNSA annual announcement and Blue Origin Series A). These
+records retain original publication dates and actual verification timestamps, are marked
+`collectionMethod: "manual_verified"`, and never turn a failed source into a successful
+one. Automated dated records take precedence. No scraping bypass or AI API is used.

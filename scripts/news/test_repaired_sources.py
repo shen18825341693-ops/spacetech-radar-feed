@@ -22,4 +22,8 @@ class RepairedSources(unittest.TestCase):
  def test_skyroot_does_not_label_listing_date_as_original_publication(self):
   h='<a href="https://exolaunch.com/news_140"><time>2025-10-15</time><h3>Skyroot partnership announcement</h3></a>'
   self.assertIsNone(p.extract(h,'skyroot')[0]['publishedDate'])
+ def test_cnsa_listing_excludes_summary_and_preserves_publication_date(self):
+  h='<a href="c10830860/content.html"><span class="news-title">99次！2026年我国航天发射次数再创新高</span><time>2026-12-29</time><p>正文摘要内容不应变成标题。</p></a>'
+  self.assertEqual(p.extract(h,'cnsa'),[{'title':'99次！2026年我国航天发射次数再创新高','url':'c10830860/content.html','publishedDate':'2026-12-29'}])
+  self.assertIsNone(p.extract('<a href="c123/content.html">2026年我国航天年报</a>','cnsa')[0]['publishedDate'])
 if __name__=='__main__':unittest.main()

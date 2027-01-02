@@ -22,10 +22,22 @@ for (const item of feed.items) {
   assert.ok(source.hosts.includes(new URL(item.url).hostname.replace(/^www\./, "")));
   assert.equal(item.track, source.track);
   assert.ok(item.dateKind === undefined || item.dateKind === "mission");
+  if (item.collectionMethod !== undefined) assert.equal(item.collectionMethod, "manual_verified");
   if (item.dateKind === "mission") assert.ok(["planned", "listed"].includes(item.missionPhase));
   assert.ok(item.title.length >= 12 && item.title.length <= 400);
   assert.ok(Number.isFinite(Date.parse(item.firstSeenAtUtc)));
   assert.ok(item.publishedDate === null || /^\d{4}-\d{2}-\d{2}$/.test(item.publishedDate));
+}
+// New runner records automatic and manually verified coverage separately.
+for (const source of feed.sources) {
+  if (source.automaticCount === undefined) continue; // previous valid snapshots
+  const saved = feed.items.filter(item => item.sourceId === source.id);
+  const automatic = saved.filter(item => item.collectionMethod !== "manual_verified");
+  assert.equal(source.automaticCount, automatic.length);
+  assert.equal(source.manualVerifiedCount, saved.length - automatic.length);
+  assert.equal(source.datedAutomaticCount, automatic.filter(item => item.publishedDate).length);
+  assert.equal(source.collectedCount, saved.length);
+  if (source.status === "ok") assert.ok(automatic.length > 0);
 }
 console.log(
   `Validated ${feed.items.length} official headlines and ${feed.sources.length} source states`,

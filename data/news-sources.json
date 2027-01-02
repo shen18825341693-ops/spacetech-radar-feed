@@ -371,8 +371,8 @@
       "en": "CNSA",
       "zh": "国家航天局"
     },
-    "url": "https://www.cnsa.gov.cn/",
-    "kind": "html",
+    "url": "https://www.cnsa.gov.cn/n6758823/n6758838/index.html",
+    "kind": "cnsa",
     "articlePattern": "/n6758823/n6758838/c\\d+/content\\.html",
     "track": "national",
     "entityIds": ["china"],
