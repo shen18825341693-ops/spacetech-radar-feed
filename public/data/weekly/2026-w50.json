@@ -3,7 +3,7 @@
   "fromDate": "2026-12-07",
   "toDate": "2026-12-13",
   "final": true,
-  "updatedAtUtc": "2027-01-02T00:43:34.732Z",
+  "updatedAtUtc": "2027-01-02T02:43:38.760Z",
   "launches": [
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -122,6 +122,18 @@
       "dateKind": "mission",
       "missionPhase": "listed",
       "firstSeenAtUtc": "2026-12-07T21:17:50.179Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
+      "title": "我国成功发射高分七号02卫星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": "2026-12-11",
+      "firstSeenAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery",
@@ -559,18 +571,6 @@
       "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/external-force-balan",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/external-force-balan",
       "title": "External Force Balance",
-      "sourceId": "nasa",
-      "track": "national",
-      "entityIds": [
-        "usa"
-      ],
-      "publishedDate": "2026-12-11",
-      "firstSeenAtUtc": "2026-12-11T14:17:50.577Z"
-    },
-    {
-      "id": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity",
-      "title": "Hot-Wire Velocity Probe",
       "sourceId": "nasa",
       "track": "national",
       "entityIds": [

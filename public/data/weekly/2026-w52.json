@@ -3,7 +3,7 @@
   "fromDate": "2026-12-21",
   "toDate": "2026-12-27",
   "final": true,
-  "updatedAtUtc": "2027-01-02T00:43:34.732Z",
+  "updatedAtUtc": "2027-01-02T02:43:38.760Z",
   "launches": [
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -188,66 +188,6 @@
   ],
   "news": [
     {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830475/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830475/content.html",
-      "title": "我国成功发射遥感五十一号01-03星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T22:17:55.864Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830460/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830460/content.html",
-      "title": "单忠德会见巴基斯坦空间和外大气层研究委员会主席穆罕默德·优素福·汗",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T22:17:55.864Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
-      "title": "单忠德出席金砖国家航天机构合作会议国家航天局将担任2027年金砖国家航天领域主席机构",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T22:17:55.864Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827731/content.html",
-      "title": "国家航天局迅速启动航天应急响应机制 全力保障甘肃会宁抗震救灾工作",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T18:17:55.035Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827960/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827960/content.html",
-      "title": "国家太空领域“两个中心”挂牌运行",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-27T18:17:55.035Z"
-    },
-    {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
       "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278",
       "title": "谷神星二号（遥三）运载火箭飞行试验任务取得圆满成功",
@@ -274,6 +214,18 @@
       "firstSeenAtUtc": "2026-12-07T20:17:49.609Z"
     },
     {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830475/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830475/content.html",
+      "title": "我国成功发射遥感五十一号01-03星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": "2026-12-25",
+      "firstSeenAtUtc": "2027-01-02T02:22:44.709Z"
+    },
+    {
       "id": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
       "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-skyroots-infinity-campus-in-hyderabad-via-video-conferencing",
       "title": "PM Modi Inaugurates Skyroot’s Infinity Campus",
@@ -286,21 +238,21 @@
       "firstSeenAtUtc": "2026-12-25T04:17:53.732Z"
     },
     {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
-      "title": "我国成功发射遥感五十六号22-27星",
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830460/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830460/content.html",
+      "title": "单忠德会见巴基斯坦空间和外大气层研究委员会主席穆罕默德·优素福·汗",
       "sourceId": "cnsa",
       "track": "national",
       "entityIds": [
         "china"
       ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-24T22:17:52.839Z"
+      "publishedDate": "2026-12-24",
+      "firstSeenAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
-      "title": "我国成功发射高分七号02卫星",
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html",
+      "title": "我国成功发射遥感五十六号22-27星",
       "sourceId": "cnsa",
       "track": "national",
       "entityIds": [
@@ -454,18 +406,6 @@
       "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
     },
     {
-      "id": "https://www.isro.gov.in/Aditya_L1_Mission_soliciting_proposals_for_the_fourth_AO_cycle_observations.html",
-      "url": "https://www.isro.gov.in/Aditya_L1_Mission_soliciting_proposals_for_the_fourth_AO_cycle_observations.html",
-      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the fourth AO cycle observations",
-      "sourceId": "isro",
-      "track": "national",
-      "entityIds": [
-        "india"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
-    },
-    {
       "id": "https://www.isro.gov.in/Atmospheric_Re_entry_of_LVM3_M5_Upper_Stage.html",
       "url": "https://www.isro.gov.in/Atmospheric_Re_entry_of_LVM3_M5_Upper_Stage.html",
       "title": "Atmospheric Re-entry of LVM3 M5 Upper Stage on 30 July 2026",
@@ -536,6 +476,18 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-23T12:17:58.346Z"
+    },
+    {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830220/content.html",
+      "title": "单忠德出席金砖国家航天机构合作会议国家航天局将担任2027年金砖国家航天领域主席机构",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": "2026-12-22",
+      "firstSeenAtUtc": "2027-01-02T02:22:44.709Z"
     },
     {
       "id": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
@@ -646,6 +598,18 @@
       "firstSeenAtUtc": "2026-12-14T14:17:54.929Z"
     },
     {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829720/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829720/content.html",
+      "title": "我国成功发射卫星互联网低轨32组卫星",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": "2026-12-21",
+      "firstSeenAtUtc": "2027-01-02T02:22:44.709Z"
+    },
+    {
       "id": "https://www.spacex.com/launches/starship-flight-16",
       "url": "https://www.spacex.com/launches/starship-flight-16",
       "title": "Starship Flight 16",
@@ -670,6 +634,42 @@
       ],
       "publishedDate": "2026-12-21",
       "firstSeenAtUtc": "2026-12-22T01:17:59.461Z"
+    },
+    {
+      "id": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-21",
+      "firstSeenAtUtc": "2026-12-21T22:38:15.792Z"
+    },
+    {
+      "id": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers",
+      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers",
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-21",
+      "firstSeenAtUtc": "2026-12-21T22:18:09.789Z"
+    },
+    {
+      "id": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science",
+      "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science",
+      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+      "sourceId": "nasa",
+      "track": "national",
+      "entityIds": [
+        "usa"
+      ],
+      "publishedDate": "2026-12-21",
+      "firstSeenAtUtc": "2026-12-21T21:17:56.707Z"
     }
   ]
 }

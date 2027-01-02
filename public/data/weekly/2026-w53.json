@@ -3,7 +3,7 @@
   "fromDate": "2026-12-28",
   "toDate": "2027-01-03",
   "final": false,
-  "updatedAtUtc": "2027-01-02T00:43:34.732Z",
+  "updatedAtUtc": "2027-01-02T02:43:38.760Z",
   "launches": [
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -25,6 +25,42 @@
     }
   ],
   "news": [
+    {
+      "id": "https://www.isro.gov.in/Aditya_L1_Mission_soliciting_proposals_for_the_fourth_AO_cycle_observations.html",
+      "url": "https://www.isro.gov.in/Aditya_L1_Mission_soliciting_proposals_for_the_fourth_AO_cycle_observations.html",
+      "title": "Aditya-L1 Mission: Announcement of Opportunity (AO) soliciting proposals for the fourth AO cycle observations",
+      "sourceId": "isro",
+      "track": "national",
+      "entityIds": [
+        "india"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2027-01-02T02:22:44.709Z"
+    },
+    {
+      "id": "https://exolaunch.com/news_140",
+      "url": "https://exolaunch.com/news_140",
+      "title": "Skyroot and Exolaunch Announce Strategic Partnership Agreement",
+      "sourceId": "skyroot",
+      "track": "commercial",
+      "entityIds": [
+        "skyroot"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2027-01-02T02:22:44.709Z"
+    },
+    {
+      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
+      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
+      "title": "星河动力航天完成24亿元D轮融资",
+      "sourceId": "galactic-energy",
+      "track": "commercial",
+      "entityIds": [
+        "galactic-energy"
+      ],
+      "publishedDate": null,
+      "firstSeenAtUtc": "2027-01-02T02:22:44.709Z"
+    },
     {
       "id": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
       "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
@@ -148,6 +184,18 @@
       "firstSeenAtUtc": "2026-12-30T06:17:53.852Z"
     },
     {
+      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830860/content.html",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830860/content.html",
+      "title": "99次！2026年我国航天发射次数再创新高",
+      "sourceId": "cnsa",
+      "track": "national",
+      "entityIds": [
+        "china"
+      ],
+      "publishedDate": "2026-12-29",
+      "firstSeenAtUtc": "2027-01-02T02:22:44.709Z"
+    },
+    {
       "id": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract",
       "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract",
       "title": "NASA Awards Program Analysis, Support Services Contract",
@@ -210,42 +258,6 @@
       "firstSeenAtUtc": "2026-12-28T21:18:06.477Z"
     },
     {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html",
-      "title": "我国成功发射卫星互联网低轨31组卫星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-28T20:17:55.216Z"
-    },
-    {
-      "id": "https://exolaunch.com/news_140",
-      "url": "https://exolaunch.com/news_140",
-      "title": "Skyroot and Exolaunch Announce Strategic Partnership Agreement",
-      "sourceId": "skyroot",
-      "track": "commercial",
-      "entityIds": [
-        "skyroot"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-28T19:17:53.553Z"
-    },
-    {
-      "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
-      "url": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/269",
-      "title": "星河动力航天完成24亿元D轮融资",
-      "sourceId": "galactic-energy",
-      "track": "commercial",
-      "entityIds": [
-        "galactic-energy"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-28T18:17:54.471Z"
-    },
-    {
       "id": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
       "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
       "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
@@ -280,18 +292,6 @@
       ],
       "publishedDate": null,
       "firstSeenAtUtc": "2026-12-28T12:17:54.995Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html",
-      "title": "我国成功发射中国移动03星、泰景六号卫星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-28T10:17:54.253Z"
     },
     {
       "id": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/271",
@@ -340,42 +340,6 @@
       ],
       "publishedDate": "2026-12-28",
       "firstSeenAtUtc": "2026-12-28T06:17:54.525Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829780/content.html",
-      "title": "我国又一型重复使用火箭完成垂直起降技术验证",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-28T02:17:56.395Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829760/content.html",
-      "title": "我国成功发射遥感五十号05星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-28T02:17:56.395Z"
-    },
-    {
-      "id": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829720/content.html",
-      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829720/content.html",
-      "title": "我国成功发射卫星互联网低轨32组卫星",
-      "sourceId": "cnsa",
-      "track": "national",
-      "entityIds": [
-        "china"
-      ],
-      "publishedDate": null,
-      "firstSeenAtUtc": "2026-12-28T02:17:56.395Z"
     }
   ]
 }
